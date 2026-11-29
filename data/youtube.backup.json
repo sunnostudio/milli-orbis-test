@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-11-28T15:55:29.489Z",
+  "updatedAt": "2026-11-29T00:11:05.885Z",
   "streams": [
-    {
-      "id": "8dAq6B4VfGA",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "title": "【 APEX 】ゆるゆるえぺんちょす【 音ノ瀬らこ 】",
-      "thumb": "https://i.ytimg.com/vi/8dAq6B4VfGA/hqdefault.jpg",
-      "scheduledStartTime": "2026-11-28T14:30:17Z",
-      "status": "live"
-    },
     {
       "id": "ajFu5VLHpBg",
       "memberId": "yura",
@@ -17,6 +8,15 @@
       "title": "【 NTE 】 大絶賛と噂の最新ストーリー！第9章「再会の虚数解」Ver.1.5【 ゆらぎゆら / ミリプロ 】",
       "thumb": "https://i.ytimg.com/vi/ajFu5VLHpBg/hqdefault.jpg",
       "scheduledStartTime": "2026-11-29T03:00:00Z",
+      "status": "upcoming"
+    },
+    {
+      "id": "EWkwqV4SYrk",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "title": "〖 ゼルダの伝説 時のオカリナ 〗おいおいどうなっちまったんだこの世界は#4〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/EWkwqV4SYrk/hqdefault.jpg",
+      "scheduledStartTime": "2026-11-29T04:00:00Z",
       "status": "upcoming"
     },
     {
@@ -35,6 +35,15 @@
       "title": "【雑談＋歌】まほろのおやすみラジオ #1【鹿乃まほろ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/TAKa1F9qzRs/hqdefault.jpg",
       "scheduledStartTime": "2026-11-29T13:00:00Z",
+      "status": "upcoming"
+    },
+    {
+      "id": "9GaLPKl-ono",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "title": "【#にじぷかぬふ誕生日2026】カウントダウン！一緒に迎えるぞ！",
+      "thumb": "https://i.ytimg.com/vi/9GaLPKl-ono/hqdefault.jpg",
+      "scheduledStartTime": "2026-11-29T14:00:00Z",
       "status": "upcoming"
     },
     {
@@ -136,13 +145,23 @@
   ],
   "videos": [
     {
+      "id": "EWkwqV4SYrk",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 ゼルダの伝説 時のオカリナ 〗おいおいどうなっちまったんだこの世界は#4〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/EWkwqV4SYrk/hqdefault.jpg?v=6b0b0fd8",
+      "publishedAt": "2026-11-28T17:31:02Z",
+      "live": false
+    },
+    {
       "id": "8dAq6B4VfGA",
       "memberId": "raco",
       "member": "音ノ瀬らこ",
       "channelTitle": "音ノ瀬らこ / Otonose Raco",
       "title": "【 APEX 】ゆるゆるえぺんちょす【 音ノ瀬らこ 】",
-      "thumb": "https://i.ytimg.com/vi/8dAq6B4VfGA/hqdefault.jpg?v=6b0ae3f0",
-      "publishedAt": "2026-11-28T14:30:17Z",
+      "thumb": "https://i.ytimg.com/vi/8dAq6B4VfGA/hqdefault.jpg",
+      "publishedAt": "2026-11-28T16:58:23Z",
       "live": false
     },
     {
@@ -424,27 +443,7 @@
       "thumb": "https://i.ytimg.com/vi/91FF306eTqI/hqdefault.jpg",
       "publishedAt": "2026-11-25T09:00:30Z",
       "live": false
-    },
-    {
-      "id": "Dy0dnm9r6lU",
-      "memberId": "koma",
-      "member": "小廻こま",
-      "channelTitle": "小廻こま / Komawari Koma",
-      "title": "【音ノ瀬らこと】1文字目で何の曲か当てろ！【小廻こま/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/Dy0dnm9r6lU/hqdefault.jpg",
-      "publishedAt": "2026-11-25T09:00:22Z",
-      "live": false
     }
   ],
-  "live": [
-    {
-      "id": "8dAq6B4VfGA",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "title": "【 APEX 】ゆるゆるえぺんちょす【 音ノ瀬らこ 】",
-      "thumb": "https://i.ytimg.com/vi/8dAq6B4VfGA/hqdefault.jpg",
-      "scheduledStartTime": "2026-11-28T14:30:17Z",
-      "status": "live"
-    }
-  ]
+  "live": []
 }

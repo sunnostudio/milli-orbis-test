@@ -1,6 +1,14 @@
 /* 自動生成: node scripts/fetch-karaoke.js（変更しないでください） */
 window.KARAOKE = [
   {
+    "id": "9y8AwmTDTFQ",
+    "memberId": "raco",
+    "publishedAt": "2026-11-29",
+    "title": "【歌枠】リクエストタイム多めかも🎶【音ノ瀬らこ /ミリプロ】",
+    "duration": 8407,
+    "songs": []
+  },
+  {
     "id": "AInQgd85za4",
     "memberId": "raco",
     "publishedAt": "2026-11-26",
