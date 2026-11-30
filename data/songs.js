@@ -508,6 +508,17 @@ window.SONGS = {
   ],
   "covers": [
     {
+      "title": "キミに100パーセント",
+      "key": "キミに100パセント",
+      "urls": [
+        {
+          "id": "PQaZLjczEGQ",
+          "memberId": "nuhu",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
       "title": "創聖のアクエリオン（AKINO） - 鹿乃まほろ cover.",
       "key": "創聖のアクエリオン-.",
       "urls": [

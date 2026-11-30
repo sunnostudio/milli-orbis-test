@@ -1,27 +1,6 @@
 {
-  "updatedAt": "2026-11-30T01:01:28.844Z",
+  "updatedAt": "2026-11-30T19:53:09.449Z",
   "streams": [
-    {
-      "id": "jf3PjID7JpE",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "title": "【#にじぷかぬふ誕生日2026】お披露目＆告知あり！✨浮かれぬふです！",
-      "thumb": "https://i.ytimg.com/vi/jf3PjID7JpE/hqdefault.jpg",
-      "scheduledStartTime": "2026-11-30T11:00:00Z",
-      "status": "upcoming"
-    },
-    {
-      "id": "h9nYQNJBBts",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "title": "【📢お知らせ】Princess Viral』REMIXバージョンの制作が決定！",
-      "thumb": "https://i.ytimg.com/vi/h9nYQNJBBts/hqdefault.jpg",
-      "scheduledStartTime": "2026-11-30T14:59:00Z",
-      "status": "upcoming",
-      "en": {
-        "title": "[📢Notice] Production of “Princess Viral” REMIX version has been decided!"
-      }
-    },
     {
       "id": "L1eIG3FGLdE",
       "memberId": "yura",
@@ -127,6 +106,56 @@
   ],
   "videos": [
     {
+      "id": "jf3PjID7JpE",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【#にじぷかぬふ誕生日2026】お披露目＆告知あり！✨浮かれぬふです！",
+      "thumb": "https://i.ytimg.com/vi/jf3PjID7JpE/hqdefault.jpg",
+      "publishedAt": "2026-11-30T12:05:21Z",
+      "live": false
+    },
+    {
+      "id": "PQaZLjczEGQ",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "キミに100パーセント / 虹深°ぬふ（cover）",
+      "thumb": "https://i.ytimg.com/vi/PQaZLjczEGQ/hqdefault.jpg",
+      "publishedAt": "2026-11-30T12:00:14Z",
+      "live": false
+    },
+    {
+      "id": "eXSUdH4M4Lk",
+      "memberId": "pukaama",
+      "member": "ぷかあまぱーく",
+      "channelTitle": "ぷかあまぱーく",
+      "title": "【ドッキリ検証】偽企画中に誕生日ポスターを忍び込ませたらぬふはどんな反応をする？",
+      "thumb": "https://i.ytimg.com/vi/eXSUdH4M4Lk/hqdefault.jpg",
+      "publishedAt": "2026-11-30T10:00:08Z",
+      "live": false
+    },
+    {
+      "id": "ArLXqYepT2A",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "汚部屋の片付けをするVTuberのリアル",
+      "thumb": "https://i.ytimg.com/vi/ArLXqYepT2A/hqdefault.jpg",
+      "publishedAt": "2026-11-30T09:00:01Z",
+      "live": false
+    },
+    {
+      "id": "LRvOLMX9Ef0",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラ】わずかな足跡がヒント！隠れた犯人を見つけろ！【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/LRvOLMX9Ef0/hqdefault.jpg",
+      "publishedAt": "2026-11-30T09:00:01Z",
+      "live": false
+    },
+    {
       "id": "9GaLPKl-ono",
       "memberId": "nuhu",
       "member": "虹深°ぬふ",
@@ -164,16 +193,6 @@
       "title": "【歌枠】リクエストタイム多めかも🎶【音ノ瀬らこ /ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/9y8AwmTDTFQ/hqdefault.jpg",
       "publishedAt": "2026-11-29T13:58:23Z",
-      "live": false
-    },
-    {
-      "id": "jf3PjID7JpE",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "【#にじぷかぬふ誕生日2026】お披露目＆告知あり！✨浮かれぬふです！",
-      "thumb": "https://i.ytimg.com/vi/jf3PjID7JpE/hqdefault.jpg?v=6b0c2cdd",
-      "publishedAt": "2026-11-29T13:47:07Z",
       "live": false
     },
     {
@@ -387,46 +406,6 @@
       "title": "【 Minecraft 】〇んだら即終了！？1ブロックマイクラ！！！【 ゆらぎゆら/ミリプロ 】",
       "thumb": "https://i.ytimg.com/vi/bFYBzOBhHCw/hqdefault.jpg",
       "publishedAt": "2026-11-27T12:58:35Z",
-      "live": false
-    },
-    {
-      "id": "WYrs1SDEhQk",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【ゆらぎゆら と】1文字目で何の曲か当てろ！【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/WYrs1SDEhQk/hqdefault.jpg",
-      "publishedAt": "2026-11-27T09:01:39Z",
-      "live": false
-    },
-    {
-      "id": "lC73Yvec_jU",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "【ナマケモノ】あぁもう全部めんどくさい！💤【眠雲ツクリ/ミリプロ】 #shorts #オリジナル",
-      "thumb": "https://i.ytimg.com/vi/lC73Yvec_jU/hqdefault.jpg",
-      "publishedAt": "2026-11-27T09:00:35Z",
-      "live": false
-    },
-    {
-      "id": "b6VAVRh0BUQ",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "『ただ君に晴れ』歌ってみた【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/b6VAVRh0BUQ/hqdefault.jpg",
-      "publishedAt": "2026-11-27T09:00:35Z",
-      "live": false
-    },
-    {
-      "id": "VFhewTONgSQ",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【マイクラ】安全な床を選んで生き残れ！【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/VFhewTONgSQ/hqdefault.jpg",
-      "publishedAt": "2026-11-27T09:00:13Z",
       "live": false
     }
   ],
