@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-11-29T15:57:55.253Z",
+  "updatedAt": "2026-11-30T01:01:28.844Z",
   "streams": [
-    {
-      "id": "9GaLPKl-ono",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "title": "【#にじぷかぬふ誕生日2026】カウントダウン！一緒に迎えるぞ！😊",
-      "thumb": "https://i.ytimg.com/vi/9GaLPKl-ono/hqdefault.jpg",
-      "scheduledStartTime": "2026-11-29T13:59:20Z",
-      "status": "live"
-    },
     {
       "id": "jf3PjID7JpE",
       "memberId": "nuhu",
@@ -141,8 +132,18 @@
       "member": "虹深°ぬふ",
       "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
       "title": "【#にじぷかぬふ誕生日2026】カウントダウン！一緒に迎えるぞ！😊",
-      "thumb": "https://i.ytimg.com/vi/9GaLPKl-ono/hqdefault.jpg?v=6afe8a81",
-      "publishedAt": "2026-11-29T13:59:20Z",
+      "thumb": "https://i.ytimg.com/vi/9GaLPKl-ono/hqdefault.jpg",
+      "publishedAt": "2026-11-29T17:43:22Z",
+      "live": false
+    },
+    {
+      "id": "YXYmwhleB04",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【 APEX 】ゆるりとキャラ練習！【 ゆらぎゆら/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/YXYmwhleB04/hqdefault.jpg",
+      "publishedAt": "2026-11-29T16:45:28Z",
       "live": false
     },
     {
@@ -184,16 +185,6 @@
       "thumb": "https://i.ytimg.com/vi/cWd96-zgg04/hqdefault.jpg",
       "publishedAt": "2026-11-29T13:08:57Z",
       "live": true
-    },
-    {
-      "id": "YXYmwhleB04",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 APEX 】ゆるりとキャラ練習！【 ゆらぎゆら/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/YXYmwhleB04/hqdefault.jpg?v=6b0bdfb1",
-      "publishedAt": "2026-11-29T10:14:15Z",
-      "live": false
     },
     {
       "id": "xugbPnmvuf8",
@@ -439,15 +430,5 @@
       "live": false
     }
   ],
-  "live": [
-    {
-      "id": "9GaLPKl-ono",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "title": "【#にじぷかぬふ誕生日2026】カウントダウン！一緒に迎えるぞ！😊",
-      "thumb": "https://i.ytimg.com/vi/9GaLPKl-ono/hqdefault.jpg",
-      "scheduledStartTime": "2026-11-29T13:59:20Z",
-      "status": "live"
-    }
-  ]
+  "live": []
 }
