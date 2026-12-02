@@ -1,5 +1,74 @@
 [
   {
+    "id": "3d_debut_260926_random_kanbadge",
+    "name": "小廻こま・眠雲ツクリ・雨夜リズ 3Dお披露目記念 ランダム缶バッジ全6種",
+    "handle": "3d_debut_260926_random_kanbadge",
+    "memberId": "koma",
+    "memberLabel": "",
+    "kind": "badge",
+    "category": "バッジ・ピンバッジ",
+    "price": 500,
+    "oldPrice": null,
+    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/01_706ee605-05e7-4204-b267-c018bbcfe379.png?v=1790422749",
+    "url": "https://shop.milpr.com/products/3d_debut_260926_random_kanbadge",
+    "shop": "official",
+    "place": "ミリプロオフィシャルショップ",
+    "period": {
+      "orderFrom": "2026-09-26T00:00:00",
+      "orderTo": "2026-10-26T23:59:00",
+      "shipFrom": "2027-04-01",
+      "shipTo": "2027-04-28",
+      "rawOrder": "2026年9月26日 〜 2026年10月26日",
+      "rawShip": "2027年4月下旬頃まで"
+    },
+    "status": "soldout",
+    "permanent": false,
+    "tag": "販売終了",
+    "tags": [
+      "inventory-policy-denied",
+      "小廻こま",
+      "眠雲ツクリ",
+      "雨夜リズ"
+    ],
+    "product_type": "バッジ・ピンバッジ",
+    "available": false,
+    "published_at": "2026-12-02T16:42:59+09:00"
+  },
+  {
+    "id": "nova_cool_beat_kanbadge",
+    "name": "NOVA COOL BEAT COLLECTION ランダム缶バッジ 全4種",
+    "handle": "nova_cool_beat_kanbadge",
+    "memberId": "yura",
+    "memberLabel": "",
+    "kind": "badge",
+    "category": "バッジ・ピンバッジ",
+    "price": 500,
+    "oldPrice": null,
+    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/05_233b8771-66af-4fa6-895b-1a2d965e9cbe.png?v=1752682580",
+    "url": "https://shop.milpr.com/products/nova_cool_beat_kanbadge",
+    "shop": "official",
+    "place": "ミリプロオフィシャルショップ",
+    "period": {
+      "orderFrom": "2025-07-20T00:00:00",
+      "orderTo": null,
+      "shipFrom": "2025-09-01",
+      "shipTo": "2025-09-28",
+      "rawOrder": "2025年7月20日～ 2025年8 月20日",
+      "rawShip": "2025年9月下旬～10月下旬 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送 となります。 お急ぎの場合、 別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】"
+    },
+    "status": "soldout",
+    "permanent": false,
+    "tag": "販売終了",
+    "tags": [
+      "ゆらぎゆら",
+      "販売終了",
+      "音ノ瀬らこ"
+    ],
+    "product_type": "バッジ・ピンバッジ",
+    "available": false,
+    "published_at": "2026-12-01T19:21:48+09:00"
+  },
+  {
     "id": "nuhu_birthday2026_diorama_acrylicstand",
     "name": "虹深°ぬふ 誕生日記念グッズ 2026 ジオラマアクリルスタンド",
     "handle": "nuhu_birthday2026_diorama_acrylicstand",
@@ -1149,16 +1218,16 @@
       "rawOrder": "2026年10月31日 〜 2026年12月1日",
       "rawShip": "2027年5月下旬頃まで"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
+      "inventory-policy-denied",
       "あくび・でもんすぺーど",
-      "まもなく終了",
       "常設同梱不可"
     ],
     "product_type": "アクリルグッズ",
-    "available": true,
+    "available": false,
     "published_at": "2026-10-31T21:03:49+09:00"
   },
   {
@@ -1183,16 +1252,16 @@
       "rawOrder": "2026年10月31日 〜 2026年12月1日 ＜発送時期＞ 2027年5月下旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】",
       "rawShip": "2027年5月下旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
+      "inventory-policy-denied",
       "あくび・でもんすぺーど",
-      "まもなく終了",
       "常設同梱不可"
     ],
     "product_type": "生活雑貨・小物",
-    "available": true,
+    "available": false,
     "published_at": "2026-10-31T21:03:48+09:00"
   },
   {
@@ -1217,16 +1286,16 @@
       "rawOrder": "2026年10月31日 〜 2026年12月1日 ＜発送時期＞ 2027年5月下旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】",
       "rawShip": "2027年5月下旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
+      "inventory-policy-denied",
       "あくび・でもんすぺーど",
-      "まもなく終了",
       "常設同梱不可"
     ],
     "product_type": "タペストリー・ポスター",
-    "available": true,
+    "available": false,
     "published_at": "2026-10-31T21:03:47+09:00"
   },
   {
@@ -1251,16 +1320,16 @@
       "rawOrder": "2026年10月31日 〜 2026年12月1日",
       "rawShip": "2027年5月下旬頃まで"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
+      "inventory-policy-denied",
       "あくび・でもんすぺーど",
-      "まもなく終了",
       "常設同梱不可"
     ],
     "product_type": "ブロマイド・カード",
-    "available": true,
+    "available": false,
     "published_at": "2026-10-31T21:03:46+09:00"
   },
   {
@@ -1285,16 +1354,16 @@
       "rawOrder": "2026年10月31日 〜 2026年12月1日",
       "rawShip": "2027年5月下旬頃まで"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
+      "inventory-policy-denied",
       "あくび・でもんすぺーど",
-      "まもなく終了",
       "常設同梱不可"
     ],
     "product_type": "アクリルグッズ",
-    "available": true,
+    "available": false,
     "published_at": "2026-10-31T21:03:45+09:00"
   },
   {
@@ -1319,16 +1388,16 @@
       "rawOrder": "2026年10月31日 〜 2026年12月1日 ＜発送時期＞ 2027年5月下旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】",
       "rawShip": "2027年5月下旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
+      "inventory-policy-denied",
       "あくび・でもんすぺーど",
-      "まもなく終了",
       "常設同梱不可"
     ],
     "product_type": "アクリルグッズ",
-    "available": true,
+    "available": false,
     "published_at": "2026-10-31T21:03:44+09:00"
   },
   {
@@ -1353,16 +1422,16 @@
       "rawOrder": "2026年10月31日 〜 2026年12月1日 ＜発送時期＞ 2027年5月下旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】",
       "rawShip": "2027年5月下旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
+      "inventory-policy-denied",
       "あくび・でもんすぺーど",
-      "まもなく終了",
       "常設同梱不可"
     ],
     "product_type": "バッジ・ピンバッジ",
-    "available": true,
+    "available": false,
     "published_at": "2026-10-31T21:03:43+09:00"
   },
   {
@@ -1387,15 +1456,15 @@
       "rawOrder": "2026年10月31日 〜 2026年12月1日 【商品説明】",
       "rawShip": null
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
-      "あくび・でもんすぺーど",
-      "まもなく終了"
+      "inventory-policy-denied",
+      "あくび・でもんすぺーど"
     ],
     "product_type": "ボイス",
-    "available": true,
+    "available": false,
     "published_at": "2026-10-31T21:03:42+09:00"
   },
   {
@@ -1420,16 +1489,16 @@
       "rawOrder": "2026年10月31日 〜 2026年12月1日",
       "rawShip": "2026年10月31日 〜 2026年12月1日"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
+      "inventory-policy-denied",
       "あくび・でもんすぺーど",
-      "まもなく終了",
       "常設同梱不可"
     ],
     "product_type": "フルセット",
-    "available": true,
+    "available": false,
     "published_at": "2026-10-31T21:03:41+09:00"
   },
   {
@@ -2944,41 +3013,6 @@
     "published_at": "2026-09-26T19:21:23+09:00"
   },
   {
-    "id": "3d_debut_260926_random_kanbadge",
-    "name": "小廻こま・眠雲ツクリ・雨夜リズ 3Dお披露目記念 ランダム缶バッジ全6種",
-    "handle": "3d_debut_260926_random_kanbadge",
-    "memberId": "koma",
-    "memberLabel": "",
-    "kind": "badge",
-    "category": "バッジ・ピンバッジ",
-    "price": 500,
-    "oldPrice": null,
-    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/01_706ee605-05e7-4204-b267-c018bbcfe379.png?v=1790422749",
-    "url": "https://shop.milpr.com/products/3d_debut_260926_random_kanbadge",
-    "shop": "official",
-    "place": "ミリプロオフィシャルショップ",
-    "period": {
-      "orderFrom": "2026-09-26T00:00:00",
-      "orderTo": "2026-10-26T23:59:00",
-      "shipFrom": "2027-04-01",
-      "shipTo": "2027-04-28",
-      "rawOrder": "2026年9月26日 〜 2026年10月26日",
-      "rawShip": "2027年4月下旬頃まで"
-    },
-    "status": "soldout",
-    "permanent": false,
-    "tag": "販売終了",
-    "tags": [
-      "inventory-policy-denied",
-      "小廻こま",
-      "眠雲ツクリ",
-      "雨夜リズ"
-    ],
-    "product_type": "バッジ・ピンバッジ",
-    "available": false,
-    "published_at": "2026-09-26T19:21:22+09:00"
-  },
-  {
     "id": "3d_debut_260926_random_card",
     "name": "小廻こま・眠雲ツクリ・雨夜リズ 3Dお披露目記念 ランダムチェキ風ブロマイド全6種",
     "handle": "3d_debut_260926_random_card",
@@ -3967,7 +4001,7 @@
       "常設商品"
     ],
     "product_type": "バッジ・ピンバッジ",
-    "available": false,
+    "available": true,
     "published_at": "2026-09-11T19:01:06+09:00"
   },
   {
@@ -4099,7 +4133,7 @@
       "常設商品"
     ],
     "product_type": "バッジ・ピンバッジ",
-    "available": false,
+    "available": true,
     "published_at": "2026-09-11T19:01:03+09:00"
   },
   {
@@ -19270,40 +19304,6 @@
     "product_type": "ブロマイド・カード",
     "available": false,
     "published_at": "2025-07-20T22:47:52+09:00"
-  },
-  {
-    "id": "nova_cool_beat_kanbadge",
-    "name": "NOVA COOL BEAT COLLECTION ランダム缶バッジ 全4種",
-    "handle": "nova_cool_beat_kanbadge",
-    "memberId": "yura",
-    "memberLabel": "",
-    "kind": "badge",
-    "category": "バッジ・ピンバッジ",
-    "price": 500,
-    "oldPrice": null,
-    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/05_233b8771-66af-4fa6-895b-1a2d965e9cbe.png?v=1752682580",
-    "url": "https://shop.milpr.com/products/nova_cool_beat_kanbadge",
-    "shop": "official",
-    "place": "ミリプロオフィシャルショップ",
-    "period": {
-      "orderFrom": "2025-07-20T00:00:00",
-      "orderTo": null,
-      "shipFrom": "2025-09-01",
-      "shipTo": "2025-09-28",
-      "rawOrder": "2025年7月20日～ 2025年8 月20日",
-      "rawShip": "2025年9月下旬～10月下旬 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送 となります。 お急ぎの場合、 別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】"
-    },
-    "status": "soldout",
-    "permanent": false,
-    "tag": "販売終了",
-    "tags": [
-      "ゆらぎゆら",
-      "販売終了",
-      "音ノ瀬らこ"
-    ],
-    "product_type": "バッジ・ピンバッジ",
-    "available": false,
-    "published_at": "2025-07-20T22:47:46+09:00"
   },
   {
     "id": "nova_cool_beat_acsta",
