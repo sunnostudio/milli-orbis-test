@@ -1,6 +1,22 @@
 /* 自動生成: node scripts/fetch-karaoke.js（変更しないでください） */
 window.KARAOKE = [
   {
+    "id": "28sWbaiMtbA",
+    "memberId": "raco",
+    "publishedAt": "2026-12-01",
+    "title": "【歌枠】朝から元気をおすそわけ～！！【音ノ瀬らこ /ミリプロ】",
+    "duration": 5983,
+    "songs": []
+  },
+  {
+    "id": "yiKmWvKDU7U",
+    "memberId": "raco",
+    "publishedAt": "2026-12-01",
+    "title": "【歌枠】朝から元気をおすそわけ～！！【音ノ瀬らこ /ミリプロ】",
+    "duration": 183,
+    "songs": []
+  },
+  {
     "id": "9y8AwmTDTFQ",
     "memberId": "raco",
     "publishedAt": "2026-11-29",
