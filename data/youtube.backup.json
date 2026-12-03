@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:53:09.449Z",
+  "updatedAt": "2026-12-02T03:52:44.157Z",
   "streams": [
     {
       "id": "L1eIG3FGLdE",
@@ -105,6 +105,96 @@
     }
   ],
   "videos": [
+    {
+      "id": "nqIi8-KU7CI",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【雑談】朝活～！12月もよろしくお願いします～🐢💨【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/nqIi8-KU7CI/hqdefault.jpg",
+      "publishedAt": "2026-12-02T00:23:10Z",
+      "live": true
+    },
+    {
+      "id": "28sWbaiMtbA",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "【歌枠】朝から元気をおすそわけ～！！【音ノ瀬らこ /ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/28sWbaiMtbA/hqdefault.jpg",
+      "publishedAt": "2026-12-02T00:21:18Z",
+      "live": false
+    },
+    {
+      "id": "yiKmWvKDU7U",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "【歌枠】朝から元気をおすそわけ～！！【音ノ瀬らこ /ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/yiKmWvKDU7U/hqdefault.jpg",
+      "publishedAt": "2026-12-01T22:37:19Z",
+      "live": false
+    },
+    {
+      "id": "eezQrEY6xx0",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【 APEX 】夜更かしゆるらんく、ゴールド目指して【 ゆらぎゆら/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/eezQrEY6xx0/hqdefault.jpg",
+      "publishedAt": "2026-12-01T19:35:31Z",
+      "live": false
+    },
+    {
+      "id": "Pb5-0G-bpgY",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 ゼルダの伝説 時のオカリナ 〗神殿Vlog撮りまくるぞ#5〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/Pb5-0G-bpgY/hqdefault.jpg",
+      "publishedAt": "2026-12-01T16:48:18Z",
+      "live": false
+    },
+    {
+      "id": "XuTIWtNj1DA",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "【雑談】みんな何か買った？おすすめ教えて欲しい～！【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/XuTIWtNj1DA/hqdefault.jpg",
+      "publishedAt": "2026-12-01T15:18:21Z",
+      "live": true
+    },
+    {
+      "id": "mAjebRgUvds",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【Minecraft】絵画の中に入れる不思議な美術館から脱出せよ！｜現世忘れの美術館【ゆらぎゆら／ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/mAjebRgUvds/hqdefault.jpg",
+      "publishedAt": "2026-12-01T14:29:14Z",
+      "live": false
+    },
+    {
+      "id": "DQwBfL2LQZc",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "【君は読める？】ボカロ歌詞漢字クイズ✏️【眠雲ツクリ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/DQwBfL2LQZc/hqdefault.jpg",
+      "publishedAt": "2026-12-01T09:00:28Z",
+      "live": false
+    },
+    {
+      "id": "ER-tkUst8Z0",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【アニメ】ひとくちちょうだい！ #ミリプロ #anime",
+      "thumb": "https://i.ytimg.com/vi/ER-tkUst8Z0/hqdefault.jpg",
+      "publishedAt": "2026-12-01T09:00:09Z",
+      "live": false
+    },
     {
       "id": "jf3PjID7JpE",
       "memberId": "nuhu",
@@ -316,96 +406,6 @@
       "title": "【歌枠】今宵歌い狂う(ぶちぶちぐるぐるしたら終わる)┊︎#音ノ乃のの #ののん家",
       "thumb": "https://i.ytimg.com/vi/N6iEdW5cpzk/hqdefault.jpg",
       "publishedAt": "2026-11-28T14:08:23Z",
-      "live": false
-    },
-    {
-      "id": "L1fcGlOw2HE",
-      "memberId": "pukaama",
-      "member": "ぷかあまぱーく",
-      "channelTitle": "ぷかあまぱーく",
-      "title": "【ご報告】2人の子供が生まれました。【お絵描き】",
-      "thumb": "https://i.ytimg.com/vi/L1fcGlOw2HE/hqdefault.jpg",
-      "publishedAt": "2026-11-28T10:00:09Z",
-      "live": false
-    },
-    {
-      "id": "-ifpU3tn16I",
-      "memberId": "mayoi",
-      "member": "旋風マヨイ",
-      "channelTitle": "旋風マヨイ / TsumujiMayoi",
-      "title": "【初投稿】初配信が延期になりました。【ミリプロ / 手描きアニメ】",
-      "thumb": "https://i.ytimg.com/vi/-ifpU3tn16I/hqdefault.jpg",
-      "publishedAt": "2026-11-28T10:00:07Z",
-      "live": true
-    },
-    {
-      "id": "YqymEk08d9Y",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【 漢字でGOGO!】漢字のお勉強する！！！！【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/YqymEk08d9Y/hqdefault.jpg",
-      "publishedAt": "2026-11-28T09:15:00Z",
-      "live": false
-    },
-    {
-      "id": "Nl-evRXSR3g",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【らこちと】ブルーアンビエンス歌ってみた！【夕霧レイ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/Nl-evRXSR3g/hqdefault.jpg",
-      "publishedAt": "2026-11-28T09:00:34Z",
-      "live": false
-    },
-    {
-      "id": "GHikg4z5AdU",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "創聖のアクエリオン（AKINO） - 鹿乃まほろ cover.",
-      "thumb": "https://i.ytimg.com/vi/GHikg4z5AdU/hqdefault.jpg",
-      "publishedAt": "2026-11-28T09:00:10Z",
-      "live": false
-    },
-    {
-      "id": "uttGbgS9C6w",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【マイクラ】世界に1つだけのダイヤを見つけ出せ！【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/uttGbgS9C6w/hqdefault.jpg",
-      "publishedAt": "2026-11-28T09:00:01Z",
-      "live": false
-    },
-    {
-      "id": "paeGEaqy7eE",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "〖 雑談 〗風邪がデフォになってきてる〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/paeGEaqy7eE/hqdefault.jpg",
-      "publishedAt": "2026-11-27T14:15:58Z",
-      "live": true
-    },
-    {
-      "id": "DY-Yo7gpJKg",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "【雑談】ポテサラ食べる【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/DY-Yo7gpJKg/hqdefault.jpg",
-      "publishedAt": "2026-11-27T13:25:34Z",
-      "live": true
-    },
-    {
-      "id": "bFYBzOBhHCw",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 Minecraft 】〇んだら即終了！？1ブロックマイクラ！！！【 ゆらぎゆら/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/bFYBzOBhHCw/hqdefault.jpg",
-      "publishedAt": "2026-11-27T12:58:35Z",
       "live": false
     }
   ],

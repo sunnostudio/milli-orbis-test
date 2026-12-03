@@ -1,13 +1,22 @@
 {
-  "updatedAt": "2026-12-02T03:52:44.157Z",
+  "updatedAt": "2026-12-03T08:35:41.027Z",
   "streams": [
     {
-      "id": "L1eIG3FGLdE",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【 NTE 】Ver.1.5だああああ！待望のExeがきたぞ！新コンテンツも盛りだくさん！【 ゆらぎゆら/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/L1eIG3FGLdE/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-02T11:00:00Z",
+      "id": "AyF9VEGbKQQ",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "title": "【歌枠】19万人耐久！！応援してくれ～～🐢💨【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/AyF9VEGbKQQ/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-03T08:00:52Z",
+      "status": "live"
+    },
+    {
+      "id": "LSThj4tUcmE",
+      "memberId": "pukaama",
+      "member": "ぷかあまぱーく",
+      "title": "【 オフコラボ 】初めてのお泊り…❤",
+      "thumb": "https://i.ytimg.com/vi/LSThj4tUcmE/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-03T11:00:00Z",
       "status": "upcoming"
     },
     {
@@ -17,6 +26,15 @@
       "title": "12/3〆🩵 𓊆 誕生日記念グッズ2026 受注受付中！ 𓊇 🩵",
       "thumb": "https://i.ytimg.com/vi/pnSTro7MCbQ/hqdefault.jpg",
       "scheduledStartTime": "2026-12-03T14:59:00Z",
+      "status": "upcoming"
+    },
+    {
+      "id": "GS1Wp0TDkEc",
+      "memberId": "akubi",
+      "member": "あくび・でもんすぺーど",
+      "title": "わんわんにゃんにゃんグッズ受付中👿♠️",
+      "thumb": "https://i.ytimg.com/vi/GS1Wp0TDkEc/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-14T14:00:00Z",
       "status": "upcoming"
     },
     {
@@ -105,6 +123,96 @@
     }
   ],
   "videos": [
+    {
+      "id": "AyF9VEGbKQQ",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【歌枠】19万人耐久！！応援してくれ～～🐢💨【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/AyF9VEGbKQQ/hqdefault.jpg?v=6b1112bb",
+      "publishedAt": "2026-12-03T08:00:52Z",
+      "live": false
+    },
+    {
+      "id": "LSThj4tUcmE",
+      "memberId": "pukaama",
+      "member": "ぷかあまぱーく",
+      "channelTitle": "ぷかあまぱーく",
+      "title": "【 オフコラボ 】初めてのお泊り…❤",
+      "thumb": "https://i.ytimg.com/vi/LSThj4tUcmE/hqdefault.jpg?v=6b110244",
+      "publishedAt": "2026-12-03T05:46:42Z",
+      "live": false
+    },
+    {
+      "id": "P-8JXsD-6-8",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【作業雑談】忙し期の間、君らと話したいよな",
+      "thumb": "https://i.ytimg.com/vi/P-8JXsD-6-8/hqdefault.jpg",
+      "publishedAt": "2026-12-02T15:40:32Z",
+      "live": true
+    },
+    {
+      "id": "L1eIG3FGLdE",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【 NTE 】Ver.1.5だああああ！待望のExeがきたぞ！新コンテンツも盛りだくさん！【 ゆらぎゆら/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/L1eIG3FGLdE/hqdefault.jpg",
+      "publishedAt": "2026-12-02T14:36:46Z",
+      "live": false
+    },
+    {
+      "id": "GS1Wp0TDkEc",
+      "memberId": "akubi",
+      "member": "あくび・でもんすぺーど",
+      "channelTitle": "あくび・でもんすぺーど / Akubi Demonspade",
+      "title": "わんわんにゃんにゃんグッズ受付中👿♠️",
+      "thumb": "https://i.ytimg.com/vi/GS1Wp0TDkEc/hqdefault.jpg?v=6b10071c",
+      "publishedAt": "2026-12-02T11:55:06Z",
+      "live": false
+    },
+    {
+      "id": "Wf29BEGx9vg",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【らこちゃんのオリ曲に挑戦⁉️】ラストは超高音！！『ボルケーの！』歌ってみた！【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/Wf29BEGx9vg/hqdefault.jpg",
+      "publishedAt": "2026-12-02T09:01:01Z",
+      "live": false
+    },
+    {
+      "id": "wWYITj2rwVE",
+      "memberId": "mayoi",
+      "member": "旋風マヨイ",
+      "channelTitle": "旋風マヨイ / TsumujiMayoi",
+      "title": "【検証‼️】『ラヴィ』が出るたびにキーを下げてラヴィ歌ってみた【旋風マヨイ/ミリプロ】#歌ってみた",
+      "thumb": "https://i.ytimg.com/vi/wWYITj2rwVE/hqdefault.jpg",
+      "publishedAt": "2026-12-02T09:00:10Z",
+      "live": false
+    },
+    {
+      "id": "aShaT0-aA2s",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラ】やりたい放題！絶対行動ゲーム！【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/aShaT0-aA2s/hqdefault.jpg",
+      "publishedAt": "2026-12-02T09:00:09Z",
+      "live": false
+    },
+    {
+      "id": "6Ckz_JeS7zk",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "channelTitle": "音ノ乃のの / NononoNono",
+      "title": "MTGまでスマホでゴロゴロ",
+      "thumb": "https://i.ytimg.com/vi/6Ckz_JeS7zk/hqdefault.jpg",
+      "publishedAt": "2026-12-02T08:00:40Z",
+      "live": false
+    },
     {
       "id": "nqIi8-KU7CI",
       "memberId": "aoi",
@@ -314,100 +422,17 @@
       "thumb": "https://i.ytimg.com/vi/EWkwqV4SYrk/hqdefault.jpg",
       "publishedAt": "2026-11-29T09:17:30Z",
       "live": false
-    },
-    {
-      "id": "pVBax348dks",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【読めたらすごい！？】漢字のみの歌詞で曲を当てろ！【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/pVBax348dks/hqdefault.jpg",
-      "publishedAt": "2026-11-29T09:01:29Z",
-      "live": false
-    },
-    {
-      "id": "1YJdSJ_HQnA",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "リズムに合わせて攻撃！目隠しガード対決！【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/1YJdSJ_HQnA/hqdefault.jpg",
-      "publishedAt": "2026-11-29T09:00:32Z",
-      "live": false
-    },
-    {
-      "id": "vLYWp5sW0cU",
-      "memberId": "mayoi",
-      "member": "旋風マヨイ",
-      "channelTitle": "旋風マヨイ / TsumujiMayoi",
-      "title": "【30秒で分かる】旋風マヨイの初配信延期まで【旋風マヨイ/ミリプロ】#新人vtuber",
-      "thumb": "https://i.ytimg.com/vi/vLYWp5sW0cU/hqdefault.jpg",
-      "publishedAt": "2026-11-29T09:00:19Z",
-      "live": true
-    },
-    {
-      "id": "X62oJ88B3lY",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "14年前と今の歌声を比べてみた！【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/X62oJ88B3lY/hqdefault.jpg",
-      "publishedAt": "2026-11-29T09:00:16Z",
-      "live": false
-    },
-    {
-      "id": "M9haEEmdfug",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "週末の宿題、やらなきゃいけない作業、溜まってる人、強制集合。【#あまかみらいぶ】",
-      "thumb": "https://i.ytimg.com/vi/M9haEEmdfug/hqdefault.jpg",
-      "publishedAt": "2026-11-29T08:22:16Z",
-      "live": false,
-      "en": {
-        "title": "Weekend homework, work that needs to be done, people piling up, forced gatherings. [#Amakamirive]"
-      }
-    },
-    {
-      "id": "ajFu5VLHpBg",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 NTE 】 大絶賛と噂の最新ストーリー！第9章「再会の虚数解」Ver.1.5【 ゆらぎゆら / ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/ajFu5VLHpBg/hqdefault.jpg",
-      "publishedAt": "2026-11-29T07:41:18Z",
-      "live": false
-    },
-    {
-      "id": "8dAq6B4VfGA",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【 APEX 】ゆるゆるえぺんちょす【 音ノ瀬らこ 】",
-      "thumb": "https://i.ytimg.com/vi/8dAq6B4VfGA/hqdefault.jpg",
-      "publishedAt": "2026-11-28T16:58:23Z",
-      "live": false
-    },
-    {
-      "id": "TcPIMfoooaw",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 Potato Please 】剥く。すべてを。⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/TcPIMfoooaw/hqdefault.jpg",
-      "publishedAt": "2026-11-28T14:20:34Z",
-      "live": false
-    },
-    {
-      "id": "N6iEdW5cpzk",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "channelTitle": "音ノ乃のの / NononoNono",
-      "title": "【歌枠】今宵歌い狂う(ぶちぶちぐるぐるしたら終わる)┊︎#音ノ乃のの #ののん家",
-      "thumb": "https://i.ytimg.com/vi/N6iEdW5cpzk/hqdefault.jpg",
-      "publishedAt": "2026-11-28T14:08:23Z",
-      "live": false
     }
   ],
-  "live": []
+  "live": [
+    {
+      "id": "AyF9VEGbKQQ",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "title": "【歌枠】19万人耐久！！応援してくれ～～🐢💨【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/AyF9VEGbKQQ/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-03T08:00:52Z",
+      "status": "live"
+    }
+  ]
 }
