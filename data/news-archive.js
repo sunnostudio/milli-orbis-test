@@ -1,5 +1,19 @@
 window.NEWS_ARCHIVE = [
   {
+    date: "2026-12-03",
+    tag: "イベント",
+    title: "Milli Orbis、ORBISTA第1弾となる初のお正月イベント「Brand New Years ～with a million wishes～」開催へ",
+    desc: "2027年1月1日～31日開催予定のMilli Orbis初のお正月イベント。ミリ神社や、Milli Unishare・Milli Kitなど関連サイトでの企画を紹介します。",
+    image: "/news/press/brand-new-years/brand-new-years-ogp.png",
+    url: "/news/press/brand-new-years/",
+    source: "milliorbis",
+    en: {
+      tag: "Event",
+      title: "Milli Orbis Announces Its First New Year Event, “Brand New Years”",
+      desc: "Milli Orbis's first New Year event is planned for January 1–31, 2027, with projects across Milli Orbis and related services."
+    }
+  },
+  {
     date: "2026-11-18",
     tag: "サイト",
     title: "ミニ漫画アーカイブを公開しました！",
