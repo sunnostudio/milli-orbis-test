@@ -1961,6 +1961,86 @@ const COUNTDOWN = [
 
 const NEWS = [
   {
+    date: "2026-12-03",
+    tag: "ORBISTA",
+    title: "プレスリリース公開：ORBISTA第1弾「Brand New Years」開催へ",
+    desc: "2027年1月1日～31日開催予定のMilli Orbis初のお正月イベント。ミリ神社や関連サイトでの企画を紹介するプレスリリースを公開しました。",
+    image: "news/press/brand-new-years/brand-new-years-ogp.png",
+    url: "news/press/brand-new-years/",
+    source: "milliorbis",
+    en: { tag: "ORBISTA", title: "Press Release: Milli Orbis Announces ORBISTA's First New Year Event", desc: "Milli Orbis' first New Year event is planned for Jan 1–31, 2027. Read the press release for a preview of Milli Shrine and related site projects." }
+  },
+  {
+    date: "2026-12-03",
+    tag: "お知らせ",
+    title: "甘狼このみが『ちゃお2027年1月号』の付録になりました！",
+    desc: "『ちゃお2027年1月号』の付録「ポッピングハート♡レコーダー」に甘狼このみが登場。誌面のQRコードから限定ボイスを聴けます。",
+    image: "https://storage.googleapis.com/studio-design-asset-files/projects/6kq9B6lgap/s-1920x1080_v-frms_webp_5e55b550-4534-4d0e-811e-4577239ece08.png",
+    url: "https://milpr.com/news/ciao_202701",
+    source: "milipro",
+    en: { tag: "Notice", title: "Amakami Konomi Featured in the January 2027 Issue of Ciao!", desc: "Konomi appears with a limited voice in the Popping Heart Recorder included with the January 2027 issue. Scan the magazine's QR code to listen." }
+  },
+  {
+    date: "2026-11-30",
+    tag: "グッズ",
+    title: "虹深°ぬふ 誕生日記念グッズ 2026 受注開始！",
+    desc: "「虹深°ぬふ 誕生日記念グッズ 2026」の受注がスタート。受注期間は2026年11月30日～12月30日、発送は2027年6月下旬頃までの予定です。",
+    image: "https://storage.googleapis.com/studio-design-asset-files/projects/6kq9B6lgap/s-1920x1080_v-frms_webp_d7e0d4e8-f8ca-4cb8-b055-f885d922f3a7.png",
+    url: "https://milpr.com/news/nuhu_birthday2026",
+    source: "milipro",
+    en: { tag: "Goods", title: "Nijipuka Nuhu Birthday Goods 2026 Now on Pre-order!", desc: "Pre-orders run from Nov 30 to Dec 30, 2026. Shipping is scheduled by late June 2027." }
+  },
+  {
+    date: "2026-11-27",
+    tag: "グッズ",
+    title: "音ノ乃のの プライズ登場決定！",
+    desc: "音ノ乃ののの「ぶらりんマスコットぬいぐるみ」が2027年4月頃から一部アミューズメント施設で順次展開予定。全3種です。",
+    image: "https://storage.googleapis.com/studio-design-asset-files/projects/6kq9B6lgap/s-1200x675_v-fms_webp_1148b330-d885-4bdc-8d88-c2aafac965a1.jpg",
+    url: "https://milpr.com/news/fpcH828z",
+    source: "milipro",
+    en: { tag: "Goods", title: "Nono Nono Prize Plush Announced!", desc: "Three designs of Nono Nono's Burarin Mascot Plush are planned for select amusement facilities from around April 2027." }
+  },
+  {
+    date: "2026-11-21",
+    tag: "音楽",
+    title: "音ノ乃のの「Princess Viral」なみぐるREMIXのMV公開！",
+    desc: "音ノ乃ののの「Princess Viral」をなみぐるがREMIX。新たに収録されたサックスやベースの演奏、追加ボイスも聴きどころです。",
+    image: "https://storage.googleapis.com/studio-design-asset-files/projects/6kq9B6lgap/s-3840x2160_v-frms_webp_2efdae5a-6912-47be-bd2b-776631330665.png",
+    url: "https://milpr.com/news/PrincessViral_Remix",
+    source: "milipro",
+    en: { tag: "Music", title: "Nono Nono's \"Princess Viral (namigroove Remix)\" MV Is Out!", desc: "The remix by namigroove features newly recorded saxophone, bass, and additional vocals from Nono." }
+  },
+  {
+    date: "2026-11-21",
+    tag: "グッズ",
+    title: "ミリプロ ファンタジー異世界ボイスコレクション 2026 受注開始！",
+    desc: "全12名のシチュエーションボイスやアクリルボードが登場。受注期間は2026年11月21日～12月21日です。",
+    image: "https://storage.googleapis.com/studio-design-asset-files/projects/6kq9B6lgap/s-3840x2160_v-frms_webp_eb370e5e-37e8-44a2-a680-57b6cacd6c75.png",
+    url: "https://milpr.com/news/fantasy_voice2026",
+    source: "milipro",
+    en: { tag: "Goods", title: "MilliPro Fantasy Voice Collection 2026 Now on Pre-order!", desc: "Featuring scenario voices from all 12 talents and an acrylic board. Pre-orders run from Nov 21 to Dec 21, 2026." }
+  },
+  {
+    date: "2026-11-20",
+    tag: "キャンペーン",
+    title: "OLYMPIA × 甘狼このみ 直筆メッセージつきスケッチブック プレゼントキャンペーン",
+    desc: "オリンピア対象店舗で税込550円以上購入したLINEポイントカード会員を対象に、抽選で10名へ直筆メッセージつきスケッチブックをプレゼント。",
+    image: "https://storage.googleapis.com/studio-design-asset-files/projects/6kq9B6lgap/s-1500x1026_v-fms_webp_823bad7f-71a7-4237-bd6d-28b89635039d.png",
+    url: "https://milpr.com/news/OLYMPIA-Sketchbook-Campaign",
+    source: "milipro",
+    en: { tag: "Campaign", title: "OLYMPIA × Amakami Konomi Sketchbook Giveaway", desc: "Ten OLYMPIA LINE Point Card members who spend at least ¥550 at participating stores will be entered to win a sketchbook with Konomi's handwritten message." }
+  },
+  {
+    date: "2026-11-17",
+    tag: "記念",
+    title: "ゆらぎゆらYouTubeチャンネル登録者数が30万人を突破！",
+    desc: "2026年11月16日にゆらぎゆらのYouTubeチャンネル登録者数が30万人を突破。本人からファンへのメッセージも公開されました。",
+    image: "https://storage.googleapis.com/studio-design-asset-files/projects/6kq9B6lgap/s-1920x1080_v-frms_webp_c613a8a5-87d6-443f-97e8-48a5a3dfb41b.png",
+    url: "https://milpr.com/news/yura30",
+    source: "milipro",
+    en: { tag: "Milestone", title: "Yuragi Yura's YouTube Channel Reaches 300,000 Subscribers!", desc: "Yura's channel surpassed 300,000 subscribers on Nov 16, 2026. Her message to fans is also available on the official site." }
+  },
+  {
     date: "2026-11-18",
     tag: "サイト",
     title: "ミニ漫画アーカイブを公開しました！",
