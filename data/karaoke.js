@@ -1,6 +1,14 @@
 /* 自動生成: node scripts/fetch-karaoke.js（変更しないでください） */
 window.KARAOKE = [
   {
+    "id": "-X8LUQbRZuQ",
+    "memberId": "raco",
+    "publishedAt": "2026-12-04",
+    "title": "【歌枠】機材新しくしてみた！【音ノ瀬らこ /ミリプロ】",
+    "duration": 9665,
+    "songs": []
+  },
+  {
     "id": "28sWbaiMtbA",
     "memberId": "raco",
     "publishedAt": "2026-12-01",

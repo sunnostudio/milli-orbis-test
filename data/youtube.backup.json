@@ -1,31 +1,13 @@
 {
-  "updatedAt": "2026-12-03T08:35:41.027Z",
+  "updatedAt": "2026-12-04T09:51:13.972Z",
   "streams": [
     {
-      "id": "AyF9VEGbKQQ",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "title": "【歌枠】19万人耐久！！応援してくれ～～🐢💨【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/AyF9VEGbKQQ/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-03T08:00:52Z",
-      "status": "live"
-    },
-    {
-      "id": "LSThj4tUcmE",
-      "memberId": "pukaama",
-      "member": "ぷかあまぱーく",
-      "title": "【 オフコラボ 】初めてのお泊り…❤",
-      "thumb": "https://i.ytimg.com/vi/LSThj4tUcmE/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-03T11:00:00Z",
-      "status": "upcoming"
-    },
-    {
-      "id": "pnSTro7MCbQ",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "12/3〆🩵 𓊆 誕生日記念グッズ2026 受注受付中！ 𓊇 🩵",
-      "thumb": "https://i.ytimg.com/vi/pnSTro7MCbQ/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-03T14:59:00Z",
+      "id": "en0uqeqsaeo",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 司書のお仕事：魔導図書館を片付けろ！ 】3072冊？余裕。⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/en0uqeqsaeo/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-04T10:00:00Z",
       "status": "upcoming"
     },
     {
@@ -124,13 +106,53 @@
   ],
   "videos": [
     {
-      "id": "AyF9VEGbKQQ",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【歌枠】19万人耐久！！応援してくれ～～🐢💨【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/AyF9VEGbKQQ/hqdefault.jpg?v=6b1112bb",
-      "publishedAt": "2026-12-03T08:00:52Z",
+      "id": "6tiOa-1LscY",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "【 ナマケモノ 】眠雲ツクリのShortsオリ曲歌ってみた！【音ノ瀬らこ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/6tiOa-1LscY/hqdefault.jpg",
+      "publishedAt": "2026-12-04T09:00:29Z",
+      "live": false
+    },
+    {
+      "id": "YIym7zLiYMg",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラ】安全な床を選んで生き残れ！【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/YIym7zLiYMg/hqdefault.jpg",
+      "publishedAt": "2026-12-04T09:00:28Z",
+      "live": false
+    },
+    {
+      "id": "mo509bZjIV4",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "『ハロ/ハワユ』最後までハモリにつられず歌える？【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/mo509bZjIV4/hqdefault.jpg",
+      "publishedAt": "2026-12-04T09:00:15Z",
+      "live": false
+    },
+    {
+      "id": "en0uqeqsaeo",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 司書のお仕事：魔導図書館を片付けろ！ 】3072冊？余裕。⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/en0uqeqsaeo/hqdefault.jpg?v=6b11b77b",
+      "publishedAt": "2026-12-03T18:39:53Z",
+      "live": false
+    },
+    {
+      "id": "ZzVFmzAjtGU",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "channelTitle": "音ノ乃のの / NononoNono",
+      "title": "長い戦いを経て、いざ寝転がり",
+      "thumb": "https://i.ytimg.com/vi/ZzVFmzAjtGU/hqdefault.jpg",
+      "publishedAt": "2026-12-03T15:04:58Z",
       "live": false
     },
     {
@@ -139,8 +161,28 @@
       "member": "ぷかあまぱーく",
       "channelTitle": "ぷかあまぱーく",
       "title": "【 オフコラボ 】初めてのお泊り…❤",
-      "thumb": "https://i.ytimg.com/vi/LSThj4tUcmE/hqdefault.jpg?v=6b110244",
-      "publishedAt": "2026-12-03T05:46:42Z",
+      "thumb": "https://i.ytimg.com/vi/LSThj4tUcmE/hqdefault.jpg",
+      "publishedAt": "2026-12-03T13:13:17Z",
+      "live": false
+    },
+    {
+      "id": "AyF9VEGbKQQ",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【歌枠】19万人耐久！！応援してくれ～～🐢💨【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/AyF9VEGbKQQ/hqdefault.jpg",
+      "publishedAt": "2026-12-03T10:18:40Z",
+      "live": false
+    },
+    {
+      "id": "dB_KyOObKxQ",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "目を閉じて真剣勝負！白熱のリズムバトル！【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/dB_KyOObKxQ/hqdefault.jpg",
+      "publishedAt": "2026-12-03T09:00:17Z",
       "live": false
     },
     {
@@ -362,77 +404,7 @@
       "thumb": "https://i.ytimg.com/vi/9GaLPKl-ono/hqdefault.jpg",
       "publishedAt": "2026-11-29T17:43:22Z",
       "live": false
-    },
-    {
-      "id": "YXYmwhleB04",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 APEX 】ゆるりとキャラ練習！【 ゆらぎゆら/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/YXYmwhleB04/hqdefault.jpg",
-      "publishedAt": "2026-11-29T16:45:28Z",
-      "live": false
-    },
-    {
-      "id": "oHbby6pyjdk",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "channelTitle": "音ノ乃のの / NononoNono",
-      "title": "【#ののとノクターン】第3回のゲストはミセカイ様！┊︎#音ノ乃のの #ののん家",
-      "thumb": "https://i.ytimg.com/vi/oHbby6pyjdk/hqdefault.jpg",
-      "publishedAt": "2026-11-29T13:59:00Z",
-      "live": false
-    },
-    {
-      "id": "9y8AwmTDTFQ",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【歌枠】リクエストタイム多めかも🎶【音ノ瀬らこ /ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/9y8AwmTDTFQ/hqdefault.jpg",
-      "publishedAt": "2026-11-29T13:58:23Z",
-      "live": false
-    },
-    {
-      "id": "cWd96-zgg04",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 雑談 】最近の振り返りと、誕生日グッズにサイン入れ♪【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/cWd96-zgg04/hqdefault.jpg",
-      "publishedAt": "2026-11-29T13:08:57Z",
-      "live": true
-    },
-    {
-      "id": "xugbPnmvuf8",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【マイクラ】真のスナイパーは誰だ！罰ゲーム鬼ごっこをしたらまさかの結果にｗｗｗ",
-      "thumb": "https://i.ytimg.com/vi/xugbPnmvuf8/hqdefault.jpg",
-      "publishedAt": "2026-11-29T10:00:06Z",
-      "live": false
-    },
-    {
-      "id": "EWkwqV4SYrk",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "〖 ゼルダの伝説 時のオカリナ 〗おいおいどうなっちまったんだこの世界は#4〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/EWkwqV4SYrk/hqdefault.jpg",
-      "publishedAt": "2026-11-29T09:17:30Z",
-      "live": false
     }
   ],
-  "live": [
-    {
-      "id": "AyF9VEGbKQQ",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "title": "【歌枠】19万人耐久！！応援してくれ～～🐢💨【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/AyF9VEGbKQQ/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-03T08:00:52Z",
-      "status": "live"
-    }
-  ]
+  "live": []
 }
