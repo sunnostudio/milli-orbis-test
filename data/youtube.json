@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:43:48.168Z",
+  "updatedAt": "2026-12-06T16:05:15.103Z",
   "streams": [
     {
       "id": "GS1Wp0TDkEc",
@@ -96,6 +96,46 @@
     }
   ],
   "videos": [
+    {
+      "id": "FYf8uQaHmsE",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【歌枠】日曜日の楽しいカラオケタイム～🎤【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/FYf8uQaHmsE/hqdefault.jpg",
+      "publishedAt": "2026-12-06T10:39:43Z",
+      "live": false
+    },
+    {
+      "id": "qPga-3fvhXU",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【チンチロ】勝っても地獄！？ご褒美と罰ゲームをかけた運ゲーがヤバすぎたwww",
+      "thumb": "https://i.ytimg.com/vi/qPga-3fvhXU/hqdefault.jpg",
+      "publishedAt": "2026-12-06T10:00:08Z",
+      "live": false
+    },
+    {
+      "id": "snA4UnW1kSM",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラ】犯人はどこにいる！？アートから隠れ場所を特定せよ！【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/snA4UnW1kSM/hqdefault.jpg",
+      "publishedAt": "2026-12-06T09:00:37Z",
+      "live": false
+    },
+    {
+      "id": "Q6qQvPvo3h8",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "【右左どっち？】「ブリキノダンス」みんなで歌ってみた！【眠雲ツクリ/ミリプロ】#歌ってみた #VTuber #ブリキノダンス  #ボカロ",
+      "thumb": "https://i.ytimg.com/vi/Q6qQvPvo3h8/hqdefault.jpg",
+      "publishedAt": "2026-12-06T09:00:18Z",
+      "live": false
+    },
     {
       "id": "Ar9NVLZCxGA",
       "memberId": "pukaama",
@@ -277,16 +317,6 @@
       "live": false
     },
     {
-      "id": "aShaT0-aA2s",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【マイクラ】やりたい放題！絶対行動ゲーム！【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/aShaT0-aA2s/hqdefault.jpg",
-      "publishedAt": "2026-12-02T09:00:09Z",
-      "live": false
-    },
-    {
       "id": "6Ckz_JeS7zk",
       "memberId": "nono",
       "member": "音ノ乃のの",
@@ -364,36 +394,6 @@
       "title": "【Minecraft】絵画の中に入れる不思議な美術館から脱出せよ！｜現世忘れの美術館【ゆらぎゆら／ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/mAjebRgUvds/hqdefault.jpg",
       "publishedAt": "2026-12-01T14:29:14Z",
-      "live": false
-    },
-    {
-      "id": "DQwBfL2LQZc",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "【君は読める？】ボカロ歌詞漢字クイズ✏️【眠雲ツクリ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/DQwBfL2LQZc/hqdefault.jpg",
-      "publishedAt": "2026-12-01T09:00:28Z",
-      "live": false
-    },
-    {
-      "id": "ER-tkUst8Z0",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【アニメ】ひとくちちょうだい！ #ミリプロ #anime",
-      "thumb": "https://i.ytimg.com/vi/ER-tkUst8Z0/hqdefault.jpg",
-      "publishedAt": "2026-12-01T09:00:09Z",
-      "live": false
-    },
-    {
-      "id": "jf3PjID7JpE",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "【#にじぷかぬふ誕生日2026】お披露目＆告知あり！✨浮かれぬふです！",
-      "thumb": "https://i.ytimg.com/vi/jf3PjID7JpE/hqdefault.jpg",
-      "publishedAt": "2026-11-30T12:05:21Z",
       "live": false
     }
   ],
