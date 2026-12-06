@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:29:15.002Z",
+  "updatedAt": "2026-12-05T16:03:02.941Z",
   "streams": [
     {
       "id": "GS1Wp0TDkEc",
@@ -96,6 +96,46 @@
     }
   ],
   "videos": [
+    {
+      "id": "Ar9NVLZCxGA",
+      "memberId": "pukaama",
+      "member": "ぷかあまぱーく",
+      "channelTitle": "ぷかあまぱーく",
+      "title": "【ドッキリ検証】甘狼このみの配信なのに、実は描いている人が違ったら視聴者は気づく？【お絵描き】",
+      "thumb": "https://i.ytimg.com/vi/Ar9NVLZCxGA/hqdefault.jpg",
+      "publishedAt": "2026-12-05T10:30:08Z",
+      "live": true
+    },
+    {
+      "id": "rHwKjqLpaSo",
+      "memberId": "mayoi",
+      "member": "旋風マヨイ",
+      "channelTitle": "旋風マヨイ / TsumujiMayoi",
+      "title": "【最後は超高音⁉️】だんだんキーが上がるロストワンの号哭【旋風マヨイ/ミリプロ】#歌ってみた",
+      "thumb": "https://i.ytimg.com/vi/rHwKjqLpaSo/hqdefault.jpg",
+      "publishedAt": "2026-12-05T09:02:03Z",
+      "live": false
+    },
+    {
+      "id": "n4aSJXRSkYY",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【ボカロ懐メロ大集合‼️】2012年ボカロ曲メドレー 歌ってみた！！！ 【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/n4aSJXRSkYY/hqdefault.jpg",
+      "publishedAt": "2026-12-05T09:01:05Z",
+      "live": false
+    },
+    {
+      "id": "2yH5LKdOJVc",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【アニメ】ジェスチャーゲーム #ミリプロ #anime",
+      "thumb": "https://i.ytimg.com/vi/2yH5LKdOJVc/hqdefault.jpg",
+      "publishedAt": "2026-12-05T09:00:35Z",
+      "live": false
+    },
     {
       "id": "-X8LUQbRZuQ",
       "memberId": "raco",
@@ -354,46 +394,6 @@
       "title": "【#にじぷかぬふ誕生日2026】お披露目＆告知あり！✨浮かれぬふです！",
       "thumb": "https://i.ytimg.com/vi/jf3PjID7JpE/hqdefault.jpg",
       "publishedAt": "2026-11-30T12:05:21Z",
-      "live": false
-    },
-    {
-      "id": "PQaZLjczEGQ",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "キミに100パーセント / 虹深°ぬふ（cover）",
-      "thumb": "https://i.ytimg.com/vi/PQaZLjczEGQ/hqdefault.jpg",
-      "publishedAt": "2026-11-30T12:00:14Z",
-      "live": false
-    },
-    {
-      "id": "eXSUdH4M4Lk",
-      "memberId": "pukaama",
-      "member": "ぷかあまぱーく",
-      "channelTitle": "ぷかあまぱーく",
-      "title": "【ドッキリ検証】偽企画中に誕生日ポスターを忍び込ませたらぬふはどんな反応をする？",
-      "thumb": "https://i.ytimg.com/vi/eXSUdH4M4Lk/hqdefault.jpg",
-      "publishedAt": "2026-11-30T10:00:08Z",
-      "live": false
-    },
-    {
-      "id": "ArLXqYepT2A",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "汚部屋の片付けをするVTuberのリアル",
-      "thumb": "https://i.ytimg.com/vi/ArLXqYepT2A/hqdefault.jpg",
-      "publishedAt": "2026-11-30T09:00:01Z",
-      "live": false
-    },
-    {
-      "id": "LRvOLMX9Ef0",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【マイクラ】わずかな足跡がヒント！隠れた犯人を見つけろ！【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/LRvOLMX9Ef0/hqdefault.jpg",
-      "publishedAt": "2026-11-30T09:00:01Z",
       "live": false
     }
   ],
