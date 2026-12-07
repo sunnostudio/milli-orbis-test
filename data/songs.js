@@ -3140,6 +3140,17 @@ window.SONGS = {
       }
     },
     {
+      "title": "メランコリーキッチン",
+      "key": "メランコリキッチン",
+      "urls": [
+        {
+          "id": "d8GHIy2N9zw",
+          "memberId": "nono",
+          "publishedAt": "2026-12-07"
+        }
+      ]
+    },
+    {
       "title": "slash",
       "key": "slashyama",
       "urls": [
