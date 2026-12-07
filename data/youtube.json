@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-06T16:05:15.103Z",
+  "updatedAt": "2026-12-07T00:51:07.772Z",
   "streams": [
+    {
+      "id": "3II2FazqeBE",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "title": "【Brick by Brick: Tidy Up the Small Town!】深夜のチルゲーは最高です【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/3II2FazqeBE/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-07T13:00:00Z",
+      "status": "upcoming"
+    },
     {
       "id": "GS1Wp0TDkEc",
       "memberId": "akubi",
@@ -96,6 +105,16 @@
     }
   ],
   "videos": [
+    {
+      "id": "3II2FazqeBE",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "【Brick by Brick: Tidy Up the Small Town!】深夜のチルゲーは最高です【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/3II2FazqeBE/hqdefault.jpg?v=6b15bf94",
+      "publishedAt": "2026-12-06T20:03:30Z",
+      "live": false
+    },
     {
       "id": "FYf8uQaHmsE",
       "memberId": "aoi",
@@ -385,16 +404,6 @@
       "thumb": "https://i.ytimg.com/vi/XuTIWtNj1DA/hqdefault.jpg",
       "publishedAt": "2026-12-01T15:18:21Z",
       "live": true
-    },
-    {
-      "id": "mAjebRgUvds",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【Minecraft】絵画の中に入れる不思議な美術館から脱出せよ！｜現世忘れの美術館【ゆらぎゆら／ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/mAjebRgUvds/hqdefault.jpg",
-      "publishedAt": "2026-12-01T14:29:14Z",
-      "live": false
     }
   ],
   "live": []

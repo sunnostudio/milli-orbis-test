@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-songs.js（変更しないでください） */
 window.SONGS = {
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-07",
   "official": [
     {
       "id": "Dj9D6ZA2bDo",
