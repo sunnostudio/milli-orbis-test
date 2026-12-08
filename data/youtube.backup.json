@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:51:07.772Z",
+  "updatedAt": "2026-12-07T20:27:13.385Z",
   "streams": [
     {
       "id": "3II2FazqeBE",
@@ -7,8 +7,8 @@
       "member": "鹿乃まほろ",
       "title": "【Brick by Brick: Tidy Up the Small Town!】深夜のチルゲーは最高です【鹿乃まほろ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/3II2FazqeBE/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-07T13:00:00Z",
-      "status": "upcoming"
+      "scheduledStartTime": "2026-12-07T13:03:17Z",
+      "status": "live"
     },
     {
       "id": "GS1Wp0TDkEc",
@@ -112,7 +112,37 @@
       "channelTitle": "鹿乃まほろ / Kano Mahoro",
       "title": "【Brick by Brick: Tidy Up the Small Town!】深夜のチルゲーは最高です【鹿乃まほろ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/3II2FazqeBE/hqdefault.jpg?v=6b15bf94",
-      "publishedAt": "2026-12-06T20:03:30Z",
+      "publishedAt": "2026-12-07T13:03:17Z",
+      "live": false
+    },
+    {
+      "id": "ZOZLJq_alh8",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
+      "title": "疑　似　サ　イ　ン　会",
+      "thumb": "https://i.ytimg.com/vi/ZOZLJq_alh8/hqdefault.jpg",
+      "publishedAt": "2026-12-07T12:22:15Z",
+      "live": false
+    },
+    {
+      "id": "d8GHIy2N9zw",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "channelTitle": "音ノ乃のの / NononoNono",
+      "title": "メランコリーキッチン covered by 音ノ乃のの",
+      "thumb": "https://i.ytimg.com/vi/d8GHIy2N9zw/hqdefault.jpg",
+      "publishedAt": "2026-12-07T12:00:24Z",
+      "live": false
+    },
+    {
+      "id": "MVeOgS0ky04",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【アニメ】普通VS天才 #ミリプロ #anime",
+      "thumb": "https://i.ytimg.com/vi/MVeOgS0ky04/hqdefault.jpg",
+      "publishedAt": "2026-12-07T09:00:28Z",
       "live": false
     },
     {
@@ -276,16 +306,6 @@
       "live": false
     },
     {
-      "id": "dB_KyOObKxQ",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "目を閉じて真剣勝負！白熱のリズムバトル！【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/dB_KyOObKxQ/hqdefault.jpg",
-      "publishedAt": "2026-12-03T09:00:17Z",
-      "live": false
-    },
-    {
       "id": "P-8JXsD-6-8",
       "memberId": "nuhu",
       "member": "虹深°ぬふ",
@@ -384,27 +404,17 @@
       "thumb": "https://i.ytimg.com/vi/eezQrEY6xx0/hqdefault.jpg",
       "publishedAt": "2026-12-01T19:35:31Z",
       "live": false
-    },
-    {
-      "id": "Pb5-0G-bpgY",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "〖 ゼルダの伝説 時のオカリナ 〗神殿Vlog撮りまくるぞ#5〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/Pb5-0G-bpgY/hqdefault.jpg",
-      "publishedAt": "2026-12-01T16:48:18Z",
-      "live": false
-    },
-    {
-      "id": "XuTIWtNj1DA",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【雑談】みんな何か買った？おすすめ教えて欲しい～！【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/XuTIWtNj1DA/hqdefault.jpg",
-      "publishedAt": "2026-12-01T15:18:21Z",
-      "live": true
     }
   ],
-  "live": []
+  "live": [
+    {
+      "id": "3II2FazqeBE",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "title": "【Brick by Brick: Tidy Up the Small Town!】深夜のチルゲーは最高です【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/3II2FazqeBE/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-07T13:03:17Z",
+      "status": "live"
+    }
+  ]
 }
