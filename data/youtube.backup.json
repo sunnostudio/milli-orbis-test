@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-07T20:27:13.385Z",
+  "updatedAt": "2026-12-08T19:15:11.111Z",
   "streams": [
-    {
-      "id": "3II2FazqeBE",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "title": "【Brick by Brick: Tidy Up the Small Town!】深夜のチルゲーは最高です【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/3II2FazqeBE/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-07T13:03:17Z",
-      "status": "live"
-    },
     {
       "id": "GS1Wp0TDkEc",
       "memberId": "akubi",
@@ -106,13 +97,93 @@
   ],
   "videos": [
     {
+      "id": "Gyd16O1sLlM",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 VALORANT 】ぬふとコンペ行くにょ⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/Gyd16O1sLlM/hqdefault.jpg",
+      "publishedAt": "2026-12-08T15:12:35Z",
+      "live": false
+    },
+    {
+      "id": "n352wHV8CgM",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "channelTitle": "音ノ乃のの / NononoNono",
+      "title": "【歌枠】歌いますよ～┊︎#音ノ乃のの #ののん家",
+      "thumb": "https://i.ytimg.com/vi/n352wHV8CgM/hqdefault.jpg",
+      "publishedAt": "2026-12-08T13:34:18Z",
+      "live": false
+    },
+    {
+      "id": "-gwxiBNnFbQ",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 雑談 〗いい加減にできる？〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/-gwxiBNnFbQ/hqdefault.jpg",
+      "publishedAt": "2026-12-08T13:21:53Z",
+      "live": true
+    },
+    {
+      "id": "Khob-VjYbmI",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
+      "title": "イラストを再現！？ふたごのアバターを着せ替えて遊べるアプリが神すぎた✨【ポケコロツイン】",
+      "thumb": "https://i.ytimg.com/vi/Khob-VjYbmI/hqdefault.jpg",
+      "publishedAt": "2026-12-08T10:00:09Z",
+      "live": false
+    },
+    {
+      "id": "b2f3hQPtSVo",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【ボカロ難読歌詞クイズ】最後の問題むずすぎ！？！【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/b2f3hQPtSVo/hqdefault.jpg",
+      "publishedAt": "2026-12-08T09:01:30Z",
+      "live": false
+    },
+    {
+      "id": "Ax9H7wjs-dE",
+      "memberId": "koma",
+      "member": "小廻こま",
+      "channelTitle": "小廻こま / Komawari Koma",
+      "title": "【ダンスホール】だんだんハモって歌ってみた！【小廻こま/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/Ax9H7wjs-dE/hqdefault.jpg",
+      "publishedAt": "2026-12-08T09:00:37Z",
+      "live": false
+    },
+    {
+      "id": "MYNsBZdZS38",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラ】ダイヤ争奪戦に裏切り者が現れた！？【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/MYNsBZdZS38/hqdefault.jpg",
+      "publishedAt": "2026-12-08T09:00:20Z",
+      "live": false
+    },
+    {
+      "id": "BUF3oAtYfw0",
+      "memberId": "mayoi",
+      "member": "旋風マヨイ",
+      "channelTitle": "旋風マヨイ / TsumujiMayoi",
+      "title": "【重大発表‼️】『金曜日のおはよう』歌ってみた【旋風マヨイ/ミリプロ】#新人vtuber",
+      "thumb": "https://i.ytimg.com/vi/BUF3oAtYfw0/hqdefault.jpg",
+      "publishedAt": "2026-12-08T09:00:18Z",
+      "live": false
+    },
+    {
       "id": "3II2FazqeBE",
       "memberId": "mahoro",
       "member": "鹿乃まほろ",
       "channelTitle": "鹿乃まほろ / Kano Mahoro",
       "title": "【Brick by Brick: Tidy Up the Small Town!】深夜のチルゲーは最高です【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/3II2FazqeBE/hqdefault.jpg?v=6b15bf94",
-      "publishedAt": "2026-12-07T13:03:17Z",
+      "thumb": "https://i.ytimg.com/vi/3II2FazqeBE/hqdefault.jpg",
+      "publishedAt": "2026-12-07T22:27:11Z",
       "live": false
     },
     {
@@ -256,16 +327,6 @@
       "live": false
     },
     {
-      "id": "YIym7zLiYMg",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【マイクラ】安全な床を選んで生き残れ！【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/YIym7zLiYMg/hqdefault.jpg",
-      "publishedAt": "2026-12-04T09:00:28Z",
-      "live": false
-    },
-    {
       "id": "mo509bZjIV4",
       "memberId": "mahoro",
       "member": "鹿乃まほろ",
@@ -334,87 +395,7 @@
       "thumb": "https://i.ytimg.com/vi/GS1Wp0TDkEc/hqdefault.jpg?v=6b10071c",
       "publishedAt": "2026-12-02T11:55:06Z",
       "live": false
-    },
-    {
-      "id": "Wf29BEGx9vg",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【らこちゃんのオリ曲に挑戦⁉️】ラストは超高音！！『ボルケーの！』歌ってみた！【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/Wf29BEGx9vg/hqdefault.jpg",
-      "publishedAt": "2026-12-02T09:01:01Z",
-      "live": false
-    },
-    {
-      "id": "wWYITj2rwVE",
-      "memberId": "mayoi",
-      "member": "旋風マヨイ",
-      "channelTitle": "旋風マヨイ / TsumujiMayoi",
-      "title": "【検証‼️】『ラヴィ』が出るたびにキーを下げてラヴィ歌ってみた【旋風マヨイ/ミリプロ】#歌ってみた",
-      "thumb": "https://i.ytimg.com/vi/wWYITj2rwVE/hqdefault.jpg",
-      "publishedAt": "2026-12-02T09:00:10Z",
-      "live": false
-    },
-    {
-      "id": "6Ckz_JeS7zk",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "channelTitle": "音ノ乃のの / NononoNono",
-      "title": "MTGまでスマホでゴロゴロ",
-      "thumb": "https://i.ytimg.com/vi/6Ckz_JeS7zk/hqdefault.jpg",
-      "publishedAt": "2026-12-02T08:00:40Z",
-      "live": false
-    },
-    {
-      "id": "nqIi8-KU7CI",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【雑談】朝活～！12月もよろしくお願いします～🐢💨【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/nqIi8-KU7CI/hqdefault.jpg",
-      "publishedAt": "2026-12-02T00:23:10Z",
-      "live": true
-    },
-    {
-      "id": "28sWbaiMtbA",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【歌枠】朝から元気をおすそわけ～！！【音ノ瀬らこ /ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/28sWbaiMtbA/hqdefault.jpg",
-      "publishedAt": "2026-12-02T00:21:18Z",
-      "live": false
-    },
-    {
-      "id": "yiKmWvKDU7U",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【歌枠】朝から元気をおすそわけ～！！【音ノ瀬らこ /ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/yiKmWvKDU7U/hqdefault.jpg",
-      "publishedAt": "2026-12-01T22:37:19Z",
-      "live": false
-    },
-    {
-      "id": "eezQrEY6xx0",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 APEX 】夜更かしゆるらんく、ゴールド目指して【 ゆらぎゆら/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/eezQrEY6xx0/hqdefault.jpg",
-      "publishedAt": "2026-12-01T19:35:31Z",
-      "live": false
     }
   ],
-  "live": [
-    {
-      "id": "3II2FazqeBE",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "title": "【Brick by Brick: Tidy Up the Small Town!】深夜のチルゲーは最高です【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/3II2FazqeBE/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-07T13:03:17Z",
-      "status": "live"
-    }
-  ]
+  "live": []
 }

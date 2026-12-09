@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-08T19:15:11.111Z",
+  "updatedAt": "2026-12-09T21:56:54.552Z",
   "streams": [
+    {
+      "id": "L6_A7RBE5y0",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【PUKEY GODDESS SHOT TRICK】話題のヤンデレ悪魔と飲み比べ対決！？子供は見ちゃダメ♡【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/L6_A7RBE5y0/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-10T12:00:00Z",
+      "status": "upcoming"
+    },
     {
       "id": "GS1Wp0TDkEc",
       "memberId": "akubi",
@@ -97,6 +106,66 @@
   ],
   "videos": [
     {
+      "id": "L6_A7RBE5y0",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【PUKEY GODDESS SHOT TRICK】話題のヤンデレ悪魔と飲み比べ対決！？子供は見ちゃダメ♡【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/L6_A7RBE5y0/hqdefault.jpg?v=6b197ef1",
+      "publishedAt": "2026-12-09T16:10:58Z",
+      "live": false
+    },
+    {
+      "id": "TkAxQl9XdOw",
+      "memberId": "liz",
+      "member": "雨夜リズ",
+      "channelTitle": "雨夜リズ / Amayo Liz",
+      "title": "【歌枠】ついに配信ができるぞーー‼️【雨夜リズ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/TkAxQl9XdOw/hqdefault.jpg",
+      "publishedAt": "2026-12-09T15:44:06Z",
+      "live": true
+    },
+    {
+      "id": "Tm-xPnBR2Bo",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "channelTitle": "音ノ乃のの / NononoNono",
+      "title": "【歌枠】今日はさすがにのんびりだからね┊︎#音ノ乃のの #ののん家",
+      "thumb": "https://i.ytimg.com/vi/Tm-xPnBR2Bo/hqdefault.jpg",
+      "publishedAt": "2026-12-09T15:41:23Z",
+      "live": false
+    },
+    {
+      "id": "gvPBQhhJcUk",
+      "memberId": "koma",
+      "member": "小廻こま",
+      "channelTitle": "小廻こま / Komawari Koma",
+      "title": "【みんなは読める?】ボカロ難読歌詞クイズ！【小廻こま/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/gvPBQhhJcUk/hqdefault.jpg",
+      "publishedAt": "2026-12-09T09:00:39Z",
+      "live": false
+    },
+    {
+      "id": "qrY8rez_e3I",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【あおいちゃんと】1文字目で何の曲か当てろ！【夕霧レイ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/qrY8rez_e3I/hqdefault.jpg",
+      "publishedAt": "2026-12-09T09:00:16Z",
+      "live": false
+    },
+    {
+      "id": "ooqLZvuMlJs",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラ】テトリスに潰されずゴールを目指せ！【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/ooqLZvuMlJs/hqdefault.jpg",
+      "publishedAt": "2026-12-09T09:00:16Z",
+      "live": false
+    },
+    {
       "id": "Gyd16O1sLlM",
       "memberId": "rei",
       "member": "夕霧レイ",
@@ -174,6 +243,16 @@
       "title": "【重大発表‼️】『金曜日のおはよう』歌ってみた【旋風マヨイ/ミリプロ】#新人vtuber",
       "thumb": "https://i.ytimg.com/vi/BUF3oAtYfw0/hqdefault.jpg",
       "publishedAt": "2026-12-08T09:00:18Z",
+      "live": false
+    },
+    {
+      "id": "TPAiqUKKLdc",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "？？？ / 音ノ瀬らこ (cover)",
+      "thumb": "https://i.ytimg.com/vi/TPAiqUKKLdc/hqdefault.jpg",
+      "publishedAt": "2026-12-08T00:29:05Z",
       "live": false
     },
     {
@@ -287,16 +366,6 @@
       "live": false
     },
     {
-      "id": "2yH5LKdOJVc",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【アニメ】ジェスチャーゲーム #ミリプロ #anime",
-      "thumb": "https://i.ytimg.com/vi/2yH5LKdOJVc/hqdefault.jpg",
-      "publishedAt": "2026-12-05T09:00:35Z",
-      "live": false
-    },
-    {
       "id": "-X8LUQbRZuQ",
       "memberId": "raco",
       "member": "音ノ瀬らこ",
@@ -334,66 +403,6 @@
       "title": "『ハロ/ハワユ』最後までハモリにつられず歌える？【鹿乃まほろ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/mo509bZjIV4/hqdefault.jpg",
       "publishedAt": "2026-12-04T09:00:15Z",
-      "live": false
-    },
-    {
-      "id": "ZzVFmzAjtGU",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "channelTitle": "音ノ乃のの / NononoNono",
-      "title": "長い戦いを経て、いざ寝転がり",
-      "thumb": "https://i.ytimg.com/vi/ZzVFmzAjtGU/hqdefault.jpg",
-      "publishedAt": "2026-12-03T15:04:58Z",
-      "live": false
-    },
-    {
-      "id": "LSThj4tUcmE",
-      "memberId": "pukaama",
-      "member": "ぷかあまぱーく",
-      "channelTitle": "ぷかあまぱーく",
-      "title": "【 オフコラボ 】初めてのお泊り…❤",
-      "thumb": "https://i.ytimg.com/vi/LSThj4tUcmE/hqdefault.jpg",
-      "publishedAt": "2026-12-03T13:13:17Z",
-      "live": false
-    },
-    {
-      "id": "AyF9VEGbKQQ",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【歌枠】19万人耐久！！応援してくれ～～🐢💨【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/AyF9VEGbKQQ/hqdefault.jpg",
-      "publishedAt": "2026-12-03T10:18:40Z",
-      "live": false
-    },
-    {
-      "id": "P-8JXsD-6-8",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "【作業雑談】忙し期の間、君らと話したいよな",
-      "thumb": "https://i.ytimg.com/vi/P-8JXsD-6-8/hqdefault.jpg",
-      "publishedAt": "2026-12-02T15:40:32Z",
-      "live": true
-    },
-    {
-      "id": "L1eIG3FGLdE",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 NTE 】Ver.1.5だああああ！待望のExeがきたぞ！新コンテンツも盛りだくさん！【 ゆらぎゆら/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/L1eIG3FGLdE/hqdefault.jpg",
-      "publishedAt": "2026-12-02T14:36:46Z",
-      "live": false
-    },
-    {
-      "id": "GS1Wp0TDkEc",
-      "memberId": "akubi",
-      "member": "あくび・でもんすぺーど",
-      "channelTitle": "あくび・でもんすぺーど / Akubi Demonspade",
-      "title": "わんわんにゃんにゃんグッズ受付中👿♠️",
-      "thumb": "https://i.ytimg.com/vi/GS1Wp0TDkEc/hqdefault.jpg?v=6b10071c",
-      "publishedAt": "2026-12-02T11:55:06Z",
       "live": false
     }
   ],

@@ -1,6 +1,14 @@
 /* 自動生成: node scripts/fetch-karaoke.js（変更しないでください） */
 window.KARAOKE = [
   {
+    "id": "TkAxQl9XdOw",
+    "memberId": "liz",
+    "publishedAt": "2026-12-09",
+    "title": "【歌枠】ついに配信ができるぞーー‼️【雨夜リズ/ミリプロ】",
+    "duration": 9408,
+    "songs": []
+  },
+  {
     "id": "-X8LUQbRZuQ",
     "memberId": "raco",
     "publishedAt": "2026-12-04",
