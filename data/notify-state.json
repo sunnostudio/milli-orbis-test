@@ -1183,7 +1183,9 @@
     "news:p096x5": 1,
     "news:4ptme2": 1,
     "news:1dljtni": 1,
-    "news:twb3kg": 1
+    "news:twb3kg": 1,
+    "news:cmhvfv": 1,
+    "news:pf7vxl": 1
   },
   "digests": {
     "2026-10-04-goods-deadline": 0,
@@ -1321,6 +1323,8 @@
     "2026-12-10-goods-deadline": 0,
     "2026-12-10-events-today": 1,
     "2026-12-11-goods-deadline": 0,
-    "2026-12-11-events-today": 1
+    "2026-12-11-events-today": 1,
+    "2026-12-12-goods-deadline": 0,
+    "2026-12-12-events-today": 1
   }
 }
