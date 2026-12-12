@@ -1,13 +1,22 @@
 {
-  "updatedAt": "2026-12-09T21:56:54.552Z",
+  "updatedAt": "2026-12-10T23:42:23.242Z",
   "streams": [
     {
-      "id": "L6_A7RBE5y0",
+      "id": "6KKYZq0zp3g",
       "memberId": "yura",
       "member": "ゆらぎゆら",
-      "title": "【PUKEY GODDESS SHOT TRICK】話題のヤンデレ悪魔と飲み比べ対決！？子供は見ちゃダメ♡【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/L6_A7RBE5y0/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-10T12:00:00Z",
+      "title": "【 Minecraft 】ダイヤ1000個耐久！？【 ゆらぎゆら/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/6KKYZq0zp3g/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-11T09:00:00Z",
+      "status": "upcoming"
+    },
+    {
+      "id": "YKI7QO-ZJJI",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【 APEX 】フルパえぺ♪わちゃわちゃするぞ！ w/音ノ瀬らこ,海琳あおい【 ゆらぎゆら/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/YKI7QO-ZJJI/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-12T03:00:00Z",
       "status": "upcoming"
     },
     {
@@ -106,13 +115,103 @@
   ],
   "videos": [
     {
+      "id": "HJeCe1tH4lA",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 ゼルダの伝説 時のオカリナ 〗ラスト神殿...!?#6〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/HJeCe1tH4lA/hqdefault.jpg",
+      "publishedAt": "2026-12-10T16:39:02Z",
+      "live": false
+    },
+    {
+      "id": "YKI7QO-ZJJI",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【 APEX 】フルパえぺ♪わちゃわちゃするぞ！ w/音ノ瀬らこ,海琳あおい【 ゆらぎゆら/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/YKI7QO-ZJJI/hqdefault.jpg?v=6b1ac988",
+      "publishedAt": "2026-12-10T15:47:20Z",
+      "live": false
+    },
+    {
+      "id": "qV72oHj7s4A",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【雑談】すぱちゃを読んだり喋りたいよなァ",
+      "thumb": "https://i.ytimg.com/vi/qV72oHj7s4A/hqdefault.jpg",
+      "publishedAt": "2026-12-10T15:09:11Z",
+      "live": true
+    },
+    {
+      "id": "6KKYZq0zp3g",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【 Minecraft 】ダイヤ1000個耐久！？【 ゆらぎゆら/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/6KKYZq0zp3g/hqdefault.jpg?v=6b1ac08f",
+      "publishedAt": "2026-12-10T15:09:01Z",
+      "live": false
+    },
+    {
       "id": "L6_A7RBE5y0",
       "memberId": "yura",
       "member": "ゆらぎゆら",
       "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
       "title": "【PUKEY GODDESS SHOT TRICK】話題のヤンデレ悪魔と飲み比べ対決！？子供は見ちゃダメ♡【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/L6_A7RBE5y0/hqdefault.jpg?v=6b197ef1",
-      "publishedAt": "2026-12-09T16:10:58Z",
+      "thumb": "https://i.ytimg.com/vi/L6_A7RBE5y0/hqdefault.jpg",
+      "publishedAt": "2026-12-10T15:06:05Z",
+      "live": false
+    },
+    {
+      "id": "IH1sRgAaRhM",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【 APEX 】リロードをしろ！！！！ゆるっとランク♪目指せゴールド！【 ゆらぎゆら/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/IH1sRgAaRhM/hqdefault.jpg",
+      "publishedAt": "2026-12-10T13:58:12Z",
+      "live": false
+    },
+    {
+      "id": "8UwPwFT6v0E",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "『晴る』歌ってみた【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/8UwPwFT6v0E/hqdefault.jpg",
+      "publishedAt": "2026-12-10T09:00:27Z",
+      "live": false
+    },
+    {
+      "id": "rSsSLHtFwNE",
+      "memberId": "liz",
+      "member": "雨夜リズ",
+      "channelTitle": "雨夜リズ / Amayo Liz",
+      "title": "【4人で】だんだんハモる『アンノウン・マザーグース』歌ってみた#shorts 【雨夜リズ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/rSsSLHtFwNE/hqdefault.jpg",
+      "publishedAt": "2026-12-10T09:00:26Z",
+      "live": false
+    },
+    {
+      "id": "gfzPMMrT6M0",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【ワードウルフ】1人だけ違うお題でもバレずに話せる？【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/gfzPMMrT6M0/hqdefault.jpg",
+      "publishedAt": "2026-12-10T09:00:26Z",
+      "live": false
+    },
+    {
+      "id": "ADs3STkVaVQ",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【夕霧レイと】1文字で曲を当てるゲームやってみた！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/ADs3STkVaVQ/hqdefault.jpg",
+      "publishedAt": "2026-12-10T09:00:05Z",
       "live": false
     },
     {
@@ -313,96 +412,6 @@
       "title": "【チンチロ】勝っても地獄！？ご褒美と罰ゲームをかけた運ゲーがヤバすぎたwww",
       "thumb": "https://i.ytimg.com/vi/qPga-3fvhXU/hqdefault.jpg",
       "publishedAt": "2026-12-06T10:00:08Z",
-      "live": false
-    },
-    {
-      "id": "snA4UnW1kSM",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【マイクラ】犯人はどこにいる！？アートから隠れ場所を特定せよ！【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/snA4UnW1kSM/hqdefault.jpg",
-      "publishedAt": "2026-12-06T09:00:37Z",
-      "live": false
-    },
-    {
-      "id": "Q6qQvPvo3h8",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "【右左どっち？】「ブリキノダンス」みんなで歌ってみた！【眠雲ツクリ/ミリプロ】#歌ってみた #VTuber #ブリキノダンス  #ボカロ",
-      "thumb": "https://i.ytimg.com/vi/Q6qQvPvo3h8/hqdefault.jpg",
-      "publishedAt": "2026-12-06T09:00:18Z",
-      "live": false
-    },
-    {
-      "id": "Ar9NVLZCxGA",
-      "memberId": "pukaama",
-      "member": "ぷかあまぱーく",
-      "channelTitle": "ぷかあまぱーく",
-      "title": "【ドッキリ検証】甘狼このみの配信なのに、実は描いている人が違ったら視聴者は気づく？【お絵描き】",
-      "thumb": "https://i.ytimg.com/vi/Ar9NVLZCxGA/hqdefault.jpg",
-      "publishedAt": "2026-12-05T10:30:08Z",
-      "live": true
-    },
-    {
-      "id": "rHwKjqLpaSo",
-      "memberId": "mayoi",
-      "member": "旋風マヨイ",
-      "channelTitle": "旋風マヨイ / TsumujiMayoi",
-      "title": "【最後は超高音⁉️】だんだんキーが上がるロストワンの号哭【旋風マヨイ/ミリプロ】#歌ってみた",
-      "thumb": "https://i.ytimg.com/vi/rHwKjqLpaSo/hqdefault.jpg",
-      "publishedAt": "2026-12-05T09:02:03Z",
-      "live": false
-    },
-    {
-      "id": "n4aSJXRSkYY",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【ボカロ懐メロ大集合‼️】2012年ボカロ曲メドレー 歌ってみた！！！ 【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/n4aSJXRSkYY/hqdefault.jpg",
-      "publishedAt": "2026-12-05T09:01:05Z",
-      "live": false
-    },
-    {
-      "id": "-X8LUQbRZuQ",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【歌枠】機材新しくしてみた！【音ノ瀬らこ /ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/-X8LUQbRZuQ/hqdefault.jpg",
-      "publishedAt": "2026-12-04T16:05:28Z",
-      "live": false
-    },
-    {
-      "id": "en0uqeqsaeo",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 司書のお仕事：魔導図書館を片付けろ！ 】3072冊？余裕。⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/en0uqeqsaeo/hqdefault.jpg",
-      "publishedAt": "2026-12-04T14:48:02Z",
-      "live": false
-    },
-    {
-      "id": "6tiOa-1LscY",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【 ナマケモノ 】眠雲ツクリのShortsオリ曲歌ってみた！【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/6tiOa-1LscY/hqdefault.jpg",
-      "publishedAt": "2026-12-04T09:00:29Z",
-      "live": false
-    },
-    {
-      "id": "mo509bZjIV4",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "『ハロ/ハワユ』最後までハモリにつられず歌える？【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/mo509bZjIV4/hqdefault.jpg",
-      "publishedAt": "2026-12-04T09:00:15Z",
       "live": false
     }
   ],

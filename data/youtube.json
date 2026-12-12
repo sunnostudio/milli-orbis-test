@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-10T23:42:23.242Z",
+  "updatedAt": "2026-12-12T00:04:37.340Z",
   "streams": [
-    {
-      "id": "6KKYZq0zp3g",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【 Minecraft 】ダイヤ1000個耐久！？【 ゆらぎゆら/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/6KKYZq0zp3g/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-11T09:00:00Z",
-      "status": "upcoming"
-    },
     {
       "id": "YKI7QO-ZJJI",
       "memberId": "yura",
@@ -17,6 +8,24 @@
       "title": "【 APEX 】フルパえぺ♪わちゃわちゃするぞ！ w/音ノ瀬らこ,海琳あおい【 ゆらぎゆら/ミリプロ 】",
       "thumb": "https://i.ytimg.com/vi/YKI7QO-ZJJI/hqdefault.jpg",
       "scheduledStartTime": "2026-12-12T03:00:00Z",
+      "status": "upcoming"
+    },
+    {
+      "id": "JuA0Gd0r5t4",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "title": "【APEX】クリスマスの予定はウィンターエクスプレス一択なんですよ【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/JuA0Gd0r5t4/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-12T03:00:00Z",
+      "status": "upcoming"
+    },
+    {
+      "id": "-fYkPaqYvDs",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【PUKEY GODDESS SHOT TRICK】飲酒対決！なんか可愛い悪魔と酒が飲めると聞いて♪ ⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/-fYkPaqYvDs/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-12T12:00:00Z",
       "status": "upcoming"
     },
     {
@@ -68,12 +77,21 @@
       }
     },
     {
-      "id": "wi3Lp_BsT3M",
+      "id": "8F-C9ivtBnE",
       "memberId": "koma",
       "member": "小廻こま",
-      "title": "‧₊˚✦ ミリプロ 公式VISAカード誕生 ✦˚₊‧",
-      "thumb": "https://i.ytimg.com/vi/wi3Lp_BsT3M/hqdefault.jpg",
-      "scheduledStartTime": "2027-01-01T13:30:00Z",
+      "title": "【告知】🎄クリスマスコレクション販売中！",
+      "thumb": "https://i.ytimg.com/vi/8F-C9ivtBnE/hqdefault.jpg",
+      "scheduledStartTime": "2027-01-11T13:30:00Z",
+      "status": "upcoming"
+    },
+    {
+      "id": "1l1YkUzKuXs",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "title": "【📢グッズ情報】ミリプロ クリスマスコレクション2026 受注販売受付中🎄",
+      "thumb": "https://i.ytimg.com/vi/1l1YkUzKuXs/hqdefault.jpg",
+      "scheduledStartTime": "2027-01-11T14:30:00Z",
       "status": "upcoming"
     },
     {
@@ -115,6 +133,146 @@
   ],
   "videos": [
     {
+      "id": "JK3SK3vZCb8",
+      "memberId": "liz",
+      "member": "雨夜リズ",
+      "channelTitle": "雨夜リズ / Amayo Liz",
+      "title": "【 VALORANT】久々ばろーーーー❣【海琳あおい/夕霧レイ/雨夜リズ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/JK3SK3vZCb8/hqdefault.jpg",
+      "publishedAt": "2026-12-11T22:34:21Z",
+      "live": false
+    },
+    {
+      "id": "ZpMdX6MaDYk",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【 APEX 】寝る前にちょっとだけ！目指せゴールド！【 ゆらぎゆら/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/ZpMdX6MaDYk/hqdefault.jpg",
+      "publishedAt": "2026-12-11T19:50:43Z",
+      "live": false
+    },
+    {
+      "id": "JuA0Gd0r5t4",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【APEX】クリスマスの予定はウィンターエクスプレス一択なんですよ【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/JuA0Gd0r5t4/hqdefault.jpg?v=6b1c3831",
+      "publishedAt": "2026-12-11T17:51:42Z",
+      "live": false
+    },
+    {
+      "id": "mcey6fBxth8",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【VALORANT】ナイトマーケット見る！！【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/mcey6fBxth8/hqdefault.jpg",
+      "publishedAt": "2026-12-11T16:34:27Z",
+      "live": false
+    },
+    {
+      "id": "PKspFiWI8ts",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 VALORANT 】時間人数未定！ナイトマーケットが来るらしい⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/PKspFiWI8ts/hqdefault.jpg",
+      "publishedAt": "2026-12-11T16:34:05Z",
+      "live": false
+    },
+    {
+      "id": "6KKYZq0zp3g",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【 Minecraft 】ダイヤ1000個耐久！？【 ゆらぎゆら/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/6KKYZq0zp3g/hqdefault.jpg",
+      "publishedAt": "2026-12-11T16:21:36Z",
+      "live": false
+    },
+    {
+      "id": "POAI6o86ORw",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【PUKEY GODDESS SHOT TRICK】大人の遊び！🥃ファムちゃんと飲み比べ！！！",
+      "thumb": "https://i.ytimg.com/vi/POAI6o86ORw/hqdefault.jpg",
+      "publishedAt": "2026-12-11T15:08:15Z",
+      "live": false
+    },
+    {
+      "id": "sitjX7C7YNA",
+      "memberId": "pukaama",
+      "member": "ぷかあまぱーく",
+      "channelTitle": "ぷかあまぱーく",
+      "title": "【公開収録】今日から私たちは家族です。ミリプロ家系図作成会！",
+      "thumb": "https://i.ytimg.com/vi/sitjX7C7YNA/hqdefault.jpg",
+      "publishedAt": "2026-12-11T12:44:44Z",
+      "live": false
+    },
+    {
+      "id": "xZFJIgsj57g",
+      "memberId": "mayoi",
+      "member": "旋風マヨイ",
+      "channelTitle": "旋風マヨイ / TsumujiMayoi",
+      "title": "【格付けチェック‼️】『混沌ブギ』を10万円のマイクVSイヤホンマイクで歌ってみた【旋風マヨイ/ミリプロ】#歌ってみた",
+      "thumb": "https://i.ytimg.com/vi/xZFJIgsj57g/hqdefault.jpg",
+      "publishedAt": "2026-12-11T09:25:13Z",
+      "live": false
+    },
+    {
+      "id": "nWx5UQr-u1Y",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【こまちゃんと一緒に】Gimme×Gimme 歌ってみた【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/nWx5UQr-u1Y/hqdefault.jpg",
+      "publishedAt": "2026-12-11T09:01:29Z",
+      "live": false
+    },
+    {
+      "id": "Lwde7azc7qg",
+      "memberId": "koma",
+      "member": "小廻こま",
+      "channelTitle": "小廻こま / Komawari Koma",
+      "title": "小夜子【小廻こま/ミリプロ】#歌ってみた",
+      "thumb": "https://i.ytimg.com/vi/Lwde7azc7qg/hqdefault.jpg",
+      "publishedAt": "2026-12-11T09:00:39Z",
+      "live": false
+    },
+    {
+      "id": "X7kG3pGtzhE",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【ナマケモノ】眠雲ツクリのShortオリ曲歌ってみた！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/X7kG3pGtzhE/hqdefault.jpg",
+      "publishedAt": "2026-12-11T09:00:27Z",
+      "live": false
+    },
+    {
+      "id": "-p6Nxn_2l1Q",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラ】そこに2人も！？足跡から隠れ場所を特定せよ！【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/-p6Nxn_2l1Q/hqdefault.jpg",
+      "publishedAt": "2026-12-11T09:00:11Z",
+      "live": false
+    },
+    {
+      "id": "-fYkPaqYvDs",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【PUKEY GODDESS SHOT TRICK】飲酒対決！なんか可愛い悪魔と酒が飲めると聞いて♪ ⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/-fYkPaqYvDs/hqdefault.jpg?v=6b1bb0d4",
+      "publishedAt": "2026-12-11T08:14:10Z",
+      "live": false
+    },
+    {
       "id": "HJeCe1tH4lA",
       "memberId": "tsukuri",
       "member": "眠雲ツクリ",
@@ -145,16 +303,6 @@
       "live": true
     },
     {
-      "id": "6KKYZq0zp3g",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 Minecraft 】ダイヤ1000個耐久！？【 ゆらぎゆら/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/6KKYZq0zp3g/hqdefault.jpg?v=6b1ac08f",
-      "publishedAt": "2026-12-10T15:09:01Z",
-      "live": false
-    },
-    {
       "id": "L6_A7RBE5y0",
       "memberId": "yura",
       "member": "ゆらぎゆら",
@@ -162,16 +310,6 @@
       "title": "【PUKEY GODDESS SHOT TRICK】話題のヤンデレ悪魔と飲み比べ対決！？子供は見ちゃダメ♡【ゆらぎゆら/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/L6_A7RBE5y0/hqdefault.jpg",
       "publishedAt": "2026-12-10T15:06:05Z",
-      "live": false
-    },
-    {
-      "id": "IH1sRgAaRhM",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 APEX 】リロードをしろ！！！！ゆるっとランク♪目指せゴールド！【 ゆらぎゆら/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/IH1sRgAaRhM/hqdefault.jpg",
-      "publishedAt": "2026-12-10T13:58:12Z",
       "live": false
     },
     {
@@ -202,16 +340,6 @@
       "title": "【ワードウルフ】1人だけ違うお題でもバレずに話せる？【#ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/gfzPMMrT6M0/hqdefault.jpg",
       "publishedAt": "2026-12-10T09:00:26Z",
-      "live": false
-    },
-    {
-      "id": "ADs3STkVaVQ",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【夕霧レイと】1文字で曲を当てるゲームやってみた！【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/ADs3STkVaVQ/hqdefault.jpg",
-      "publishedAt": "2026-12-10T09:00:05Z",
       "live": false
     },
     {
@@ -302,116 +430,6 @@
       "title": "イラストを再現！？ふたごのアバターを着せ替えて遊べるアプリが神すぎた✨【ポケコロツイン】",
       "thumb": "https://i.ytimg.com/vi/Khob-VjYbmI/hqdefault.jpg",
       "publishedAt": "2026-12-08T10:00:09Z",
-      "live": false
-    },
-    {
-      "id": "b2f3hQPtSVo",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【ボカロ難読歌詞クイズ】最後の問題むずすぎ！？！【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/b2f3hQPtSVo/hqdefault.jpg",
-      "publishedAt": "2026-12-08T09:01:30Z",
-      "live": false
-    },
-    {
-      "id": "Ax9H7wjs-dE",
-      "memberId": "koma",
-      "member": "小廻こま",
-      "channelTitle": "小廻こま / Komawari Koma",
-      "title": "【ダンスホール】だんだんハモって歌ってみた！【小廻こま/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/Ax9H7wjs-dE/hqdefault.jpg",
-      "publishedAt": "2026-12-08T09:00:37Z",
-      "live": false
-    },
-    {
-      "id": "MYNsBZdZS38",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【マイクラ】ダイヤ争奪戦に裏切り者が現れた！？【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/MYNsBZdZS38/hqdefault.jpg",
-      "publishedAt": "2026-12-08T09:00:20Z",
-      "live": false
-    },
-    {
-      "id": "BUF3oAtYfw0",
-      "memberId": "mayoi",
-      "member": "旋風マヨイ",
-      "channelTitle": "旋風マヨイ / TsumujiMayoi",
-      "title": "【重大発表‼️】『金曜日のおはよう』歌ってみた【旋風マヨイ/ミリプロ】#新人vtuber",
-      "thumb": "https://i.ytimg.com/vi/BUF3oAtYfw0/hqdefault.jpg",
-      "publishedAt": "2026-12-08T09:00:18Z",
-      "live": false
-    },
-    {
-      "id": "TPAiqUKKLdc",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "？？？ / 音ノ瀬らこ (cover)",
-      "thumb": "https://i.ytimg.com/vi/TPAiqUKKLdc/hqdefault.jpg",
-      "publishedAt": "2026-12-08T00:29:05Z",
-      "live": false
-    },
-    {
-      "id": "3II2FazqeBE",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【Brick by Brick: Tidy Up the Small Town!】深夜のチルゲーは最高です【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/3II2FazqeBE/hqdefault.jpg",
-      "publishedAt": "2026-12-07T22:27:11Z",
-      "live": false
-    },
-    {
-      "id": "ZOZLJq_alh8",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "疑　似　サ　イ　ン　会",
-      "thumb": "https://i.ytimg.com/vi/ZOZLJq_alh8/hqdefault.jpg",
-      "publishedAt": "2026-12-07T12:22:15Z",
-      "live": false
-    },
-    {
-      "id": "d8GHIy2N9zw",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "channelTitle": "音ノ乃のの / NononoNono",
-      "title": "メランコリーキッチン covered by 音ノ乃のの",
-      "thumb": "https://i.ytimg.com/vi/d8GHIy2N9zw/hqdefault.jpg",
-      "publishedAt": "2026-12-07T12:00:24Z",
-      "live": false
-    },
-    {
-      "id": "MVeOgS0ky04",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【アニメ】普通VS天才 #ミリプロ #anime",
-      "thumb": "https://i.ytimg.com/vi/MVeOgS0ky04/hqdefault.jpg",
-      "publishedAt": "2026-12-07T09:00:28Z",
-      "live": false
-    },
-    {
-      "id": "FYf8uQaHmsE",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【歌枠】日曜日の楽しいカラオケタイム～🎤【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/FYf8uQaHmsE/hqdefault.jpg",
-      "publishedAt": "2026-12-06T10:39:43Z",
-      "live": false
-    },
-    {
-      "id": "qPga-3fvhXU",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【チンチロ】勝っても地獄！？ご褒美と罰ゲームをかけた運ゲーがヤバすぎたwww",
-      "thumb": "https://i.ytimg.com/vi/qPga-3fvhXU/hqdefault.jpg",
-      "publishedAt": "2026-12-06T10:00:08Z",
       "live": false
     }
   ],
