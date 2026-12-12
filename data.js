@@ -948,7 +948,7 @@ const GAME_FEATURE = [
     game: "Milli Pulse",
     desc: "ミリプロの楽曲で遊べる無料のブラウザ音ゲー！音ノ乃のの「Princess Viral」・音ノ瀬らこ「ルミナス」・小廻こま「おきらくスーパースター」の3曲を収録。キーボードでもタップでも遊べるので、PC・スマホどちらの端末でもOK！この他にも様々なゲームを用意しています！",
     icon: "images/games/milli-pulse-rogo.png",
-    url: "https://milli-games.onrender.com/games/music.html",
+    url: "https://milli-games.pages.dev/games/music.html",
     en: {
       tag: "Milli Games Pickup",
       desc: "A free browser rhythm game you can play with MilliPro songs! Includes 3 tracks: Nono's \"Princess Viral\", Raco's \"Luminous\", and Koma's \"Okiraku Super Star\". Playable with keyboard or touch, so it works on both PC and smartphone! Many more games are also available!"
@@ -959,7 +959,7 @@ const GAME_FEATURE = [
     game: "Milli Spectrum",
     desc: "ミリプロ好き度がわかる無料の診断ゲーム！10問の質問に答えると、あなたの9つの「ミリプロ力」パラメータを分析して診断結果を表示。結果画像の保存やX（Twitter）での共有にも対応しています。",
     icon: "images/games/milli-spectrum-rogo.png",
-    url: "https://milli-games.onrender.com/games/diagnosis.html",
+    url: "https://milli-games.pages.dev/games/diagnosis.html",
     en: {
       tag: "Milli Games Pickup",
       desc: "A free diagnosis game that tells you how much of a MilliPro fan you are! Answer 10 questions and your 9 \"MilliPro Power\" parameters will be analyzed to show your result. You can also save your result image or share it on X (Twitter)."
@@ -2437,7 +2437,7 @@ const NEWS = [
 const LAUNCHERS = [
   { icon: "images/icon/Milli%20Unishare-icon.PNG", shape: { char: "U", grad: ["#00bec4", "#00878c"] }, name: "Milli Unishare", desc: "配信・動画の情報を共有するファンサービス", url: "https://milli-unishare.pages.dev/", en: { desc: "A fan service for sharing stream and video info" } },
   { icon: "images/icon/Millipro%20Chronicle-icon.jpeg", shape: { char: "C", grad: ["#f7cb0e", "#e6a700"] }, name: "Millipro Chronicle", desc: "ミリプロの歴史を記録するファン資料集（準備中）", url: "", en: { desc: "A fan archive recording MilliPro history (in preparation)" } },
-  { icon: "images/icon/Milli%20Games-icon.png", shape: { char: "G", grad: ["#8575bf", "#5f4f9e"] }, name: "Milli Games", desc: "ミリプロ関連のファンゲーム集", url: "https://milli-games.onrender.com/index.html", en: { desc: "A collection of MilliPro fan games" } },
+  { icon: "images/icon/Milli%20Games-icon.png", shape: { char: "G", grad: ["#8575bf", "#5f4f9e"] }, name: "Milli Games", desc: "ミリプロ関連のファンゲーム集", url: "https://milli-games.pages.dev/", en: { desc: "A collection of MilliPro fan games" } },
   { icon: "images/icon/Milli%20Kit-icon.png", shape: { char: "K", grad: ["#f78fc0", "#b48cf2"] }, name: "Milli Kit", desc: "推し活に便利なファン製ツール集", url: "https://milli-kit.pages.dev/", en: { desc: "Fan-made tools for oshi-katsu" } },
   { icon: "", shape: { char: "L", grad: ["#4fc3f7", "#7e97b1"] }, name: "Milli Linker", desc: "推し・ファンネーム・神回を1枚の名刺にまとめてXで共有できるプロフィールサービス", url: "https://milli-kit.pages.dev/linker/", en: { desc: "Create a profile card with your oshi, fan name, and favorite videos to share on X" } }
 ];
