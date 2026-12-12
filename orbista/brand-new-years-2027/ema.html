@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf0">
+  <title>絵馬 | ミリ神社 | ORBISTA Brand New Years 2027</title>
+  <meta name="description" content="願いを書いて、一枚の絵馬に。ミリ神社の絵馬ジェネレーター。願い事とニックネームから、オリジナルの絵馬画像を作成できます。">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Milli Orbis">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="絵馬 | ミリ神社 | ORBISTA Brand New Years 2027">
+  <meta property="og:description" content="願いを書いて、一枚の絵馬に。ミリ神社の絵馬ジェネレーター。">
+  <meta property="og:url" content="https://milli-orbis-portal.pages.dev/orbista/brand-new-years-2027/ema">
+  <meta property="og:image" content="https://milli-orbis-portal.pages.dev/orbista/brand-new-years-2027/assets/shrine/ogp-1200x630.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="昼のミリ神社とBrand New Years 2027のロゴ">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="絵馬 | ミリ神社 | ORBISTA Brand New Years 2027">
+  <meta name="twitter:description" content="願いを書いて、一枚の絵馬に。ミリ神社の絵馬ジェネレーター。">
+  <meta name="twitter:image" content="https://milli-orbis-portal.pages.dev/orbista/brand-new-years-2027/assets/shrine/ogp-1200x630.jpg">
+  <meta name="twitter:image:alt" content="昼のミリ神社とBrand New Years 2027のロゴ">
+  <link rel="canonical" href="https://milli-orbis-portal.pages.dev/orbista/brand-new-years-2027/ema">
+  <link rel="icon" href="../../images/icon/Milli%20Orbis.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="ema.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="topbar">
+    <a class="topbar__brand" href="index.html" aria-label="ミリ神社 本編へ">
+      <img src="../assets/orbista-logo-600.webp" alt="ORBISTA" width="600" height="191" decoding="async">
+    </a>
+    <a class="topbar__back" href="index.html">ミリ神社へ戻る <span aria-hidden="true">←</span></a>
+  </header>
+
+  <main id="main" class="page">
+    <header class="page-head">
+      <p class="page-head__kicker">MILLI SHRINE — EMA</p>
+      <div class="page-head__title-row">
+        <h1 class="page-head__title">絵馬</h1>
+        <span class="page-head__seal" aria-hidden="true">ミリ神社</span>
+      </div>
+      <p class="page-head__lead">
+        願いを書いて、一枚の絵馬に。<br>
+        書いた願いは、この端末の中だけで絵馬になります。
+      </p>
+      <div class="page-head__rule" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+    </header>
+
+    <section class="ema" aria-labelledby="ema-form-title">
+      <div class="ema-panel">
+        <svg class="shide shide--left" viewBox="0 0 60 150" aria-hidden="true">
+          <path d="M14 0h32L18 24l36 14-30 22 38 14-32 22 40 14-34 22 38 14-34 22 2 22H14V0Z" fill="#fffaf0" opacity=".32"/>
+        </svg>
+        <svg class="shide shide--right" viewBox="0 0 60 150" aria-hidden="true">
+          <path d="M14 0h32L18 24l36 14-30 22 38 14-32 22 40 14-34 22 38 14-34 22 2 22H14V0Z" fill="#fffaf0" opacity=".32"/>
+        </svg>
+
+        <div class="ema-panel__head">
+          <p class="ema-panel__step">01 — 書く</p>
+          <h2 id="ema-form-title">願いを込める</h2>
+          <p class="ema-panel__note">願い事は40文字、ニックネームは12文字まで。</p>
+        </div>
+
+        <form class="ema-form" id="emaForm" novalidate>
+          <label class="ema-field" for="emaWish">
+            <span class="ema-field__head">
+              <span class="ema-field__label">願い事 <span class="ema-field__tag ema-field__tag--required">必須</span></span>
+              <span class="ema-field__count"><span id="wishCount">0</span> / 40</span>
+            </span>
+            <textarea class="ema-field__input" id="emaWish" name="wish" rows="3" maxlength="40" placeholder="例：ミリプロのみんなと、良い一年になりますように。" autocomplete="off" spellcheck="false"></textarea>
+          </label>
+
+          <label class="ema-field" for="emaName">
+            <span class="ema-field__head">
+              <span class="ema-field__label">ニックネーム <span class="ema-field__tag">任意</span></span>
+              <span class="ema-field__count"><span id="nameCount">0</span> / 12</span>
+            </span>
+            <input class="ema-field__input ema-field__input--single" id="emaName" name="nickname" type="text" maxlength="12" placeholder="例：ミリ好き" autocomplete="nickname" spellcheck="false">
+          </label>
+
+          <fieldset class="ema-talent">
+            <legend class="ema-talent__legend">飾り <span class="ema-field__tag">任意</span></legend>
+            <p class="ema-talent__note">推しのマークを、絵馬の背景と角に入れられます。</p>
+            <div class="ema-talent__grid" id="talentGrid" role="radiogroup" aria-label="絵馬の飾り"></div>
+          </fieldset>
+
+          <p class="ema-error" id="emaError" role="alert" hidden></p>
+
+          <div class="ema-actions">
+            <button class="ema-button ema-button--primary" id="emaSave" type="button">
+              <span class="ema-button__icon" aria-hidden="true">↓</span>
+              <span class="ema-button__label">画像を保存</span>
+            </button>
+            <button class="ema-button ema-button--x" id="emaX" type="button" aria-label="Xで投稿（画像は自動で付きません）" aria-describedby="emaActionsHint">
+              <span class="ema-button__icon" aria-hidden="true">↗</span>
+              <span class="ema-button__label">Xで投稿</span>
+            </button>
+            <p class="ema-actions__hint" id="emaActionsHint">
+              <strong>「Xで投稿」では画像は自動で付きません。</strong>
+              <span id="emaActionsHintText">先に「画像を保存」でダウンロード → 投稿画面で添付。</span>
+            </p>
+          </div>
+
+          <p class="ema-status" id="emaStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="ema-preview">
+        <div class="ema-preview__frame">
+          <canvas id="emaCanvas" width="1200" height="1080" role="img" aria-label="絵馬のプレビュー。願い事は未入力。"></canvas>
+          <button class="ema-preview__zoom" id="emaZoomOpen" type="button" aria-haspopup="dialog">
+            <span aria-hidden="true">⤢</span>
+            <span>拡大</span>
+          </button>
+        </div>
+        <p class="ema-preview__caption">入力と同時に更新。タップで拡大できます。</p>
+      </div>
+    </section>
+
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">絵馬について</h2>
+      <ul>
+        <li>入力内容はブラウザー内だけで処理され、サーバーには送信・保存されません。</li>
+        <li>願い事は40文字、ニックネームは12文字までです。本名や連絡先など、個人情報は入力しないでください。</li>
+        <li>画像はPNGで保存できます。iPhone・iPadでは保存ボタンから共有シートが開き、写真アプリへ保存できます。PC・Androidではダウンロードされます。</li>
+        <li>「Xで投稿」ボタンは投稿文だけを開きます。画像は自動で付きません。先に画像を保存し、Xの投稿画面で画像を添付してください。</li>
+        <li>不適切な表現が含まれる場合、画像の生成・共有をブロックします。すべての表現を検出できるものではありません。</li>
+        <li>本イベントはファンによる有志制作・運営であり、ミリプロ公式および関係各社とは一切関係ありません。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="index.html">ORBISTA</a>
+    <p>Brand New Years 2027 — ミリ神社</p>
+    <p>2027.1.1 — 1.31</p>
+    <p class="footer-disclaimer">
+      本イベントはファンによる有志制作・運営であり、ミリプロ公式および関係各社とは一切関係ありません。
+      公式のイベント・企画ではありません。内容やスケジュールは制作状況により変更となる場合があります。
+    </p>
+    <p class="footer-legal">
+      <a href="/legal.html">利用規約</a><span aria-hidden="true">・</span><a href="/privacy.html">プライバシーポリシー</a><span aria-hidden="true">・</span><a href="/rights.html">権利表記</a>
+    </p>
+    <a class="footer-back" href="index.html">ミリ神社へ戻る</a>
+    <small>© 2027 Milli Orbis（非公式ファンサイト）</small>
+  </footer>
+
+  <dialog class="ema-zoom" id="emaZoomDialog" aria-labelledby="emaZoomTitle">
+    <div class="ema-zoom__inner">
+      <h2 class="sr-only" id="emaZoomTitle">絵馬を拡大表示</h2>
+      <img class="ema-zoom__image" id="emaZoomImage" alt="" width="1200" height="1080" decoding="async">
+      <form method="dialog" class="ema-zoom__actions">
+        <button class="ema-zoom__close" type="submit">閉じる</button>
+      </form>
+    </div>
+  </dialog>
+
+  <script type="module" src="ema.mjs"></script>
+</body>
+</html>

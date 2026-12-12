@@ -26,9 +26,30 @@
 # 301ではなく302を使い、ブラウザに恒久的なリダイレクトをキャッシュさせない。
 # ------------------------------------------------------------------
 
-# お正月イベント（ORBISTA Brand New Years 2027）: 告知まで非公開
+# お正月イベント（ORBISTA Brand New Years 2027）
+# 12/12〜12/25: ティザーとその資産だけを公開。トップページ・ミリみくじ・絵馬・試作ページは404。
+# 12/26: トップページとミリみくじの6行を削除する。
+# 1/1: 絵馬の2行を削除する。
 /orbista/brand-new-years-2027 /404.html 302
-/orbista/brand-new-years-2027/* /404.html 302
+/orbista/brand-new-years-2027/ /404.html 302
+/orbista/brand-new-years-2027/index /404.html 302
+/orbista/brand-new-years-2027/index.html /404.html 302
+/orbista/brand-new-years-2027/omikuji /404.html 302
+/orbista/brand-new-years-2027/omikuji.html /404.html 302
+/orbista/brand-new-years-2027/ema /404.html 302
+/orbista/brand-new-years-2027/ema.html /404.html 302
+/orbista/brand-new-years-2027/omikuji-demo /404.html 302
+/orbista/brand-new-years-2027/omikuji-demo.html /404.html 302
+/orbista/brand-new-years-2027/year-end /404.html 302
+/orbista/brand-new-years-2027/year-end.html /404.html 302
+/orbista/brand-new-years-2027/gem-gallery /404.html 302
+/orbista/brand-new-years-2027/gem-gallery.html /404.html 302
+/orbista/brand-new-years-2027/gem-lab /404.html 302
+/orbista/brand-new-years-2027/gem-lab.html /404.html 302
+
+# 3Dラボ（AR用の保存版）: 本番では配信しない
+/milli-jinzya /404.html 302
+/milli-jinzya/* /404.html 302
 
 # 企画書・ローカルメモ・内部ツール: サイトから参照させない
 /docs /404.html 302

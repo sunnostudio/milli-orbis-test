@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf0">
+  <title>ミリみくじ | ミリ神社 | ORBISTA Brand New Years 2027</title>
+  <meta name="description" content="ミリ神社のミリみくじ。基本・宝石・恋の三種から選んで、今日の運勢を占えます。">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Milli Orbis">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="ミリみくじ | ミリ神社 | ORBISTA Brand New Years 2027">
+  <meta property="og:description" content="基本・宝石・恋の三種から選べる、ミリ神社のミリみくじ。今日の運勢を一枚。">
+  <meta property="og:url" content="https://milli-orbis-portal.pages.dev/orbista/brand-new-years-2027/omikuji">
+  <meta property="og:image" content="https://milli-orbis-portal.pages.dev/orbista/brand-new-years-2027/assets/shrine/ogp-mikuji-1200x630.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="ミリみくじと昼のミリ神社、Brand New Years 2027のロゴ">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ミリみくじ | ミリ神社 | ORBISTA Brand New Years 2027">
+  <meta name="twitter:description" content="基本・宝石・恋の三種から選べる、ミリ神社のミリみくじ。今日の運勢を一枚。">
+  <meta name="twitter:image" content="https://milli-orbis-portal.pages.dev/orbista/brand-new-years-2027/assets/shrine/ogp-mikuji-1200x630.jpg">
+  <meta name="twitter:image:alt" content="ミリみくじと昼のミリ神社、Brand New Years 2027のロゴ">
+  <link rel="canonical" href="https://milli-orbis-portal.pages.dev/orbista/brand-new-years-2027/omikuji">
+  <link rel="icon" href="../../images/icon/Milli%20Orbis.ico" sizes="any">
+  <link rel="stylesheet" href="omikuji.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="topbar">
+    <a class="topbar__brand" href="index.html" aria-label="ミリ神社 本編へ">
+      <img src="../assets/orbista-logo-600.webp" alt="ORBISTA" width="600" height="191" decoding="async">
+    </a>
+    <a class="topbar__back" href="index.html">ミリ神社へ戻る <span aria-hidden="true">←</span></a>
+  </header>
+
+  <main id="main" class="page">
+    <header class="page-head">
+      <p class="page-head__kicker">MILLI SHRINE — MILLI MIKUJI</p>
+      <div class="page-head__title-row">
+        <h1 class="page-head__title">ミリみくじ</h1>
+        <span class="page-head__seal" aria-hidden="true">ミリ神社</span>
+      </div>
+      <p class="page-head__lead">
+        しめ縄の架かった拝殿で、今日の運勢を一枚。<br>
+        基本・宝石・恋の三種から、気になるものを選んでください。
+      </p>
+      <div class="page-head__rule" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+    </header>
+
+    <section class="omikuji" aria-labelledby="draw-title">
+      <div class="omikuji-panel" id="drawPanel">
+        <svg class="shide shide--left" viewBox="0 0 60 150" aria-hidden="true">
+          <path d="M14 0h32L18 24l36 14-30 22 38 14-32 22 40 14-34 22 38 14-34 22 2 22H14V0Z" fill="#fffaf0" opacity=".32"/>
+        </svg>
+        <svg class="shide shide--right" viewBox="0 0 60 150" aria-hidden="true">
+          <path d="M14 0h32L18 24l36 14-30 22 38 14-32 22 40 14-34 22 38 14-34 22 2 22H14V0Z" fill="#fffaf0" opacity=".32"/>
+        </svg>
+
+        <div class="omikuji-panel__head">
+          <p class="omikuji-panel__step">01 — 選ぶ</p>
+          <h2 id="draw-title">今日の運勢を占う</h2>
+          <p class="omikuji-panel__note">三種のミリみくじから、気になるものを一つ。</p>
+        </div>
+
+        <fieldset class="type-picker">
+          <legend class="sr-only">ミリみくじの種類を選んでください</legend>
+          <label class="type-option">
+            <input class="type-option__input" type="radio" name="fortune-type" value="normal" checked>
+            <span class="type-card">
+              <span class="type-card__mark" aria-hidden="true">御</span>
+              <span class="type-card__body">
+                <span class="type-card__label">ミリみくじ<span class="type-card__tag">基本</span></span>
+                <span class="type-card__sub">日々の運勢</span>
+              </span>
+              <span class="type-card__badge" data-badge="normal" hidden>本日済</span>
+            </span>
+          </label>
+          <label class="type-option">
+            <input class="type-option__input" type="radio" name="fortune-type" value="jewel">
+            <span class="type-card">
+              <span class="type-card__mark" aria-hidden="true">宝</span>
+              <span class="type-card__body">
+                <span class="type-card__label">宝石みくじ</span>
+                <span class="type-card__sub">タレント宝石</span>
+              </span>
+              <span class="type-card__badge" data-badge="jewel" hidden>本日済</span>
+            </span>
+          </label>
+          <label class="type-option">
+            <input class="type-option__input" type="radio" name="fortune-type" value="love">
+            <span class="type-card">
+              <span class="type-card__mark" aria-hidden="true">恋</span>
+              <span class="type-card__body">
+                <span class="type-card__label">恋みくじ</span>
+                <span class="type-card__sub">恋愛の運勢</span>
+              </span>
+              <span class="type-card__badge" data-badge="love" hidden>本日済</span>
+            </span>
+          </label>
+        </fieldset>
+
+        <div class="draw-row">
+          <button class="draw-button" id="drawButton" type="button" aria-describedby="drawRule drawStatus">
+            <span class="draw-button__ornament" aria-hidden="true">✦</span>
+            <span class="draw-button__label">ミリみくじを引く</span>
+            <span class="draw-button__arrow" aria-hidden="true">→</span>
+          </button>
+          <p class="draw-rule" id="drawRule">
+            各種類につき1日1回。日本時間0:00にリセット。
+            <span class="draw-countdown" id="drawCountdown" aria-hidden="true"></span>
+          </p>
+          <p class="draw-status" id="drawStatus" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="drawing" id="drawingOverlay" hidden aria-hidden="true">
+          <div class="drawing__box"><span>御</span><span>神</span><span>籤</span></div>
+          <p class="drawing__label">ミリみくじを振っています…</p>
+        </div>
+      </div>
+
+      <div class="result-wrap">
+        <div class="result-empty" id="resultPlaceholder">
+          <div class="result-empty__seal" aria-hidden="true">籤</div>
+          <p class="result-empty__title">まだミリみくじを引いていません</p>
+          <p class="result-empty__copy">種類を選んで、ミリみくじを引いてください。<br>結果はこの端末に保存されます。</p>
+        </div>
+        <article class="fortune" id="fortuneResult" tabindex="-1" aria-label="ミリみくじの結果" hidden></article>
+      </div>
+    </section>
+
+    <section class="guide" aria-labelledby="guide-title">
+      <div class="guide__head">
+        <p class="section-kicker">THREE FORTUNES</p>
+        <h2 id="guide-title">三つのミリみくじ</h2>
+      </div>
+      <div class="guide__grid">
+        <article class="guide-card">
+          <span class="guide-card__mark" aria-hidden="true">御</span>
+          <h3>ミリみくじ（基本）</h3>
+          <p>10の項目から今日の流れを読み解きます。大吉・吉・中吉・小吉・凶の5段階。</p>
+        </article>
+        <article class="guide-card">
+          <span class="guide-card__mark" aria-hidden="true">宝</span>
+          <h3>宝石みくじ</h3>
+          <p>14名分のタレント宝石から一粒。今日の運勢と一緒に、推しの輝きを。</p>
+        </article>
+        <article class="guide-card">
+          <span class="guide-card__mark" aria-hidden="true">恋</span>
+          <h3>恋みくじ</h3>
+          <p>恋愛にまつわる運勢と「恋のひとこと」。気になるあの人との距離を占います。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">ミリみくじについて</h2>
+      <ul>
+        <li>各種類につき1日1回です。日本時間の午前0時に回数がリセットされます。</li>
+        <li>結果はこのブラウザーのlocalStorageに保存されます。保存データは端末外へ送信されません。</li>
+        <li>結果はPNG画像として保存できます。iPhone・iPadでは共有シートから写真アプリへ保存できます。宝石みくじは宝石だけの画像も保存できます。</li>
+        <li>Xには画像が自動で付きません。画像を保存してから、Xの投稿画面で添付してください。</li>
+        <li>ときどき、個人タレント・グループ・ミリちゃんの「特別運勢」が出ます。特別運勢は結果画像にも肖像が入ります。</li>
+        <li>本イベントはファンによる有志制作・運営であり、ミリプロ公式および関係各社とは一切関係ありません。</li>
+      </ul>
+    </section>
+  </main>
+
+  <div class="debug-bar" id="debugBar" hidden>
+    <span>DEBUG</span>
+    <button id="debugReset" type="button">履歴リセット</button>
+    <button id="debugPreview" type="button">大吉プレビュー</button>
+  </div>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="index.html">ORBISTA</a>
+    <p>Brand New Years 2027 — ミリ神社</p>
+    <p>2027.1.1 — 1.31</p>
+    <p class="footer-disclaimer">
+      本イベントはファンによる有志制作・運営であり、ミリプロ公式および関係各社とは一切関係ありません。
+      公式のイベント・企画ではありません。内容やスケジュールは制作状況により変更となる場合があります。
+    </p>
+    <p class="footer-legal">
+      <a href="/legal.html">利用規約</a><span aria-hidden="true">・</span><a href="/privacy.html">プライバシーポリシー</a><span aria-hidden="true">・</span><a href="/rights.html">権利表記</a>
+    </p>
+    <a class="footer-back" href="index.html">ミリ神社へ戻る</a>
+    <small>© 2027 Milli Orbis（非公式ファンサイト）</small>
+  </footer>
+
+  <script type="module" src="omikuji.mjs"></script>
+</body>
+</html>
