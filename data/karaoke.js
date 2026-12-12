@@ -1,6 +1,14 @@
 /* 自動生成: node scripts/fetch-karaoke.js（変更しないでください） */
 window.KARAOKE = [
   {
+    "id": "7xEEDr_2y54",
+    "memberId": "raco",
+    "publishedAt": "2026-12-12",
+    "title": "【歌枠】なにかが投稿されるらしい【音ノ瀬らこ /ミリプロ】",
+    "duration": 6994,
+    "songs": []
+  },
+  {
     "id": "TkAxQl9XdOw",
     "memberId": "liz",
     "publishedAt": "2026-12-09",

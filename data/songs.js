@@ -3187,6 +3187,17 @@ window.SONGS = {
       }
     },
     {
+      "title": "恥ずかしいか青春は",
+      "key": "恥ずかしいか青春は",
+      "urls": [
+        {
+          "id": "TPAiqUKKLdc",
+          "memberId": "raco",
+          "publishedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
       "title": "恋するフォーチュンクッキー",
       "key": "恋するフォチュンクッキ＆あつまる＆ぴこぴこぐらむ＆ほし",
       "urls": [
