@@ -217,7 +217,7 @@
 
     var thumbHtml = hasThumb
       ? (link
-        ? '<a class="news-card-thumb" href="' + esc(link) + '"' + (isExternal(link) ? ' target="_blank" rel="noopener noreferrer"' : "") + '><img src="' + esc(image) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>'
+        ? '<a class="news-card-thumb" href="' + esc(link) + '" tabindex="-1" aria-hidden="true"' + (isExternal(link) ? ' target="_blank" rel="noopener noreferrer"' : "") + '><img src="' + esc(image) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>'
         : '<div class="news-card-thumb"><img src="' + esc(image) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>')
       : "";
 

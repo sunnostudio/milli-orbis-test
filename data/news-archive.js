@@ -1,5 +1,33 @@
 window.NEWS_ARCHIVE = [
   {
+    date: "2026-12-12",
+    tag: "お正月",
+    title: "Milli Kit、年賀状メーカー「Milli Letter」を公開",
+    desc: "和モダンのテンプレートに写真・文字・スタンプを選ぶだけ。ログイン不要、スマホだけで年賀状が完成し、PNG/PDF保存やX/LINE共有に対応しています。",
+    image: "/news/press/milli-kit-milli-letter/ogp.jpg",
+    url: "/news/press/milli-kit-milli-letter/",
+    source: "milliorbis",
+    en: {
+      tag: "New Year",
+      title: "Milli Kit Launches “Milli Letter” New Year Card Maker",
+      desc: "Choose a modern Japanese template, then add photos, text, and stamps. No login required—finish your card on your phone and save it as PNG/PDF or share it on X/LINE."
+    }
+  },
+  {
+    date: "2026-12-12",
+    tag: "お正月",
+    title: "Milli Unishare、年越し企画「あけおめ！ミリライブ」を12月26日公開",
+    desc: "好きな曲のサビと推しの新年配信で年越し。過去のお正月配信をまとめたプレイリストと、お正月仕様のサイト装飾も12月26日から登場します。",
+    image: "/news/press/milli-unishare-newyear/ogp.jpg",
+    url: "/news/press/milli-unishare-newyear/",
+    source: "milliorbis",
+    en: {
+      tag: "New Year",
+      title: "Milli Unishare to Launch New Year Countdown “Akeome! Milli Live” on December 26",
+      desc: "Ring in the new year with a favorite song's chorus and a talent's New Year stream. The New Year playlist and site decorations also arrive on December 26."
+    }
+  },
+  {
     date: "2026-12-03",
     tag: "イベント",
     title: "Milli Orbis、ORBISTA第1弾となる初のお正月イベント「Brand New Years ～with a million wishes～」開催へ",

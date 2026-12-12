@@ -87,7 +87,7 @@ function render(release) {
       <ul>
         <li><a href="https://milli-orbis-portal.pages.dev/" target="_blank" rel="noopener">Milli Orbis</a></li>
         <li><a href="https://milli-unishare.pages.dev/" target="_blank" rel="noopener">Milli Unishare</a></li>
-        <li><a href="https://milli-games.onrender.com/index.html" target="_blank" rel="noopener">Milli Games</a></li>
+        <li><a href="https://milli-games.pages.dev/" target="_blank" rel="noopener">Milli Games</a></li>
         <li><a href="https://milli-kit.pages.dev/" target="_blank" rel="noopener">Milli Kit</a></li>
         <li><a href="https://milli-orbis-portal.pages.dev/contact.html" target="_blank" rel="noopener">お問い合わせ</a></li>
       </ul>
@@ -147,6 +147,7 @@ ${robots}
           <a href="../../../rei.html" data-i18n-name="rei">夕霧レイ</a>
           <a href="../../../mahoro.html" data-i18n-name="mahoro">鹿乃まほろ</a>
           <a href="../../../aoi.html" data-i18n-name="aoi">海琳あおい</a>
+          <a href="../../../mayoi.html" data-i18n-name="mayoi">旋風マヨイ</a>
           <a href="../../../milchan.html" data-i18n-name="milchan">ミリちゃん</a>
           <div class="drop-sep"></div>
           <a href="../../../members.html" data-i18n="nav.compare">メンバー比較表</a>
@@ -209,6 +210,7 @@ ${robots}
     <a class="mobile-sub" href="../../../rei.html" data-i18n-name="rei">夕霧レイ</a>
     <a class="mobile-sub" href="../../../mahoro.html" data-i18n-name="mahoro">鹿乃まほろ</a>
     <a class="mobile-sub" href="../../../aoi.html" data-i18n-name="aoi">海琳あおい</a>
+    <a class="mobile-sub" href="../../../mayoi.html" data-i18n-name="mayoi">旋風マヨイ</a>
     <a class="mobile-sub" href="../../../milchan.html" data-i18n-name="milchan">ミリちゃん</a>
     <a href="../../../members.html" data-i18n="nav.compare">メンバー比較表</a>
     <div class="drawer-section-label">MilliDex</div>
