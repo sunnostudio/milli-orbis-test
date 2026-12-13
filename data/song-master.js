@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-album-arts.js（変更しないでください） */
 window.SONG_MASTER = {
-  "generatedAt": "2026-12-12",
+  "generatedAt": "2026-12-13",
   "songs": {
     "キミに100パセント": {
       "title": "キミに100パーセント",

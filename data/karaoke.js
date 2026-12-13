@@ -1,6 +1,22 @@
 /* 自動生成: node scripts/fetch-karaoke.js（変更しないでください） */
 window.KARAOKE = [
   {
+    "id": "Kd_qD_KO3cs",
+    "memberId": "raco",
+    "publishedAt": "2026-12-13",
+    "title": "【縦型朝活】おはよう☀️ゆるく歌おうかな！【音ノ瀬らこ/ミリプロ】",
+    "duration": 0,
+    "songs": []
+  },
+  {
+    "id": "NfH8zC9jEVk",
+    "memberId": "tsukuri",
+    "publishedAt": "2026-12-13",
+    "title": "〖 歌枠 〗リハビリ歌、ってやつ〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 5339,
+    "songs": []
+  },
+  {
     "id": "7xEEDr_2y54",
     "memberId": "raco",
     "publishedAt": "2026-12-12",
