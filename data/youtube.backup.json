@@ -1,32 +1,14 @@
 {
-  "updatedAt": "2026-12-12T22:52:26.041Z",
+  "updatedAt": "2026-12-13T22:29:53.942Z",
   "streams": [
     {
-      "id": "KUgIxSaNbYU",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【 朝活┆おはゆら🌞 】デート服が帰ってきたぞ～！プチお披露目✨【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/KUgIxSaNbYU/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-12T23:00:00Z",
-      "status": "upcoming"
-    },
-    {
-      "id": "MLSblfYMr7Y",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "title": "【VCR STORY】新しい街で、どんな日々を過ごすんだろうな【#あまかみらいぶ】",
-      "thumb": "https://i.ytimg.com/vi/MLSblfYMr7Y/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-13T08:45:00Z",
-      "status": "upcoming"
-    },
-    {
-      "id": "jHfmw6onSQU",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "title": "【#VCR STORY】今日からはじまる街でどんな生活する？【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/jHfmw6onSQU/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-13T09:00:00Z",
-      "status": "upcoming"
+      "id": "Kd_qD_KO3cs",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "title": "【縦型朝活】おはよう☀️ゆるく歌おうかな！【音ノ瀬らこ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/Kd_qD_KO3cs/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-13T22:29:44Z",
+      "status": "live"
     },
     {
       "id": "GS1Wp0TDkEc",
@@ -133,13 +115,133 @@
   ],
   "videos": [
     {
+      "id": "Kd_qD_KO3cs",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "【縦型朝活】おはよう☀️ゆるく歌おうかな！【音ノ瀬らこ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/Kd_qD_KO3cs/hqdefault.jpg?v=6b1f18a3",
+      "publishedAt": "2026-12-13T22:29:44Z",
+      "live": false
+    },
+    {
+      "id": "q_zsrHRGokg",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆Day１】初めての街！はじめてのGTA！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/q_zsrHRGokg/hqdefault.jpg",
+      "publishedAt": "2026-12-13T18:53:40Z",
+      "live": false
+    },
+    {
+      "id": "uNAksrsLwQM",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 VCRSTORY 】初GTA！夕霧レイ、行きます ⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/uNAksrsLwQM/hqdefault.jpg",
+      "publishedAt": "2026-12-13T18:42:01Z",
+      "live": false
+    },
+    {
+      "id": "MLSblfYMr7Y",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
+      "title": "【VCR STORY】新しい街で、どんな日々を過ごすんだろうな【#あまかみらいぶ】",
+      "thumb": "https://i.ytimg.com/vi/MLSblfYMr7Y/hqdefault.jpg",
+      "publishedAt": "2026-12-13T18:39:47Z",
+      "live": false
+    },
+    {
+      "id": "nMHr-5ef8yY",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【 #VCRSTORY🌈Day1 】緊張の街散策！ドキドキ！【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/nMHr-5ef8yY/hqdefault.jpg",
+      "publishedAt": "2026-12-13T18:32:21Z",
+      "live": false
+    },
+    {
       "id": "jHfmw6onSQU",
       "memberId": "mahoro",
       "member": "鹿乃まほろ",
       "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【#VCR STORY】今日からはじまる街でどんな生活する？【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/jHfmw6onSQU/hqdefault.jpg?v=6b1d8d85",
-      "publishedAt": "2026-12-12T18:08:03Z",
+      "title": "【#VCRSTORY】今日からはじまる街でどんな生活する？【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/jHfmw6onSQU/hqdefault.jpg",
+      "publishedAt": "2026-12-13T18:23:18Z",
+      "live": false
+    },
+    {
+      "id": "NfH8zC9jEVk",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 歌枠 〗リハビリ歌、ってやつ〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/NfH8zC9jEVk/hqdefault.jpg",
+      "publishedAt": "2026-12-13T13:51:37Z",
+      "live": false
+    },
+    {
+      "id": "IEquoqKveIo",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【格付け】自信満々のVTuberたちにメンバーやスタッフからのリアルな評価を突きつけてみたwww",
+      "thumb": "https://i.ytimg.com/vi/IEquoqKveIo/hqdefault.jpg",
+      "publishedAt": "2026-12-13T10:00:10Z",
+      "live": false
+    },
+    {
+      "id": "DUE13vIfsdA",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "channelTitle": "音ノ乃のの / NononoNono",
+      "title": "【昼活】いぇーい┊︎#音ノ乃のの #ののん家",
+      "thumb": "https://i.ytimg.com/vi/DUE13vIfsdA/hqdefault.jpg",
+      "publishedAt": "2026-12-13T09:42:03Z",
+      "live": false
+    },
+    {
+      "id": "c4--eCEW-rs",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "【だんだんハモる】島のうた 歌ってみた🏝️【眠雲ツクリ/ミリプロ】#歌ってみた #VTuber #島のうた #ちいかわ",
+      "thumb": "https://i.ytimg.com/vi/c4--eCEW-rs/hqdefault.jpg",
+      "publishedAt": "2026-12-13T09:00:28Z",
+      "live": false
+    },
+    {
+      "id": "XZHdwr6JPAs",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラ】テトリスに潰されずゴールを目指せ！【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/XZHdwr6JPAs/hqdefault.jpg",
+      "publishedAt": "2026-12-13T09:00:17Z",
+      "live": false
+    },
+    {
+      "id": "pKJy0ZltTpM",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "a-meow-meow 2.0 🐱⚡#shorts #apt #아파트",
+      "thumb": "https://i.ytimg.com/vi/pKJy0ZltTpM/hqdefault.jpg",
+      "publishedAt": "2026-12-13T09:00:09Z",
+      "live": false
+    },
+    {
+      "id": "KUgIxSaNbYU",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【 朝活┆おはゆら🌞 】デート服が帰ってきたぞ～！プチお披露目✨【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/KUgIxSaNbYU/hqdefault.jpg",
+      "publishedAt": "2026-12-13T01:53:21Z",
       "live": false
     },
     {
@@ -150,16 +252,6 @@
       "title": "【PUKEY GODDESS SHOT TRICK】飲酒対決！なんか可愛い悪魔と酒が飲めると聞いて♪ ⟡.· 【 夕霧レイ/ミリプロ 】",
       "thumb": "https://i.ytimg.com/vi/-fYkPaqYvDs/hqdefault.jpg",
       "publishedAt": "2026-12-12T16:15:52Z",
-      "live": false
-    },
-    {
-      "id": "MLSblfYMr7Y",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "【VCR STORY】新しい街で、どんな日々を過ごすんだろうな【#あまかみらいぶ】",
-      "thumb": "https://i.ytimg.com/vi/MLSblfYMr7Y/hqdefault.jpg?v=6b1d77bb",
-      "publishedAt": "2026-12-12T14:37:17Z",
       "live": false
     },
     {
@@ -180,16 +272,6 @@
       "title": "ドパガキーズと餃子焼きまくりパーティーなう❕(ぬふ欠席です)",
       "thumb": "https://i.ytimg.com/vi/A7spYFe1pHg/hqdefault.jpg",
       "publishedAt": "2026-12-12T13:46:24Z",
-      "live": false
-    },
-    {
-      "id": "KUgIxSaNbYU",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 朝活┆おはゆら🌞 】デート服が帰ってきたぞ～！プチお披露目✨【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/KUgIxSaNbYU/hqdefault.jpg?v=6b1d497a",
-      "publishedAt": "2026-12-12T13:17:44Z",
       "live": false
     },
     {
@@ -331,107 +413,17 @@
       "thumb": "https://i.ytimg.com/vi/6KKYZq0zp3g/hqdefault.jpg",
       "publishedAt": "2026-12-11T16:21:36Z",
       "live": false
-    },
-    {
-      "id": "POAI6o86ORw",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "【PUKEY GODDESS SHOT TRICK】大人の遊び！🥃ファムちゃんと飲み比べ！！！",
-      "thumb": "https://i.ytimg.com/vi/POAI6o86ORw/hqdefault.jpg",
-      "publishedAt": "2026-12-11T15:08:15Z",
-      "live": false
-    },
-    {
-      "id": "sitjX7C7YNA",
-      "memberId": "pukaama",
-      "member": "ぷかあまぱーく",
-      "channelTitle": "ぷかあまぱーく",
-      "title": "【公開収録】今日から私たちは家族です。ミリプロ家系図作成会！",
-      "thumb": "https://i.ytimg.com/vi/sitjX7C7YNA/hqdefault.jpg",
-      "publishedAt": "2026-12-11T12:44:44Z",
-      "live": false
-    },
-    {
-      "id": "xZFJIgsj57g",
-      "memberId": "mayoi",
-      "member": "旋風マヨイ",
-      "channelTitle": "旋風マヨイ / TsumujiMayoi",
-      "title": "【格付けチェック‼️】『混沌ブギ』を10万円のマイクVSイヤホンマイクで歌ってみた【旋風マヨイ/ミリプロ】#歌ってみた",
-      "thumb": "https://i.ytimg.com/vi/xZFJIgsj57g/hqdefault.jpg",
-      "publishedAt": "2026-12-11T09:25:13Z",
-      "live": false
-    },
-    {
-      "id": "nWx5UQr-u1Y",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【こまちゃんと一緒に】Gimme×Gimme 歌ってみた【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/nWx5UQr-u1Y/hqdefault.jpg",
-      "publishedAt": "2026-12-11T09:01:29Z",
-      "live": false
-    },
-    {
-      "id": "Lwde7azc7qg",
-      "memberId": "koma",
-      "member": "小廻こま",
-      "channelTitle": "小廻こま / Komawari Koma",
-      "title": "小夜子【小廻こま/ミリプロ】#歌ってみた",
-      "thumb": "https://i.ytimg.com/vi/Lwde7azc7qg/hqdefault.jpg",
-      "publishedAt": "2026-12-11T09:00:39Z",
-      "live": false
-    },
-    {
-      "id": "X7kG3pGtzhE",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【ナマケモノ】眠雲ツクリのShortオリ曲歌ってみた！【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/X7kG3pGtzhE/hqdefault.jpg",
-      "publishedAt": "2026-12-11T09:00:27Z",
-      "live": false
-    },
-    {
-      "id": "-p6Nxn_2l1Q",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【マイクラ】そこに2人も！？足跡から隠れ場所を特定せよ！【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/-p6Nxn_2l1Q/hqdefault.jpg",
-      "publishedAt": "2026-12-11T09:00:11Z",
-      "live": false
-    },
-    {
-      "id": "HJeCe1tH4lA",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "〖 ゼルダの伝説 時のオカリナ 〗ラスト神殿...!?#6〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/HJeCe1tH4lA/hqdefault.jpg",
-      "publishedAt": "2026-12-10T16:39:02Z",
-      "live": false
-    },
-    {
-      "id": "qV72oHj7s4A",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "【雑談】すぱちゃを読んだり喋りたいよなァ",
-      "thumb": "https://i.ytimg.com/vi/qV72oHj7s4A/hqdefault.jpg",
-      "publishedAt": "2026-12-10T15:09:11Z",
-      "live": true
-    },
-    {
-      "id": "8UwPwFT6v0E",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "『晴る』歌ってみた【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/8UwPwFT6v0E/hqdefault.jpg",
-      "publishedAt": "2026-12-10T09:00:27Z",
-      "live": false
     }
   ],
-  "live": []
+  "live": [
+    {
+      "id": "Kd_qD_KO3cs",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "title": "【縦型朝活】おはよう☀️ゆるく歌おうかな！【音ノ瀬らこ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/Kd_qD_KO3cs/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-13T22:29:44Z",
+      "status": "live"
+    }
+  ]
 }

@@ -1,11 +1,35 @@
 /* 自動生成: node scripts/fetch-karaoke.js（変更しないでください） */
 window.KARAOKE = [
   {
+    "id": "SKAINMFtxP0",
+    "memberId": "tsukuri",
+    "publishedAt": "2026-12-14",
+    "title": "〖 歌枠 〗可能な限り歌枠ウィーク、チルのお時間〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 5027,
+    "songs": []
+  },
+  {
+    "id": "q3tEzgAzLso",
+    "memberId": "koma",
+    "publishedAt": "2026-12-14",
+    "title": "???／小廻こま（cover）",
+    "duration": 0,
+    "songs": []
+  },
+  {
+    "id": "dYCpSA5rTD8",
+    "memberId": "liz",
+    "publishedAt": "2026-12-14",
+    "title": "【歌枠】月曜日に癒しの夜歌枠【雨夜リズ/ミリプロ】",
+    "duration": 7794,
+    "songs": []
+  },
+  {
     "id": "Kd_qD_KO3cs",
     "memberId": "raco",
     "publishedAt": "2026-12-13",
     "title": "【縦型朝活】おはよう☀️ゆるく歌おうかな！【音ノ瀬らこ/ミリプロ】",
-    "duration": 0,
+    "duration": 7124,
     "songs": []
   },
   {

@@ -1,40 +1,22 @@
 {
-  "updatedAt": "2026-12-13T22:29:53.942Z",
+  "updatedAt": "2026-12-15T03:04:30.562Z",
   "streams": [
     {
-      "id": "Kd_qD_KO3cs",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "title": "【縦型朝活】おはよう☀️ゆるく歌おうかな！【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/Kd_qD_KO3cs/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-13T22:29:44Z",
-      "status": "live"
-    },
-    {
-      "id": "GS1Wp0TDkEc",
-      "memberId": "akubi",
-      "member": "あくび・でもんすぺーど",
-      "title": "わんわんにゃんにゃんグッズ受付中👿♠️",
-      "thumb": "https://i.ytimg.com/vi/GS1Wp0TDkEc/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-14T14:00:00Z",
-      "status": "upcoming"
-    },
-    {
-      "id": "tUZw65HEVPc",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "title": "【📢グッズ情報】わんわんにゃんにゃんコレクション 2026 受注開始！",
-      "thumb": "https://i.ytimg.com/vi/tUZw65HEVPc/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-14T14:45:00Z",
-      "status": "upcoming"
-    },
-    {
-      "id": "N9cuK9dWtm4",
+      "id": "lAT6iWPxU8o",
       "memberId": "mahoro",
       "member": "鹿乃まほろ",
-      "title": "🍓ミリプロ わんわんにゃんにゃんコレクション 2026🦌【〆12/14】",
-      "thumb": "https://i.ytimg.com/vi/N9cuK9dWtm4/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-14T14:45:00Z",
+      "title": "【#VCRSTORY】安心安全無事故の救急隊！…になりたい気持ち【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/lAT6iWPxU8o/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-15T08:45:00Z",
+      "status": "upcoming"
+    },
+    {
+      "id": "Tp8WfaHfXe0",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【VCR STORY┆DAY 03】やすらぎメカニック(新人)【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/Tp8WfaHfXe0/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-15T12:00:00Z",
       "status": "upcoming"
     },
     {
@@ -115,13 +97,153 @@
   ],
   "videos": [
     {
+      "id": "lAT6iWPxU8o",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "【#VCRSTORY】安心安全無事故の救急隊！…になりたい気持ち【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/lAT6iWPxU8o/hqdefault.jpg?v=6b207eff",
+      "publishedAt": "2026-12-14T23:42:53Z",
+      "live": false
+    },
+    {
+      "id": "aDNfwEPU6OI",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
+      "title": "【VCR STORY ￤ 2日目】たくさんの人を助けるぞ～！！【#あまかみらいぶ】",
+      "thumb": "https://i.ytimg.com/vi/aDNfwEPU6OI/hqdefault.jpg",
+      "publishedAt": "2026-12-14T20:04:33Z",
+      "live": false
+    },
+    {
+      "id": "L2nUHEN67uE",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 VCRSTORY 】人見知り、卒業？ ⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/L2nUHEN67uE/hqdefault.jpg",
+      "publishedAt": "2026-12-14T18:32:43Z",
+      "live": false
+    },
+    {
+      "id": "vSDkOIxktiA",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【 #VCRSTORY🌈Day2 】飲食店のメニューを決めるのカモな！【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/vSDkOIxktiA/hqdefault.jpg",
+      "publishedAt": "2026-12-14T18:28:26Z",
+      "live": false
+    },
+    {
+      "id": "Tp8WfaHfXe0",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 03】やすらぎメカニック(新人)【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/Tp8WfaHfXe0/hqdefault.jpg?v=6b20187c",
+      "publishedAt": "2026-12-14T16:25:29Z",
+      "live": false
+    },
+    {
+      "id": "sK9onKz7AME",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 02】接客業時代を思い出せ！？新人メカニック🔧【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/sK9onKz7AME/hqdefault.jpg",
+      "publishedAt": "2026-12-14T15:59:52Z",
+      "live": false
+    },
+    {
+      "id": "SKAINMFtxP0",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 歌枠 〗可能な限り歌枠ウィーク、チルのお時間〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/SKAINMFtxP0/hqdefault.jpg",
+      "publishedAt": "2026-12-14T15:39:23Z",
+      "live": false
+    },
+    {
+      "id": "dYCpSA5rTD8",
+      "memberId": "liz",
+      "member": "雨夜リズ",
+      "channelTitle": "雨夜リズ / Amayo Liz",
+      "title": "【歌枠】月曜日に癒しの夜歌枠【雨夜リズ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/dYCpSA5rTD8/hqdefault.jpg",
+      "publishedAt": "2026-12-14T15:16:20Z",
+      "live": false
+    },
+    {
+      "id": "P63pvaTT9m8",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "【#VCRSTORY】街のお医者さん！今日もみんなのこと癒しますദ്ദി(⩌ᴗ⩌ )【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/P63pvaTT9m8/hqdefault.jpg",
+      "publishedAt": "2026-12-14T13:13:49Z",
+      "live": false
+    },
+    {
+      "id": "hOFFhcHv_rk",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【あなたはどっちが好き？】高音vs低音歌唱バトル！！【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/hOFFhcHv_rk/hqdefault.jpg",
+      "publishedAt": "2026-12-14T09:01:05Z",
+      "live": false
+    },
+    {
+      "id": "0mApOeiueHs",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【アニメ】北風と太陽 #ミリプロ #anime",
+      "thumb": "https://i.ytimg.com/vi/0mApOeiueHs/hqdefault.jpg",
+      "publishedAt": "2026-12-14T09:00:35Z",
+      "live": false
+    },
+    {
+      "id": "9Bj1bQwzD-w",
+      "memberId": "mayoi",
+      "member": "旋風マヨイ",
+      "channelTitle": "旋風マヨイ / TsumujiMayoi",
+      "title": "【早口の裏ワザ⁉️】熱異常歌ってみたの裏側…【旋風マヨイ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/9Bj1bQwzD-w/hqdefault.jpg",
+      "publishedAt": "2026-12-14T09:00:31Z",
+      "live": false
+    },
+    {
+      "id": "lHXJC9twPg4",
+      "memberId": "koma",
+      "member": "小廻こま",
+      "channelTitle": "小廻こま / Komawari Koma",
+      "title": "【夕霧レイと！】しんでしまうとはなさけない！【小廻こま/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/lHXJC9twPg4/hqdefault.jpg",
+      "publishedAt": "2026-12-14T09:00:03Z",
+      "live": false
+    },
+    {
+      "id": "hIa1WSGTTHE",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "【縦型朝活】おはよう☀️ゆるく歌おうかな！【音ノ瀬らこ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/hIa1WSGTTHE/hqdefault.jpg?v=6b1f4481",
+      "publishedAt": "2026-12-14T01:21:05Z",
+      "live": false
+    },
+    {
       "id": "Kd_qD_KO3cs",
       "memberId": "raco",
       "member": "音ノ瀬らこ",
       "channelTitle": "音ノ瀬らこ / Otonose Raco",
       "title": "【縦型朝活】おはよう☀️ゆるく歌おうかな！【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/Kd_qD_KO3cs/hqdefault.jpg?v=6b1f18a3",
-      "publishedAt": "2026-12-13T22:29:44Z",
+      "thumb": "https://i.ytimg.com/vi/Kd_qD_KO3cs/hqdefault.jpg",
+      "publishedAt": "2026-12-14T00:33:04Z",
       "live": false
     },
     {
@@ -273,157 +395,7 @@
       "thumb": "https://i.ytimg.com/vi/A7spYFe1pHg/hqdefault.jpg",
       "publishedAt": "2026-12-12T13:46:24Z",
       "live": false
-    },
-    {
-      "id": "7xEEDr_2y54",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【歌枠】なにかが投稿されるらしい【音ノ瀬らこ /ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/7xEEDr_2y54/hqdefault.jpg",
-      "publishedAt": "2026-12-12T12:06:34Z",
-      "live": false
-    },
-    {
-      "id": "TPAiqUKKLdc",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "恥ずかしいか青春は / 音ノ瀬らこ (cover)",
-      "thumb": "https://i.ytimg.com/vi/TPAiqUKKLdc/hqdefault.jpg",
-      "publishedAt": "2026-12-12T12:00:10Z",
-      "live": false
-    },
-    {
-      "id": "XG_JY0LNpiI",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "StaRt / どらごん・ぽめらにあん（cover）",
-      "thumb": "https://i.ytimg.com/vi/XG_JY0LNpiI/hqdefault.jpg",
-      "publishedAt": "2026-12-12T11:00:11Z",
-      "live": false
-    },
-    {
-      "id": "w7_EIeseWGY",
-      "memberId": "pukaama",
-      "member": "ぷかあまぱーく",
-      "channelTitle": "ぷかあまぱーく",
-      "title": "【地獄】縛りだらけのお絵描きに挑戦した結果ｗｗ",
-      "thumb": "https://i.ytimg.com/vi/w7_EIeseWGY/hqdefault.jpg",
-      "publishedAt": "2026-12-12T10:00:09Z",
-      "live": false
-    },
-    {
-      "id": "JfUCgdtDXug",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【アニメ】I love...？ #ミリプロ #anime",
-      "thumb": "https://i.ytimg.com/vi/JfUCgdtDXug/hqdefault.jpg",
-      "publishedAt": "2026-12-12T09:00:17Z",
-      "live": false
-    },
-    {
-      "id": "cIDXX0zFELc",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【サムライハート】だんだんハモって歌ってみた！【夕霧レイ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/cIDXX0zFELc/hqdefault.jpg",
-      "publishedAt": "2026-12-12T09:00:09Z",
-      "live": false
-    },
-    {
-      "id": "YKI7QO-ZJJI",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 APEX┆】感謝のフルパ♪ゆるゆるえぺ！ w/音ノ瀬らこ,海琳あおい【 ゆらぎゆら/ミリプロ 】ウィンター エクスプレス→ランク",
-      "thumb": "https://i.ytimg.com/vi/YKI7QO-ZJJI/hqdefault.jpg",
-      "publishedAt": "2026-12-12T08:41:29Z",
-      "live": false
-    },
-    {
-      "id": "JuA0Gd0r5t4",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【APEX】クリスマスの予定はウィンターエクスプレス一択なんですよ【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/JuA0Gd0r5t4/hqdefault.jpg",
-      "publishedAt": "2026-12-12T08:19:38Z",
-      "live": false
-    },
-    {
-      "id": "EGV7YW5Dy90",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【 APEX 】目を覚ませぇ！えぺやるんだー！【 音ノ瀬らこ/ゆらぎゆら/海琳あおい 】#のばのあそびば",
-      "thumb": "https://i.ytimg.com/vi/EGV7YW5Dy90/hqdefault.jpg",
-      "publishedAt": "2026-12-12T08:13:11Z",
-      "live": false
-    },
-    {
-      "id": "JK3SK3vZCb8",
-      "memberId": "liz",
-      "member": "雨夜リズ",
-      "channelTitle": "雨夜リズ / Amayo Liz",
-      "title": "【 VALORANT】久々ばろーーーー❣【海琳あおい/夕霧レイ/雨夜リズ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/JK3SK3vZCb8/hqdefault.jpg",
-      "publishedAt": "2026-12-11T22:34:21Z",
-      "live": false
-    },
-    {
-      "id": "ZpMdX6MaDYk",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 APEX 】寝る前にちょっとだけ！目指せゴールド！【 ゆらぎゆら/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/ZpMdX6MaDYk/hqdefault.jpg",
-      "publishedAt": "2026-12-11T19:50:43Z",
-      "live": false
-    },
-    {
-      "id": "mcey6fBxth8",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【VALORANT】ナイトマーケット見る！→フルパ！！【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/mcey6fBxth8/hqdefault.jpg",
-      "publishedAt": "2026-12-11T16:34:27Z",
-      "live": false
-    },
-    {
-      "id": "PKspFiWI8ts",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 VALORANT 】時間人数未定！ナイトマーケットが来るらしい⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/PKspFiWI8ts/hqdefault.jpg",
-      "publishedAt": "2026-12-11T16:34:05Z",
-      "live": false
-    },
-    {
-      "id": "6KKYZq0zp3g",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 Minecraft 】ダイヤ1000個耐久！？【 ゆらぎゆら/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/6KKYZq0zp3g/hqdefault.jpg",
-      "publishedAt": "2026-12-11T16:21:36Z",
-      "live": false
     }
   ],
-  "live": [
-    {
-      "id": "Kd_qD_KO3cs",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "title": "【縦型朝活】おはよう☀️ゆるく歌おうかな！【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/Kd_qD_KO3cs/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-13T22:29:44Z",
-      "status": "live"
-    }
-  ]
+  "live": []
 }
