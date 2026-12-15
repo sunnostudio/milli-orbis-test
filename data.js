@@ -1973,6 +1973,16 @@ const NEWS = [
   {
     date: "2026-12-12",
     tag: "お正月",
+    title: "Brand New Years 2027、予告ページ「ミリ神社、開門。」を公開",
+    desc: "12月26日の特設サイト公開、2027年1月1日の初詣に向けて、予告ページを公開しました。ミリ神社・ミリみくじ・絵馬や、Milli Unishare・Milli Kit・Milli Gamesのお正月企画を紹介しています。",
+    image: "orbista/brand-new-years-2027/assets/shrine/teaser-ogp-1200x630.jpg",
+    url: "orbista/brand-new-years-2027/teaser",
+    source: "milliorbis",
+    en: { tag: "New Year", title: "Brand New Years 2027 Teaser Page “Milli Shrine Opens” Now Live", desc: "Ahead of the special site opening on December 26 and the first shrine visit on January 1, 2027, the teaser page is now live with a look at Milli Shrine, the Milli Omikuji, ema plaques, and New Year projects from Milli Unishare, Milli Kit, and Milli Games." }
+  },
+  {
+    date: "2026-12-12",
+    tag: "お正月",
     title: "Milli Kit、年賀状メーカー「Milli Letter」を公開",
     desc: "和モダンのテンプレートに写真・文字・スタンプを選ぶだけ。ログイン不要、スマホだけで年賀状が完成し、PNG/PDF保存やX/LINE共有に対応しています。",
     image: "news/press/milli-kit-milli-letter/ogp.jpg",

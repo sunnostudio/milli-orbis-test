@@ -741,6 +741,41 @@ ul { padding: 0; }
   line-height: 1.7;
 }
 
+.next-event-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 8px 20px;
+  border-radius: 999px;
+  background: linear-gradient(120deg, var(--accent-strong) 0%, #8b64e8 55%, var(--pink) 100%);
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: clamp(0.68rem, 1.4vw, 0.78rem);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  box-shadow: 0 10px 22px rgba(106, 79, 214, 0.24);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.next-event-cta:hover,
+.next-event-cta:focus-visible {
+  color: #fff;
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(106, 79, 214, 0.3);
+  filter: brightness(1.04);
+}
+
+.next-event-cta:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.next-event-cta span { transition: transform 0.2s ease; }
+.next-event-cta:hover span { transform: translateX(3px); }
+
 /* スクロールキュー */
 .scroll-cue {
   display: inline-flex;

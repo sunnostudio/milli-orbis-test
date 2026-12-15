@@ -631,6 +631,162 @@ img { max-width: 100%; }
   margin-top: 10px;
   font-family: var(--font-display);
 }
+/* ヒーロー内ティザーバナー */
+.hero-teaser {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 190px;
+  align-items: stretch;
+  max-width: 680px;
+  margin: 20px auto 0;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  border-radius: 22px;
+  background:
+    radial-gradient(circle at 12% 12%, rgba(255, 215, 126, 0.22), transparent 42%),
+    linear-gradient(135deg, #101b30 0%, #1b2b4a 58%, #263a61 100%);
+  box-shadow: 0 8px 0 rgba(38, 30, 70, 0.16), 0 18px 38px rgba(38, 30, 70, 0.22);
+  color: #fff7e8;
+  text-align: left;
+  text-decoration: none;
+  isolation: isolate;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.hero-teaser::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    radial-gradient(1px 1px at 12% 24%, rgba(255, 255, 255, 0.65) 98%, transparent),
+    radial-gradient(1px 1px at 34% 70%, rgba(255, 255, 255, 0.45) 98%, transparent),
+    radial-gradient(1px 1px at 58% 18%, rgba(255, 255, 255, 0.55) 98%, transparent),
+    radial-gradient(1px 1px at 78% 62%, rgba(255, 255, 255, 0.4) 98%, transparent);
+  background-size: 220px 160px;
+  opacity: 0.8;
+  pointer-events: none;
+}
+.hero-teaser:hover,
+.hero-teaser:focus-visible {
+  color: #fff7e8;
+  text-decoration: none;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 0 rgba(38, 30, 70, 0.18), 0 22px 44px rgba(38, 30, 70, 0.28);
+}
+.hero-teaser:focus-visible {
+  outline: 3px solid #ffd98a;
+  outline-offset: 4px;
+}
+.hero-teaser-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  min-width: 0;
+  padding: 16px 20px 16px 22px;
+}
+.hero-teaser-kicker {
+  color: #ffd98a;
+  font-family: var(--font-display);
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+}
+.hero-teaser-title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  color: #fffaf0;
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.6vw, 1.55rem);
+  font-weight: 900;
+  line-height: 1.3;
+  letter-spacing: 0.04em;
+}
+.hero-teaser-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #b7352f;
+  color: #fff;
+  font-size: 0.62rem;
+  font-weight: 900;
+  line-height: 1.6;
+  letter-spacing: 0.08em;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.22);
+}
+.hero-teaser-meta {
+  color: rgba(255, 247, 232, 0.82);
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.hero-teaser-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: #fff7e8;
+  color: #1b2b4a;
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.hero-teaser-cta > span:last-child { transition: transform 0.2s ease; }
+.hero-teaser:hover .hero-teaser-cta,
+.hero-teaser:focus-visible .hero-teaser-cta { background: #ffd98a; color: #101b30; }
+.hero-teaser:hover .hero-teaser-cta > span:last-child,
+.hero-teaser:focus-visible .hero-teaser-cta > span:last-child { transform: translateX(3px); }
+.hero-teaser-thumb {
+  position: relative;
+  display: block;
+  min-height: 148px;
+  background: #dfe8ea;
+}
+.hero-teaser-thumb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(16, 27, 48, 0.55) 0%, transparent 38%);
+  pointer-events: none;
+}
+.hero-teaser-thumb picture {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+.hero-teaser-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 52% 50%;
+}
+@media (max-width: 620px) {
+  .hero-teaser {
+    grid-template-columns: minmax(0, 1fr) 112px;
+    margin-top: 16px;
+    border-radius: 18px;
+  }
+  .hero-teaser-copy { padding: 12px 12px 12px 14px; gap: 3px; }
+  .hero-teaser-kicker { font-size: 0.52rem; letter-spacing: 0.1em; }
+  .hero-teaser-title { font-size: 1.05rem; gap: 4px 6px; }
+  .hero-teaser-badge { padding: 2px 7px; font-size: 0.54rem; }
+  .hero-teaser-meta { font-size: 0.6rem; letter-spacing: 0.04em; }
+  .hero-teaser-cta { margin-top: 6px; padding: 4px 11px; font-size: 0.66rem; }
+  .hero-teaser-thumb { min-height: 136px; }
+}
+@media (max-width: 360px) {
+  .hero-teaser { grid-template-columns: minmax(0, 1fr) 88px; }
+  .hero-teaser-title { font-size: 0.98rem; }
+}
 .hero-deco { position: absolute; inset: 0; pointer-events: none; }
 .hero-deco span {
   position: absolute;

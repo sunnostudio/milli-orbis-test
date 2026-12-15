@@ -26,6 +26,11 @@ window.I18N = {
 
     /* ヒーロー・カウントダウン */
     "hero.sub": "ここを開けば、今のミリプロのすべてにアクセスできる",
+    "hero.teaser.kicker": "ORBISTA — BRAND NEW YEARS 2027",
+    "hero.teaser.title": "ミリ神社、開門。",
+    "hero.teaser.badge": "予告ページ公開中",
+    "hero.teaser.meta": "2026.12.26 OPEN ／ 2027.1.1 初詣",
+    "hero.teaser.cta": "予告を見る",
     "birthday.banner": "今日は {names} の誕生日！ みんなでお祝いしよう！",
     "cd.title": "カウントダウン",
     "cd.pop": "ポップ",
@@ -505,6 +510,11 @@ window.I18N = {
 
     /* Hero & countdown */
     "hero.sub": "Open here to access everything happening in MilliPro right now",
+    "hero.teaser.kicker": "ORBISTA — BRAND NEW YEARS 2027",
+    "hero.teaser.title": "Milli Shrine Opens.",
+    "hero.teaser.badge": "Teaser Now Live",
+    "hero.teaser.meta": "2026.12.26 OPEN / 2027.1.1 First Visit",
+    "hero.teaser.cta": "View Teaser",
     "birthday.banner": "Today is {names}'s birthday! Let's all celebrate!",
     "cd.title": "Countdown",
     "cd.pop": "Pop",
