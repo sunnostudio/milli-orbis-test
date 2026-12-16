@@ -1081,6 +1081,11 @@ window.SONGS = {
       "urls": [
         {
           "id": "g4qGSYgxHLU",
+          "memberId": "koma",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "id": "g4qGSYgxHLU",
           "memberId": "nuhu",
           "publishedAt": "2026-08-19"
         },

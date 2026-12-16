@@ -1,11 +1,19 @@
 /* 自動生成: node scripts/fetch-karaoke.js（変更しないでください） */
 window.KARAOKE = [
   {
+    "id": "IBdMd3K9T5s",
+    "memberId": "yura",
+    "publishedAt": "2026-12-16",
+    "title": "【 歌枠 】初めましての人も！たくさん歌う【 #ゆらのやすらぎ 】",
+    "duration": 5237,
+    "songs": []
+  },
+  {
     "id": "ciwhHsKKd8o",
     "memberId": "tsukuri",
     "publishedAt": "2026-12-15",
     "title": "〖 歌枠 〗お昼休憩一緒にいい？可能な限り歌枠ウィーク〖 眠雲ツクリ / ミリプロ 〗",
-    "duration": 0,
+    "duration": 4682,
     "songs": []
   },
   {
@@ -304,7 +312,83 @@ window.KARAOKE = [
     "publishedAt": "2026-12-15",
     "title": "【 歌枠 】25万人ありがとう！告知ありです！【小廻こま/ミリプロ】",
     "duration": 6440,
-    "songs": []
+    "songs": [
+      {
+        "key": "夜もすがら君想ふ",
+        "title": "夜もすがら君想ふ / TOKOTOKO",
+        "start": 291,
+        "end": 852,
+        "en": {
+          "title": "I think about you at night / TOKOTOKO"
+        }
+      },
+      {
+        "key": "ノダウト",
+        "title": "ノーダウト / Official髭男dism",
+        "start": 852,
+        "end": 1475,
+        "en": {
+          "title": "No Doubt / Official Hige Dandism"
+        }
+      },
+      {
+        "key": "欲望に満ちた青年団",
+        "title": "欲望に満ちた青年団 / ONE OK ROCK",
+        "start": 1475,
+        "end": 2333,
+        "en": {
+          "title": "Desireful Youth Group / ONE OK ROCK"
+        }
+      },
+      {
+        "key": "チャイナアドバイス",
+        "title": "チャイナアドバイス / 相対性理論",
+        "start": 2333,
+        "end": 2700,
+        "en": {
+          "title": "China Advice / Theory of Relativity"
+        }
+      },
+      {
+        "key": "グッズ紹介",
+        "title": "グッズ紹介",
+        "start": 2700,
+        "end": 4240
+      },
+      {
+        "key": "ブレメン",
+        "title": "ブレーメン / ヨルシカ",
+        "start": 4240,
+        "end": 4533
+      },
+      {
+        "key": "ソワレ",
+        "title": "ソワレ / 星街すいせい",
+        "start": 4533,
+        "end": 4857,
+        "en": {
+          "title": "Soiree / Hoshimachi Suisei"
+        }
+      },
+      {
+        "key": "東京フラッシュ",
+        "title": "東京フラッシュ / Vaundy",
+        "start": 4857,
+        "end": 5119,
+        "en": {
+          "title": "Tokyo Flash / Vaundy"
+        }
+      },
+      {
+        "key": "夜明けと蛍",
+        "title": "夜明けと蛍 / n-buna",
+        "start": 5119,
+        "end": 6440,
+        "en": {
+          "title": "Dawn and fireflies / n-buna"
+        }
+      }
+    ]
   },
   {
     "id": "SKAINMFtxP0",
@@ -480,7 +564,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-15",
     "title": "【歌枠】珍しすぎるかなり夜歌枠🐰【雨夜リズ/ミリプロ】",
     "duration": 7623,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Too rare pretty night song frame 🐰 [Ameya Riz/MilliPro]"
+    }
   },
   {
     "id": "_LPhVs1jP6I",
@@ -488,7 +575,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-14",
     "title": "【 歌枠 】15万人耐久！がんばる ⟡.· 【 夕霧レイ/ミリプロ 】",
     "duration": 10520,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Endurance for 150,000 people! I'll do my best ⟡.· [Rei Yugiri/MilliPro]"
+    }
   },
   {
     "id": "YR3-NjMBTDI",
@@ -496,7 +586,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-13",
     "title": "【歌枠】ねむーーーーい‼️‼️‼️【音ノ瀬らこ /ミリプロ】",
     "duration": 8734,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Sleepy!! ️!! ️!! ️ [Rako Otonose / MilliPro]"
+    }
   },
   {
     "id": "sb2k1uNdMNg",
@@ -504,7 +597,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-07",
     "title": "【歌枠】リクエストタイム祭りをしようじゃないか！【音ノ瀬らこ /ミリプロ】",
     "duration": 8352,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Let's have a request time festival! [Rako Otonose/MilliPro]"
+    }
   },
   {
     "id": "WRbjivMIQKk",
@@ -512,7 +608,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-07",
     "title": "〖 歌枠 〗寝かしつけ歌〖 眠雲ツクリ / ミリプロ 〗",
     "duration": 6928,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "〖 Song frame 〗 Sleeping song 〖 Nemugumo Tsukuri / Millipro 〗"
+    }
   },
   {
     "id": "Tka1c4DXly4",
@@ -520,7 +619,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-07",
     "title": "【歌枠】久々の３D雨夜さんですよ🌂【雨夜リズ/ミリプロ】",
     "duration": 6516,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] It's been a while since I've seen 3D Ameya🌂 [Ameya Liz/MilliPro]"
+    }
   },
   {
     "id": "kAhJw-_o2BI",
@@ -528,7 +630,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-05",
     "title": "【歌枠】寝る前に聴いていかない？【音ノ瀬らこ /ミリプロ】",
     "duration": 8204,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Why don't you listen to it before going to bed? [Rako Otonose/MilliPro]"
+    }
   },
   {
     "id": "g8JnUfKAlmY",
@@ -536,7 +641,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-04",
     "title": "【 歌枠 】リハビリ！ちょっと歌ってみる♪【ゆらぎゆら/ミリプロ】",
     "duration": 6190,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Rehabilitation! Let's sing a little ♪ [Yuragi Yura/MilliPro]"
+    }
   },
   {
     "id": "cYAYRJEnd0M",
@@ -1000,43 +1108,64 @@ window.KARAOKE = [
         "key": "オシャレ大作戦",
         "title": "オシャレ大作戦 / ネクライトーキー",
         "start": 2113,
-        "end": 2347
+        "end": 2347,
+        "en": {
+          "title": "Oshare Daisakusen / Nekry Talkie"
+        }
       },
       {
         "key": "狂乱heykids!!",
         "title": "狂乱Hey Kids!! / THE ORAL CIGARETTES",
         "start": 2347,
-        "end": 2753
+        "end": 2753,
+        "en": {
+          "title": "Kyouran Hey Kids!! / THE ORAL CIGARETTES"
+        }
       },
       {
         "key": "青い春",
         "title": "青い春 / SUPER BEAVER",
         "start": 2753,
-        "end": 3237
+        "end": 3237,
+        "en": {
+          "title": "Blue Spring / SUPER BEAVER"
+        }
       },
       {
         "key": "分かってないよ",
         "title": "分かってないよ / WurtS",
         "start": 3237,
-        "end": 3622
+        "end": 3622,
+        "en": {
+          "title": "I don't understand / WurtS"
+        }
       },
       {
         "key": "平成ペイン",
         "title": "平成ペイン / go!go!vanillas",
         "start": 3622,
-        "end": 3872
+        "end": 3872,
+        "en": {
+          "title": "Heisei Pain / go!go!vanillas"
+        }
       },
       {
         "key": "拝啓、少年よ",
         "title": "拝啓、少年よ /Hump Back",
         "start": 3872,
-        "end": 4070
+        "end": 4070,
+        "en": {
+          "title": "Dear boy/Hump Back"
+        }
       },
       {
         "key": "ふっかつのじゅもん",
         "title": "ふっかつのじゅもん / sumika",
         "start": 4070,
-        "end": 4338
+        "end": 4338,
+        "en": {
+          "title": "Fukkatsu no Jumon / sumika"
+        }
       },
       {
         "key": "栞",
@@ -1060,7 +1189,10 @@ window.KARAOKE = [
         "key": "カメラフィルタ遊びたいむ",
         "title": "カメラフィルター遊びたいむ",
         "start": 5428,
-        "end": 6384
+        "end": 6384,
+        "en": {
+          "title": "I want to play with camera filters"
+        }
       }
     ],
     "en": {
@@ -1526,7 +1658,10 @@ window.KARAOKE = [
           "title": "Supernachatread"
         }
       }
-    ]
+    ],
+    "en": {
+      "title": "[Song quota] 350,000 people! Let's go there now! [Komakoma/MilliPro]"
+    }
   },
   {
     "id": "aJfehUnazm4",
@@ -1697,7 +1832,10 @@ window.KARAOKE = [
         "key": "ジングルベル🔔",
         "title": "ジングルベル🔔",
         "start": 1266,
-        "end": 1607
+        "end": 1607,
+        "en": {
+          "title": "Jingle bells🔔"
+        }
       },
       {
         "key": "イケナイ太陽",
@@ -1721,13 +1859,19 @@ window.KARAOKE = [
         "key": "blieve",
         "title": "Blieve / 合唱曲",
         "start": 2490,
-        "end": 2722
+        "end": 2722,
+        "en": {
+          "title": "Blieve / Choral song"
+        }
       },
       {
         "key": "godknows...",
         "title": "(少しだけ)God knows... / ハルヒ",
         "start": 2722,
-        "end": 2895
+        "end": 2895,
+        "en": {
+          "title": "(Just a little) God knows... / Haruhi"
+        }
       },
       {
         "key": "気まぐれロマンティック",
@@ -1747,7 +1891,10 @@ window.KARAOKE = [
           "title": "Supernachatread"
         }
       }
-    ]
+    ],
+    "en": {
+      "title": "[Song frame] Omawarisan, Dazo [Komawarikoma/MilliPro]"
+    }
   },
   {
     "id": "o3XAww8qJZA",
@@ -2222,7 +2369,10 @@ window.KARAOKE = [
         "key": "みむかゥわナイストライ",
         "title": "(1回目)みむかゥわナイストライ / ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ",
         "start": 266,
-        "end": 717
+        "end": 717,
+        "en": {
+          "title": "(1st time) Nununununununununununununununununu / Nunununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununu"
+        }
       },
       {
         "key": "トンツカタンタン",
@@ -2237,7 +2387,10 @@ window.KARAOKE = [
         "key": "きょういくばんぐみのテマ",
         "title": "きょういくばんぐみのテーマ / やみの おねえさん",
         "start": 1102,
-        "end": 1267
+        "end": 1267,
+        "en": {
+          "title": "The theme of today's travel bangumi / Yami no Onee-san"
+        }
       },
       {
         "key": "mrs.pumpkinの滑稽な夢",
@@ -2270,7 +2423,10 @@ window.KARAOKE = [
         "key": "こちら、幸福安心委員会です。",
         "title": "こちら、幸福安心委員会です。 / うたたP",
         "start": 2067,
-        "end": 2430
+        "end": 2430,
+        "en": {
+          "title": "This is the Happiness and Security Committee. / UtataP"
+        }
       },
       {
         "key": "チルノのパフェクトさんすう教室",
@@ -2330,7 +2486,10 @@ window.KARAOKE = [
         "key": "マツケンサンバii",
         "title": "マツケンサンバII / 松平健",
         "start": 4083,
-        "end": 4384
+        "end": 4384,
+        "en": {
+          "title": "Matsuken Samba II / Ken Matsudaira"
+        }
       },
       {
         "key": "俺さ東京さ行ぐだ",
@@ -2363,7 +2522,10 @@ window.KARAOKE = [
         "key": "さよならまたいつか!",
         "title": "さよーならまたいつか! / 米津玄師",
         "start": 5551,
-        "end": 5757
+        "end": 5757,
+        "en": {
+          "title": "Goodbye, see you someday! / Kenshi Yonezu"
+        }
       },
       {
         "key": "ゴゴ幽霊船",
@@ -2423,7 +2585,10 @@ window.KARAOKE = [
         "key": "右に曲ガル",
         "title": "右に曲ガール / はるふり",
         "start": 7386,
-        "end": 7623
+        "end": 7623,
+        "en": {
+          "title": "Girl on the right / Harufuri"
+        }
       },
       {
         "key": "ノダウト",
@@ -2438,7 +2603,10 @@ window.KARAOKE = [
         "key": "レモン",
         "title": "(ゆる)レモン / 米津玄師",
         "start": 7894,
-        "end": 8220
+        "end": 8220,
+        "en": {
+          "title": "(Yuru) Lemon / Kenshi Yonezu"
+        }
       },
       {
         "key": "小さな恋のうた",
@@ -2504,7 +2672,10 @@ window.KARAOKE = [
         "key": "かいしんのいちげき!",
         "title": "かいしんのいちげき! / 天月",
         "start": 10345,
-        "end": 10587
+        "end": 10587,
+        "en": {
+          "title": "Kaishin no Ichigeki! / Amatsuki"
+        }
       },
       {
         "key": "ソワレ",
@@ -2557,7 +2728,10 @@ window.KARAOKE = [
           "title": "Dawn and fireflies / N-buna"
         }
       }
-    ]
+    ],
+    "en": {
+      "title": "[Song frame] 300,000 people commemoration! It's over until I sing all 40 songs [Komakoma/MilliPro]"
+    }
   },
   {
     "id": "uAQbCGcOqPY",
@@ -2647,7 +2821,10 @@ window.KARAOKE = [
           "title": "Famous saying"
         }
       }
-    ]
+    ],
+    "en": {
+      "title": "[Song frame] Yurutto Chilluttari song frame [Komawarikoma/MilliPro]"
+    }
   },
   {
     "id": "5Tk9e2MjTNU",
@@ -2747,9 +2924,15 @@ window.KARAOKE = [
         "key": "すぱなチャット読み",
         "title": "すーぱーなチャット読み",
         "start": 3461,
-        "end": 4789
+        "end": 4789,
+        "en": {
+          "title": "super chat reading"
+        }
       }
-    ]
+    ],
+    "en": {
+      "title": "[Song frame] Let's sing secretly at night [Komakoma/MilliPro]"
+    }
   },
   {
     "id": "DEuUyvaGGcU",
@@ -2762,7 +2945,10 @@ window.KARAOKE = [
         "key": "告知",
         "title": "歌ってみた告知",
         "start": 276,
-        "end": 490
+        "end": 490,
+        "en": {
+          "title": "Announcement of singing"
+        }
       },
       {
         "key": "夜明けと蛍",
@@ -2786,13 +2972,19 @@ window.KARAOKE = [
         "key": "madheadlove",
         "title": "(1番のみ)MAD HEAD LOVE / 米津玄師",
         "start": 1507,
-        "end": 1639
+        "end": 1639,
+        "en": {
+          "title": "(No. 1 only) MAD HEAD LOVE / Kenshi Yonezu"
+        }
       },
       {
         "key": "madheadlove",
         "title": "(2番からキー変更)MAD HEAD LOVE / 米津玄師",
         "start": 1639,
-        "end": 2176
+        "end": 2176,
+        "en": {
+          "title": "(Key changed from No. 2) MAD HEAD LOVE / Kenshi Yonezu"
+        }
       },
       {
         "key": "絶頂讃",
@@ -2825,7 +3017,10 @@ window.KARAOKE = [
         "key": "helpme,erinnnnnn!!",
         "title": "Help me,ERINNNNNN!! / ビートまりお",
         "start": 3320,
-        "end": 4146
+        "end": 4146,
+        "en": {
+          "title": "Help me, ERINNNNNN!! / Beat Mario"
+        }
       },
       {
         "key": "夜もすがら君想ふ",
@@ -2863,7 +3058,10 @@ window.KARAOKE = [
           "title": "Senbonzakura/KurousaP"
         }
       }
-    ]
+    ],
+    "en": {
+      "title": "[Song frame] First highly rated endurance! Finally it's revealed! ? [Komakoma/MilliPro]"
+    }
   },
   {
     "id": "TiJ20dso9UA",
@@ -2876,7 +3074,10 @@ window.KARAOKE = [
         "key": "お披露目1",
         "title": "お披露目1",
         "start": 287,
-        "end": 522
+        "end": 522,
+        "en": {
+          "title": "Unveiling 1"
+        }
       },
       {
         "key": "123",
@@ -2912,31 +3113,46 @@ window.KARAOKE = [
         "key": "お披露目2",
         "title": "お披露目2",
         "start": 2612,
-        "end": 2779
+        "end": 2779,
+        "en": {
+          "title": "Unveiling 2"
+        }
       },
       {
         "key": "お披露目3",
         "title": "お披露目3",
         "start": 2779,
-        "end": 2968
+        "end": 2968,
+        "en": {
+          "title": "Unveiling 3"
+        }
       },
       {
         "key": "クリエイタ様ご紹介",
         "title": "クリエイター様ご紹介",
         "start": 2968,
-        "end": 3293
+        "end": 3293,
+        "en": {
+          "title": "Introducing the creators"
+        }
       },
       {
         "key": "15万人達成したら...",
         "title": "15万人達成したら...",
         "start": 3293,
-        "end": 3387
+        "end": 3387,
+        "en": {
+          "title": "If we reach 150,000 people..."
+        }
       },
       {
         "key": "スクショたいむ",
         "title": "スクショたいむ",
         "start": 3387,
-        "end": 4418
+        "end": 4418,
+        "en": {
+          "title": "Screenshot time"
+        }
       },
       {
         "key": "鈴々",
@@ -3041,19 +3257,28 @@ window.KARAOKE = [
         "key": "ム責任集合体",
         "title": "ム責任集合体 / マサラダ",
         "start": 1999,
-        "end": 2591
+        "end": 2591,
+        "en": {
+          "title": "Mu Responsible Collective / Masalada"
+        }
       },
       {
         "key": "ワルズエンドダンスホル",
         "title": "ワールズエンド・ダンスホール / wowaka",
         "start": 2591,
-        "end": 2802
+        "end": 2802,
+        "en": {
+          "title": "World's End Dance Hall / wowaka"
+        }
       },
       {
         "key": "妄想税",
         "title": "妄想税 / DECO*27",
         "start": 2802,
-        "end": 3314
+        "end": 3314,
+        "en": {
+          "title": "Delusion tax / DECO*27"
+        }
       },
       {
         "key": "ジャンキナイトタウンオケストラ",
@@ -3092,13 +3317,19 @@ window.KARAOKE = [
         "key": "トンデモワンダズ",
         "title": "トンデモワンダーズ / Sasakure.UK",
         "start": 4655,
-        "end": 4851
+        "end": 4851,
+        "en": {
+          "title": "Tondemo Wonders / Sasakure.UK"
+        }
       },
       {
         "key": "わたしの一番かわいいところ",
         "title": "わたしの一番かわいいところ / FRUITS ZIPPER",
         "start": 4851,
-        "end": 5438
+        "end": 5438,
+        "en": {
+          "title": "The cutest part of me / FRUITS ZIPPER"
+        }
       },
       {
         "key": "フォニイ",
@@ -3197,13 +3428,19 @@ window.KARAOKE = [
         "key": "サインはb",
         "title": "(アカペラ)サインはB / B小町",
         "start": 9675,
-        "end": 10240
+        "end": 10240,
+        "en": {
+          "title": "(Acapella) Sign is B/B Komachi"
+        }
       },
       {
         "key": "ぷち告知",
         "title": "ぷち告知",
         "start": 10240,
-        "end": 10521
+        "end": 10521,
+        "en": {
+          "title": "Petit announcement"
+        }
       },
       {
         "key": "すぱなちゃっと読み",
@@ -3248,7 +3485,10 @@ window.KARAOKE = [
         "key": "ハイドアンドシク",
         "title": "ハイドアンド・シーク / 19's Sound Factory",
         "start": 619,
-        "end": 1009
+        "end": 1009,
+        "en": {
+          "title": "Hide and Seek / 19's Sound Factory"
+        }
       },
       {
         "key": "オツキミリサイタル",
@@ -3364,7 +3604,10 @@ window.KARAOKE = [
           "title": "Supernachatread"
         }
       }
-    ]
+    ],
+    "en": {
+      "title": "[Song frame] Piano I might sing slowly [Komakoma/MilliPro]"
+    }
   },
   {
     "id": "o0VxkMtD_Fo",
@@ -3404,7 +3647,10 @@ window.KARAOKE = [
         "key": "いかないで",
         "title": "いかないで / 想太",
         "start": 945,
-        "end": 1137
+        "end": 1137,
+        "en": {
+          "title": "Don't go / Sota"
+        }
       },
       {
         "key": "サマタイムレコド",
@@ -3419,7 +3665,10 @@ window.KARAOKE = [
         "key": "青空のラプソディ",
         "title": "青空のラプソディ / Fhána",
         "start": 1483,
-        "end": 1829
+        "end": 1829,
+        "en": {
+          "title": "Rhapsody of the Blue Sky / Fhána"
+        }
       },
       {
         "key": "イケナイ太陽",
@@ -3443,7 +3692,10 @@ window.KARAOKE = [
         "key": "夜もすがら君思ふ",
         "title": "夜もすがら君思ふ / TOKOTOKO",
         "start": 2336,
-        "end": 2628
+        "end": 2628,
+        "en": {
+          "title": "I think about you at night / TOKOTOKO"
+        }
       }
     ],
     "en": {
@@ -3485,7 +3737,10 @@ window.KARAOKE = [
         "key": "トンデモワンダズ",
         "title": "トンデモワンダーズ / Sasakure.UK",
         "start": 2763,
-        "end": 3267
+        "end": 3267,
+        "en": {
+          "title": "Tondemo Wonders / Sasakure.UK"
+        }
       },
       {
         "key": "gong",
@@ -3548,7 +3803,10 @@ window.KARAOKE = [
         "key": "夜をすがら君想ふ",
         "title": "夜をすがら君想ふ / TOKOTOKO",
         "start": 7639,
-        "end": 7944
+        "end": 7944,
+        "en": {
+          "title": "I think of you while watching the night / TOKOTOKO"
+        }
       },
       {
         "key": "すぱなちゃっと読み",
@@ -3602,13 +3860,19 @@ window.KARAOKE = [
         "key": "欲望に落ちた青年団",
         "title": "欲望に落ちた青年団 / ONE OK ROCK",
         "start": 1504,
-        "end": 2050
+        "end": 2050,
+        "en": {
+          "title": "Youth group that fell into desire / ONE OK ROCK"
+        }
       },
       {
         "key": "かいしんのいちげき!",
         "title": "かいしんのいちげき! / 天月",
         "start": 2050,
-        "end": 2414
+        "end": 2414,
+        "en": {
+          "title": "Kaishin no Ichigeki! / Amatsuki"
+        }
       },
       {
         "key": "すぱなちゃっと読み",
@@ -3700,7 +3964,10 @@ window.KARAOKE = [
           "title": "Salamander / DECO*27"
         }
       }
-    ]
+    ],
+    "en": {
+      "title": "[Song frame] Endurance for 50,000 people! I'll sing! [Komakoma/MilliPro]"
+    }
   },
   {
     "id": "FwrdC8aGcDo",
