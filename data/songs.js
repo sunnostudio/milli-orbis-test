@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-songs.js（変更しないでください） */
 window.SONGS = {
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "official": [
     {
       "id": "Dj9D6ZA2bDo",
@@ -3158,6 +3158,17 @@ window.SONGS = {
           "id": "mFz6EzH2v54",
           "memberId": "nono",
           "publishedAt": "2025-04-22"
+        }
+      ]
+    },
+    {
+      "title": "スピカ／小廻こま（cover）",
+      "key": "スピカ",
+      "urls": [
+        {
+          "id": "q3tEzgAzLso",
+          "memberId": "koma",
+          "publishedAt": "2026-12-15"
         }
       ]
     },

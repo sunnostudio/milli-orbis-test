@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-15T03:04:30.562Z",
+  "updatedAt": "2026-12-16T02:44:51.333Z",
   "streams": [
     {
-      "id": "lAT6iWPxU8o",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "title": "【#VCRSTORY】安心安全無事故の救急隊！…になりたい気持ち【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/lAT6iWPxU8o/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-15T08:45:00Z",
+      "id": "ciwhHsKKd8o",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "title": "〖 歌枠 〗お昼休憩一緒にいい？可能な限り歌枠ウィーク〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/ciwhHsKKd8o/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-16T03:00:00Z",
       "status": "upcoming"
     },
     {
-      "id": "Tp8WfaHfXe0",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 03】やすらぎメカニック(新人)【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/Tp8WfaHfXe0/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-15T12:00:00Z",
+      "id": "oM59lDPtOc4",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "title": "【歌枠】告知があるだと！？みんな集合だ～～！！！！【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/oM59lDPtOc4/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-18T09:00:00Z",
       "status": "upcoming"
     },
     {
@@ -97,13 +97,123 @@
   ],
   "videos": [
     {
+      "id": "Tp8WfaHfXe0",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 03】やすらぎメカニック(新人)【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/Tp8WfaHfXe0/hqdefault.jpg",
+      "publishedAt": "2026-12-15T18:44:15Z",
+      "live": false
+    },
+    {
+      "id": "E4IE9TbAamk",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 #3 VCRSTORY 】運命のあみだくじ！！！！ ⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/E4IE9TbAamk/hqdefault.jpg",
+      "publishedAt": "2026-12-15T18:33:29Z",
+      "live": false
+    },
+    {
+      "id": "Ve3fDiBbm_U",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
+      "title": "【VCR STORY ￤ 3日目】なにやら街が動く予感【#あまかみらいぶ】",
+      "thumb": "https://i.ytimg.com/vi/Ve3fDiBbm_U/hqdefault.jpg",
+      "publishedAt": "2026-12-15T18:23:35Z",
+      "live": false
+    },
+    {
       "id": "lAT6iWPxU8o",
       "memberId": "mahoro",
       "member": "鹿乃まほろ",
       "channelTitle": "鹿乃まほろ / Kano Mahoro",
       "title": "【#VCRSTORY】安心安全無事故の救急隊！…になりたい気持ち【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/lAT6iWPxU8o/hqdefault.jpg?v=6b207eff",
-      "publishedAt": "2026-12-14T23:42:53Z",
+      "thumb": "https://i.ytimg.com/vi/lAT6iWPxU8o/hqdefault.jpg",
+      "publishedAt": "2026-12-15T18:22:28Z",
+      "live": false
+    },
+    {
+      "id": "AR_xEkvaepQ",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【 #VCRSTORY🌈Day3 】レモンサワー、増やすぞ～🍋【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/AR_xEkvaepQ/hqdefault.jpg",
+      "publishedAt": "2026-12-15T18:20:10Z",
+      "live": false
+    },
+    {
+      "id": "ciwhHsKKd8o",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 歌枠 〗お昼休憩一緒にいい？可能な限り歌枠ウィーク〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/ciwhHsKKd8o/hqdefault.jpg?v=6b216f59",
+      "publishedAt": "2026-12-15T16:48:22Z",
+      "live": false
+    },
+    {
+      "id": "Xl7G6iogh5U",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 ゼルダの伝説 時のオカリナ 〗今行くぞガノンドロフ！！！#7〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/Xl7G6iogh5U/hqdefault.jpg",
+      "publishedAt": "2026-12-15T13:30:41Z",
+      "live": false
+    },
+    {
+      "id": "q3tEzgAzLso",
+      "memberId": "koma",
+      "member": "小廻こま",
+      "channelTitle": "小廻こま / Komawari Koma",
+      "title": "スピカ／小廻こま（cover）",
+      "thumb": "https://i.ytimg.com/vi/q3tEzgAzLso/hqdefault.jpg",
+      "publishedAt": "2026-12-15T11:00:07Z",
+      "live": false
+    },
+    {
+      "id": "Wq5NGtYSIaM",
+      "memberId": "pukaama",
+      "member": "ぷかあまぱーく",
+      "channelTitle": "ぷかあまぱーく",
+      "title": "究極の2択「全身タイツ…描くか着るか…」",
+      "thumb": "https://i.ytimg.com/vi/Wq5NGtYSIaM/hqdefault.jpg",
+      "publishedAt": "2026-12-15T10:00:08Z",
+      "live": false
+    },
+    {
+      "id": "q0NJ6eFXIm8",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 歌枠 〗みんなにお帰りを言いたい、可能な限り歌枠ウィーク〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/q0NJ6eFXIm8/hqdefault.jpg",
+      "publishedAt": "2026-12-15T09:22:19Z",
+      "live": false
+    },
+    {
+      "id": "dcXBDzq772g",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラ】チャンスは3回！隠れた犯人を探し出せ！【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/dcXBDzq772g/hqdefault.jpg",
+      "publishedAt": "2026-12-15T09:00:07Z",
+      "live": false
+    },
+    {
+      "id": "E4aXYhOeA9g",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
+      "title": "「液タブってPCないと使えないの？」☞実は・・・【Kamvas Pad 12】#HUION",
+      "thumb": "https://i.ytimg.com/vi/E4aXYhOeA9g/hqdefault.jpg",
+      "publishedAt": "2026-12-15T09:00:03Z",
       "live": false
     },
     {
@@ -134,16 +244,6 @@
       "title": "【 #VCRSTORY🌈Day2 】飲食店のメニューを決めるのカモな！【虹深°ぬふ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/vSDkOIxktiA/hqdefault.jpg",
       "publishedAt": "2026-12-14T18:28:26Z",
-      "live": false
-    },
-    {
-      "id": "Tp8WfaHfXe0",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 03】やすらぎメカニック(新人)【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/Tp8WfaHfXe0/hqdefault.jpg?v=6b20187c",
-      "publishedAt": "2026-12-14T16:25:29Z",
       "live": false
     },
     {
@@ -184,6 +284,16 @@
       "title": "【#VCRSTORY】街のお医者さん！今日もみんなのこと癒しますദ്ദി(⩌ᴗ⩌ )【鹿乃まほろ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/P63pvaTT9m8/hqdefault.jpg",
       "publishedAt": "2026-12-14T13:13:49Z",
+      "live": false
+    },
+    {
+      "id": "oM59lDPtOc4",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【歌枠】告知があるだと！？みんな集合だ～～！！！！【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/oM59lDPtOc4/hqdefault.jpg?v=6b1fcdc5",
+      "publishedAt": "2026-12-14T11:06:44Z",
       "live": false
     },
     {
@@ -284,116 +394,6 @@
       "title": "【 #VCRSTORY🌈Day1 】緊張の街散策！ドキドキ！【虹深°ぬふ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/nMHr-5ef8yY/hqdefault.jpg",
       "publishedAt": "2026-12-13T18:32:21Z",
-      "live": false
-    },
-    {
-      "id": "jHfmw6onSQU",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【#VCRSTORY】今日からはじまる街でどんな生活する？【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/jHfmw6onSQU/hqdefault.jpg",
-      "publishedAt": "2026-12-13T18:23:18Z",
-      "live": false
-    },
-    {
-      "id": "NfH8zC9jEVk",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "〖 歌枠 〗リハビリ歌、ってやつ〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/NfH8zC9jEVk/hqdefault.jpg",
-      "publishedAt": "2026-12-13T13:51:37Z",
-      "live": false
-    },
-    {
-      "id": "IEquoqKveIo",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【格付け】自信満々のVTuberたちにメンバーやスタッフからのリアルな評価を突きつけてみたwww",
-      "thumb": "https://i.ytimg.com/vi/IEquoqKveIo/hqdefault.jpg",
-      "publishedAt": "2026-12-13T10:00:10Z",
-      "live": false
-    },
-    {
-      "id": "DUE13vIfsdA",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "channelTitle": "音ノ乃のの / NononoNono",
-      "title": "【昼活】いぇーい┊︎#音ノ乃のの #ののん家",
-      "thumb": "https://i.ytimg.com/vi/DUE13vIfsdA/hqdefault.jpg",
-      "publishedAt": "2026-12-13T09:42:03Z",
-      "live": false
-    },
-    {
-      "id": "c4--eCEW-rs",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "【だんだんハモる】島のうた 歌ってみた🏝️【眠雲ツクリ/ミリプロ】#歌ってみた #VTuber #島のうた #ちいかわ",
-      "thumb": "https://i.ytimg.com/vi/c4--eCEW-rs/hqdefault.jpg",
-      "publishedAt": "2026-12-13T09:00:28Z",
-      "live": false
-    },
-    {
-      "id": "XZHdwr6JPAs",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【マイクラ】テトリスに潰されずゴールを目指せ！【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/XZHdwr6JPAs/hqdefault.jpg",
-      "publishedAt": "2026-12-13T09:00:17Z",
-      "live": false
-    },
-    {
-      "id": "pKJy0ZltTpM",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "a-meow-meow 2.0 🐱⚡#shorts #apt #아파트",
-      "thumb": "https://i.ytimg.com/vi/pKJy0ZltTpM/hqdefault.jpg",
-      "publishedAt": "2026-12-13T09:00:09Z",
-      "live": false
-    },
-    {
-      "id": "KUgIxSaNbYU",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 朝活┆おはゆら🌞 】デート服が帰ってきたぞ～！プチお披露目✨【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/KUgIxSaNbYU/hqdefault.jpg",
-      "publishedAt": "2026-12-13T01:53:21Z",
-      "live": false
-    },
-    {
-      "id": "-fYkPaqYvDs",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【PUKEY GODDESS SHOT TRICK】飲酒対決！なんか可愛い悪魔と酒が飲めると聞いて♪ ⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/-fYkPaqYvDs/hqdefault.jpg",
-      "publishedAt": "2026-12-12T16:15:52Z",
-      "live": false
-    },
-    {
-      "id": "Q0oAu6E6F5k",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "お待たせ。待った？",
-      "thumb": "https://i.ytimg.com/vi/Q0oAu6E6F5k/hqdefault.jpg",
-      "publishedAt": "2026-12-12T14:17:45Z",
-      "live": false
-    },
-    {
-      "id": "A7spYFe1pHg",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "ドパガキーズと餃子焼きまくりパーティーなう❕(ぬふ欠席です)",
-      "thumb": "https://i.ytimg.com/vi/A7spYFe1pHg/hqdefault.jpg",
-      "publishedAt": "2026-12-12T13:46:24Z",
       "live": false
     }
   ],
