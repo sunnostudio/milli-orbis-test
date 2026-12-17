@@ -8,7 +8,10 @@ window.SONGS = {
       "publishedAt": "2026-11-21",
       "members": [
         "nono"
-      ]
+      ],
+      "en": {
+        "title": "Princess Viral / Otononono (namigroove Remix)"
+      }
     },
     {
       "id": "7oQJfeYuiKo",
@@ -27,7 +30,10 @@ window.SONGS = {
       "publishedAt": "2026-11-04",
       "members": [
         "yura"
-      ]
+      ],
+      "en": {
+        "title": "The sea where the moon floats - Yuragi Yura [Official MV]"
+      }
     },
     {
       "id": "MG3I1rUs5v8",
@@ -530,7 +536,10 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2026-11-28"
         }
-      ]
+      ],
+      "en": {
+        "title": "Sousei no Aquarion (AKINO) - Mahoro Kano cover."
+      }
     },
     {
       "title": "回る空うさぎ（Orangestar） - 鹿乃まほろ cover.",
@@ -541,7 +550,10 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2026-11-21"
         }
-      ]
+      ],
+      "en": {
+        "title": "Spinning Sky Rabbit (Orangestar) - Mahoro Kano cover."
+      }
     },
     {
       "title": "ぼうけんのしょがきえました！／夕霧レイ × 小廻こま（cover）",
@@ -557,7 +569,10 @@ window.SONGS = {
           "memberId": "rei",
           "publishedAt": "2026-11-21"
         }
-      ]
+      ],
+      "en": {
+        "title": "My brain is cleared! / Yugiri Rei × Komaikoma (cover)"
+      }
     },
     {
       "title": "しんでしまうとはなさけない！／小廻こま × 夕霧レイ（cover）",
@@ -573,7 +588,10 @@ window.SONGS = {
           "memberId": "rei",
           "publishedAt": "2026-11-21"
         }
-      ]
+      ],
+      "en": {
+        "title": "Don't worry! /Komakoma × Rei Yugiri (cover)"
+      }
     },
     {
       "title": "ニア",
@@ -612,7 +630,10 @@ window.SONGS = {
           "memberId": "liz",
           "publishedAt": "2026-11-16"
         }
-      ]
+      ],
+      "en": {
+        "title": "Serenade - Natori"
+      }
     },
     {
       "title": "鬼ノ宴",
@@ -684,7 +705,10 @@ window.SONGS = {
           "memberId": "akubi",
           "publishedAt": "2026-11-16"
         }
-      ]
+      ],
+      "en": {
+        "title": "Goodbye, see you someday!"
+      }
     },
     {
       "title": "奏（スキマスイッチ） - 鹿乃まほろ cover.",
@@ -3196,7 +3220,10 @@ window.SONGS = {
           "memberId": "koma",
           "publishedAt": "2026-12-15"
         }
-      ]
+      ],
+      "en": {
+        "title": "Spica/Komawarikoma (cover)"
+      }
     },
     {
       "title": "Legend of Mermaid",
@@ -3313,7 +3340,10 @@ window.SONGS = {
           "memberId": "tsukuri",
           "publishedAt": "2026-11-15"
         }
-      ]
+      ],
+      "en": {
+        "title": "World's End Dance Hall / wowaka"
+      }
     },
     {
       "title": "Bad ∞ End ∞ Night／ひとしずく×やま△",
@@ -3324,7 +3354,10 @@ window.SONGS = {
           "memberId": "tsukuri",
           "publishedAt": "2026-11-15"
         }
-      ]
+      ],
+      "en": {
+        "title": "Bad ∞ End ∞ Night／Hitoshizuku×Yama△"
+      }
     },
     {
       "title": "Tiger  -  HANA",

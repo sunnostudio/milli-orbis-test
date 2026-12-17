@@ -6,7 +6,10 @@ window.KARAOKE = [
     "publishedAt": "2026-12-16",
     "title": "【 歌枠 】初めましての人も！たくさん歌う【 #ゆらのやすらぎ 】",
     "duration": 5237,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Nice to meet you too! Sing a lot [#YuranoYasuragi]"
+    }
   },
   {
     "id": "ciwhHsKKd8o",
@@ -14,7 +17,10 @@ window.KARAOKE = [
     "publishedAt": "2026-12-15",
     "title": "〖 歌枠 〗お昼休憩一緒にいい？可能な限り歌枠ウィーク〖 眠雲ツクリ / ミリプロ 〗",
     "duration": 4682,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song Frame] Can I join you on your lunch break? As much as possible song frame week 〖 Negumo Tsukuri / Millipro 〗"
+    }
   },
   {
     "id": "q0NJ6eFXIm8",
@@ -22,7 +28,10 @@ window.KARAOKE = [
     "publishedAt": "2026-12-15",
     "title": "〖 歌枠 〗みんなにお帰りを言いたい、可能な限り歌枠ウィーク〖 眠雲ツクリ / ミリプロ 〗",
     "duration": 6193,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "〖 Song frame 〗I want to say goodbye to everyone, as much as possible during the song frame week 〖 Nemugumo Tsukuri / MilliPro〗"
+    }
   },
   {
     "id": "HtK9Nx07i9Q",
@@ -35,25 +44,37 @@ window.KARAOKE = [
         "key": "ライラック",
         "title": "ライラック / Mrs. GREEN APPLE",
         "start": 103,
-        "end": 424
+        "end": 424,
+        "en": {
+          "title": "Lilac / Mrs. GREEN APPLE"
+        }
       },
       {
         "key": "愛言葉iii",
         "title": "愛言葉III / DECO*27",
         "start": 424,
-        "end": 877
+        "end": 877,
+        "en": {
+          "title": "Love words III / DECO*27"
+        }
       },
       {
         "key": "会心の一撃",
         "title": "会心の一撃 / RADWIMPS",
         "start": 877,
-        "end": 1163
+        "end": 1163,
+        "en": {
+          "title": "The decisive blow / RADWIMPS"
+        }
       },
       {
         "key": "テルの唄",
         "title": "テルーの唄 / 手嶌葵",
         "start": 1163,
-        "end": 1532
+        "end": 1532,
+        "en": {
+          "title": "Teru no Uta / Aoi Teshima"
+        }
       },
       {
         "key": "イケナイ太陽",
@@ -68,13 +89,19 @@ window.KARAOKE = [
         "key": "め組のひと",
         "title": "め組のひと / RATS&STAR",
         "start": 1783,
-        "end": 2147
+        "end": 2147,
+        "en": {
+          "title": "Megumi no Hito / RATS&STAR"
+        }
       },
       {
         "key": "シルヴプレジデント",
         "title": "シル・ヴ・プレジデント / P丸様。",
         "start": 2147,
-        "end": 2346
+        "end": 2346,
+        "en": {
+          "title": "Sil V President / Mr. P Maru."
+        }
       },
       {
         "key": "booo!",
@@ -113,13 +140,19 @@ window.KARAOKE = [
         "key": "サリシノハラ",
         "title": "(1番のみ)サリシノハラ / みきとP",
         "start": 3675,
-        "end": 3876
+        "end": 3876,
+        "en": {
+          "title": "(No. 1 only) Sarishinohara / Mikito P"
+        }
       },
       {
         "key": "やさしさに包まれたなら",
         "title": "やさしさに包まれたなら / 松任谷由実",
         "start": 3876,
-        "end": 4066
+        "end": 4066,
+        "en": {
+          "title": "If you are surrounded by kindness / Yumi Matsutoya"
+        }
       },
       {
         "key": "風になる",
@@ -143,7 +176,10 @@ window.KARAOKE = [
         "key": "阿修羅ちゃん",
         "title": "阿修羅ちゃん / Ado",
         "start": 4642,
-        "end": 4914
+        "end": 4914,
+        "en": {
+          "title": "Asura-chan / Ado"
+        }
       },
       {
         "key": "ウタカタララバイ",
@@ -176,13 +212,19 @@ window.KARAOKE = [
         "key": "モニタリング",
         "title": "モニタリング / DECO*27",
         "start": 6079,
-        "end": 6248
+        "end": 6248,
+        "en": {
+          "title": "Monitoring / DECO*27"
+        }
       },
       {
         "key": "ヒバナ",
         "title": "ヒバナ / DECO*27",
         "start": 6248,
-        "end": 6653
+        "end": 6653,
+        "en": {
+          "title": "Hibana / DECO*27"
+        }
       },
       {
         "key": "栞",
@@ -197,13 +239,19 @@ window.KARAOKE = [
         "key": "ひゅるりらぱっぱ",
         "title": "ひゅるりらぱっぱ / Tuki.",
         "start": 7029,
-        "end": 7478
+        "end": 7478,
+        "en": {
+          "title": "Hyururirapappa / Tuki."
+        }
       },
       {
         "key": "バレリコ",
         "title": "バレリーコ / みきとP",
         "start": 7478,
-        "end": 7952
+        "end": 7952,
+        "en": {
+          "title": "Valerico / Mikito P"
+        }
       },
       {
         "key": "おきらくスパスタ",
@@ -227,15 +275,24 @@ window.KARAOKE = [
         "key": "告知b",
         "title": "歌ってみた告知 b",
         "start": 8804,
-        "end": 9194
+        "end": 9194,
+        "en": {
+          "title": "Singing announcement b"
+        }
       },
       {
         "key": "cパト",
         "title": "Cパート",
         "start": 9194,
-        "end": 9253
+        "end": 9253,
+        "en": {
+          "title": "C part"
+        }
       }
-    ]
+    ],
+    "en": {
+      "title": "[Song frame] Announcement! It will last for 400,000 people! [Komakoma/MilliPro]"
+    }
   },
   {
     "id": "Dh4_ekaHHYU",
@@ -248,25 +305,37 @@ window.KARAOKE = [
         "key": "テルの唄",
         "title": "テルーの唄 / 手嶌葵",
         "start": 852,
-        "end": 1636
+        "end": 1636,
+        "en": {
+          "title": "Teru no Uta / Aoi Teshima"
+        }
       },
       {
         "key": "忘れじの言の葉",
         "title": "忘れじの言の葉 / 未来古代楽団",
         "start": 1636,
-        "end": 2350
+        "end": 2350,
+        "en": {
+          "title": "Forgotten Words / Future Ancient Orchestra"
+        }
       },
       {
         "key": "you",
         "title": "You / 癒月",
         "start": 2350,
-        "end": 2655
+        "end": 2655,
+        "en": {
+          "title": "You / Yuzuki"
+        }
       },
       {
         "key": "蜜月アンドゥトロワ",
         "title": "蜜月アン・ドゥ・トロワ / DATEKEN",
         "start": 2655,
-        "end": 2905
+        "end": 2905,
+        "en": {
+          "title": "Honeymoon Anne de Trois / DATEKEN"
+        }
       },
       {
         "key": "風になる",
@@ -281,13 +350,19 @@ window.KARAOKE = [
         "key": "カタオモイ",
         "title": "カタオモイ / Aimer",
         "start": 3751,
-        "end": 4216
+        "end": 4216,
+        "en": {
+          "title": "Kataomoi / Aimer"
+        }
       },
       {
         "key": "回る空うさぎ",
         "title": "回る空うさぎ / Orangesta",
         "start": 4216,
-        "end": 4559
+        "end": 4559,
+        "en": {
+          "title": "Spinning Sky Rabbit / Orangesta"
+        }
       },
       {
         "key": "ただ君に晴れ",
@@ -307,7 +382,10 @@ window.KARAOKE = [
           "title": "Supernachatread"
         }
       }
-    ]
+    ],
+    "en": {
+      "title": "Because it's night"
+    }
   },
   {
     "id": "998RMTK3hwI",
@@ -356,13 +434,19 @@ window.KARAOKE = [
         "key": "グッズ紹介",
         "title": "グッズ紹介",
         "start": 2700,
-        "end": 4240
+        "end": 4240,
+        "en": {
+          "title": "Goods introduction"
+        }
       },
       {
         "key": "ブレメン",
         "title": "ブレーメン / ヨルシカ",
         "start": 4240,
-        "end": 4533
+        "end": 4533,
+        "en": {
+          "title": "Bremen/Yorushka"
+        }
       },
       {
         "key": "ソワレ",
@@ -391,7 +475,10 @@ window.KARAOKE = [
           "title": "Dawn and fireflies / n-buna"
         }
       }
-    ]
+    ],
+    "en": {
+      "title": "[Song frame] Thank you for 250,000 people! There is an announcement! [Komakoma/MilliPro]"
+    }
   },
   {
     "id": "SKAINMFtxP0",
@@ -399,7 +486,10 @@ window.KARAOKE = [
     "publishedAt": "2026-12-14",
     "title": "〖 歌枠 〗可能な限り歌枠ウィーク、チルのお時間〖 眠雲ツクリ / ミリプロ 〗",
     "duration": 5027,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "〖 Song frame 〗 Song frame week as much as possible, chill time 〖 Nemugumo Tsukuri / Millipro 〗"
+    }
   },
   {
     "id": "dYCpSA5rTD8",
@@ -407,7 +497,10 @@ window.KARAOKE = [
     "publishedAt": "2026-12-14",
     "title": "【歌枠】月曜日に癒しの夜歌枠【雨夜リズ/ミリプロ】",
     "duration": 7794,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Healing night song frame on Monday [Ameya Riz/MilliPro]"
+    }
   },
   {
     "id": "Kd_qD_KO3cs",
@@ -415,7 +508,10 @@ window.KARAOKE = [
     "publishedAt": "2026-12-13",
     "title": "【縦型朝活】おはよう☀️ゆるく歌おうかな！【音ノ瀬らこ/ミリプロ】",
     "duration": 7124,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Vertical morning activity] Good morning ☀️ Let's sing loosely! [Rako Otonose/MilliPro]"
+    }
   },
   {
     "id": "NfH8zC9jEVk",
@@ -423,7 +519,10 @@ window.KARAOKE = [
     "publishedAt": "2026-12-13",
     "title": "〖 歌枠 〗リハビリ歌、ってやつ〖 眠雲ツクリ / ミリプロ 〗",
     "duration": 5339,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "〖 Song frame 〗Rehabilitation song, that one〖 Nemugumo Tsukuri / Millipro〗"
+    }
   },
   {
     "id": "7xEEDr_2y54",
@@ -431,7 +530,10 @@ window.KARAOKE = [
     "publishedAt": "2026-12-12",
     "title": "【歌枠】なにかが投稿されるらしい【音ノ瀬らこ /ミリプロ】",
     "duration": 6994,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Something seems to be posted [Rako Otonose / MilliPro]"
+    }
   },
   {
     "id": "TkAxQl9XdOw",
@@ -439,7 +541,10 @@ window.KARAOKE = [
     "publishedAt": "2026-12-09",
     "title": "【歌枠】ついに配信ができるぞーー‼️【雨夜リズ/ミリプロ】",
     "duration": 9408,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song Frame] We can finally stream!! ️ [Ameya Liz/Millipro]"
+    }
   },
   {
     "id": "-X8LUQbRZuQ",
@@ -447,7 +552,10 @@ window.KARAOKE = [
     "publishedAt": "2026-12-04",
     "title": "【歌枠】機材新しくしてみた！【音ノ瀬らこ /ミリプロ】",
     "duration": 9665,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] I tried new equipment! [Rako Otonose/MilliPro]"
+    }
   },
   {
     "id": "28sWbaiMtbA",
@@ -455,7 +563,10 @@ window.KARAOKE = [
     "publishedAt": "2026-12-01",
     "title": "【歌枠】朝から元気をおすそわけ～！！【音ノ瀬らこ /ミリプロ】",
     "duration": 5983,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Let's cheer you up in the morning! ! [Rako Otonose/MilliPro]"
+    }
   },
   {
     "id": "yiKmWvKDU7U",
@@ -463,7 +574,10 @@ window.KARAOKE = [
     "publishedAt": "2026-12-01",
     "title": "【歌枠】朝から元気をおすそわけ～！！【音ノ瀬らこ /ミリプロ】",
     "duration": 183,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Let's cheer you up in the morning! ! [Rako Otonose/MilliPro]"
+    }
   },
   {
     "id": "9y8AwmTDTFQ",
@@ -471,7 +585,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-29",
     "title": "【歌枠】リクエストタイム多めかも🎶【音ノ瀬らこ /ミリプロ】",
     "duration": 8407,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] There might be a lot of request time 🎶 [Rako Otonose / MilliPro]"
+    }
   },
   {
     "id": "AInQgd85za4",
@@ -479,7 +596,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-26",
     "title": "【歌枠】登録者47万人耐久‼️【音ノ瀬らこ /ミリプロ】",
     "duration": 12790,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song Frame] Endurance for 470,000 subscribers! ️ [Rako Otonose / MilliPro]"
+    }
   },
   {
     "id": "lDqoVxt0ZTA",
@@ -487,7 +607,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-25",
     "title": "【 歌枠 】グルグルになったら終わるンゴゴゴ【 #ゆらのやすらぎ 】",
     "duration": 5795,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Ngogogo ends when it turns into a circle [#Yura no Yasuragi]"
+    }
   },
   {
     "id": "TLNp-TOBy7U",
@@ -495,7 +618,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-24",
     "title": "【歌枠】たまには朝活とかしちゃったり【音ノ瀬らこ /ミリプロ】",
     "duration": 6465,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Sometimes I do something in the morning [Rako Otonose / MilliPro]"
+    }
   },
   {
     "id": "DmS-DyRfP8s",
@@ -503,7 +629,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-21",
     "title": "〖 耐久歌枠 〗改めて29万人お迎えします〖 眠雲ツクリ / ミリプロ 〗",
     "duration": 10810,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Endurance song slot] We welcome 290,000 people once again [Nemugumo Tsukuri / MilliPro]"
+    }
   },
   {
     "id": "qKUB-P6qfAU",
@@ -511,7 +640,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-20",
     "title": "【歌枠】告知するってば！！！┊︎#音ノ乃のの #ののん家",
     "duration": 7087,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] I'll announce it! ! ! ┊︎#Otononono#Nononoya"
+    }
   },
   {
     "id": "wilgy3UkVvk",
@@ -519,7 +651,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-20",
     "title": "【歌枠】もうだいぶ寒くなったね～【音ノ瀬らこ /ミリプロ】",
     "duration": 9422,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] It's gotten a lot colder now ~ [Rako Otonose / MilliPro]"
+    }
   },
   {
     "id": "Q2qHtxGlF4A",
@@ -527,7 +662,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-20",
     "title": "【 儚い歌枠 】儚いだろ‼️どう考えても儚いだろ‼️【 #ゆらのやすらぎ 】",
     "duration": 3446,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Fleeting song frame] It's fleeting! ️No matter how you think about it, it's fleeting!! ️【#YuranoYasuragi】"
+    }
   },
   {
     "id": "ioD_wqVg8TU",
@@ -535,7 +673,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-18",
     "title": "〖 歌枠 〗もう年末だね～みたいな雰囲気やめれる？〖 眠雲ツクリ / ミリプロ 〗",
     "duration": 6740,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song Frame] Can you stop feeling like it's already the end of the year? 〖 Nemugumo Tsukuri / MilliPro 〗"
+    }
   },
   {
     "id": "_0XtSHQUj6Q",
@@ -543,7 +684,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-18",
     "title": "【歌枠】お引越し前の最後の配信‼️【雨夜リズ/ミリプロ】",
     "duration": 8143,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song Frame] Last distribution before moving!! ️ [Ameya Liz/Millipro]"
+    }
   },
   {
     "id": "td5z0ck7Ihg",
@@ -551,7 +695,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-16",
     "title": "【 30万人耐久⁉ 】あと930人いけるのか！？※達成したら告知あり【 #ゆらのやすらぎ 】",
     "duration": 10046,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Endurance for 300,000 people!?] Can we hold 930 more people? ? *An announcement will be made when achieved [#YuranoYasuragi]"
+    }
   },
   {
     "id": "6Rf-D8KntDM",
@@ -559,7 +706,10 @@ window.KARAOKE = [
     "publishedAt": "2026-11-15",
     "title": "【歌枠】寒い中見てくれてありがとう！路上”風”歌枠！ ┊︎#音ノ乃のの #ののん家",
     "duration": 10840,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Thank you for watching in the cold! “Kaze” song frame on the street! ┊︎#Otononono#Nononoya"
+    }
   },
   {
     "id": "Gsb_F_eqvic",
@@ -3092,7 +3242,10 @@ window.KARAOKE = [
         "key": "愛言葉iii",
         "title": "愛言葉III / DECO*27",
         "start": 1150,
-        "end": 1783
+        "end": 1783,
+        "en": {
+          "title": "Love words III / DECO*27"
+        }
       },
       {
         "key": "セプテンバさん",
@@ -3305,7 +3458,10 @@ window.KARAOKE = [
         "key": "め組のひと",
         "title": "め組のひと / RATS&STAR",
         "start": 4101,
-        "end": 4390
+        "end": 4390,
+        "en": {
+          "title": "Megumi no Hito / RATS&STAR"
+        }
       },
       {
         "key": "ポニテルとシュシュ",
@@ -3407,7 +3563,10 @@ window.KARAOKE = [
         "key": "ひゅるりらぱっぱ",
         "title": "ひゅるりらぱっぱ / Tuki.",
         "start": 8561,
-        "end": 8931
+        "end": 8931,
+        "en": {
+          "title": "Hyururirapappa / Tuki."
+        }
       },
       {
         "key": "千本桜",
@@ -3506,7 +3665,10 @@ window.KARAOKE = [
         "key": "ひゅるりらぱっぱ",
         "title": "ひゅるりらぱっぱ / Tuki.",
         "start": 1357,
-        "end": 1721
+        "end": 1721,
+        "en": {
+          "title": "Hyururirapappa / Tuki."
+        }
       },
       {
         "key": "ソワレ",
@@ -3725,7 +3887,10 @@ window.KARAOKE = [
         "key": "愛言葉iii",
         "title": "愛言葉III / DECO*27",
         "start": 1310,
-        "end": 2103
+        "end": 2103,
+        "en": {
+          "title": "Love words III / DECO*27"
+        }
       },
       {
         "key": "オドルプ",
@@ -3989,7 +4154,10 @@ window.KARAOKE = [
         "key": "め組のひと",
         "title": "め組のひと / RATS&STAR",
         "start": 606,
-        "end": 962
+        "end": 962,
+        "en": {
+          "title": "Megumi no Hito / RATS&STAR"
+        }
       },
       {
         "key": "123",

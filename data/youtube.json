@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:42:34.339Z",
+  "updatedAt": "2026-12-17T13:56:00.184Z",
   "streams": [
     {
       "id": "NaKGTNjKRpE",
@@ -7,17 +7,35 @@
       "member": "ゆらぎゆら",
       "title": "【VCR STORY┆DAY 05】今日も全力メカニック‼️【ゆらぎゆら/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/NaKGTNjKRpE/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-17T09:00:00Z",
-      "status": "upcoming"
+      "scheduledStartTime": "2026-12-17T09:00:08Z",
+      "status": "live",
+      "en": {
+        "title": "[VCR STORY┆DAY 05] Full power mechanic today too!! ️ [Yuragiyura/MilliPro]"
+      }
     },
     {
-      "id": "0UGRr7EcR24",
+      "id": "CBMrAtj0jnI",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 #5 VCRSTORY 】絶対事故らないバイク⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/CBMrAtj0jnI/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-17T09:01:03Z",
+      "status": "live",
+      "en": {
+        "title": "[#5 VCRSTORY] A bike that will never cause an accident⟡.· [Rei Yugiri/MilliPro]"
+      }
+    },
+    {
+      "id": "7mCw_gIheU0",
       "memberId": "konomi",
       "member": "甘狼このみ",
-      "title": "【白銀の城】話題の新作RPGで遊ぶぞ～～～！！【#あまかみらいぶ】",
-      "thumb": "https://i.ytimg.com/vi/0UGRr7EcR24/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-17T11:00:00Z",
-      "status": "upcoming"
+      "title": "【VCR STORY ￤ 5日目】今日は何人救えるかな🎶【#あまかみらいぶ】",
+      "thumb": "https://i.ytimg.com/vi/7mCw_gIheU0/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-17T14:30:00Z",
+      "status": "upcoming",
+      "en": {
+        "title": "[VCR STORY ￤ Day 5] How many people can you save today? 🎶 [#Amakamirive]"
+      }
     },
     {
       "id": "oM59lDPtOc4",
@@ -26,7 +44,10 @@
       "title": "【歌枠】告知があるだと！？みんな集合だ～～！！！！【海琳あおい/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/oM59lDPtOc4/hqdefault.jpg",
       "scheduledStartTime": "2026-12-18T09:00:00Z",
-      "status": "upcoming"
+      "status": "upcoming",
+      "en": {
+        "title": "[Song frame] There is an announcement! ? Everyone gather! ! ! ! [Aoi Kairin/MilliPro]"
+      }
     },
     {
       "id": "mZl7QBu4ZlM",
@@ -35,7 +56,10 @@
       "title": "【告知】🪄ファンタジー異世界コレクション販売中！",
       "thumb": "https://i.ytimg.com/vi/mZl7QBu4ZlM/hqdefault.jpg",
       "scheduledStartTime": "2026-12-21T13:30:00Z",
-      "status": "upcoming"
+      "status": "upcoming",
+      "en": {
+        "title": "[Notice]🪄Fantasy different world collection now on sale!"
+      }
     },
     {
       "id": "8F-C9ivtBnE",
@@ -44,7 +68,10 @@
       "title": "【告知】🎄クリスマスコレクション販売中！",
       "thumb": "https://i.ytimg.com/vi/8F-C9ivtBnE/hqdefault.jpg",
       "scheduledStartTime": "2027-01-11T13:30:00Z",
-      "status": "upcoming"
+      "status": "upcoming",
+      "en": {
+        "title": "[Notice] 🎄Christmas collection now on sale!"
+      }
     },
     {
       "id": "1l1YkUzKuXs",
@@ -53,7 +80,10 @@
       "title": "【📢グッズ情報】ミリプロ クリスマスコレクション2026 受注販売受付中🎄",
       "thumb": "https://i.ytimg.com/vi/1l1YkUzKuXs/hqdefault.jpg",
       "scheduledStartTime": "2027-01-11T14:30:00Z",
-      "status": "upcoming"
+      "status": "upcoming",
+      "en": {
+        "title": "[📢Goods information] MilliPro Christmas Collection 2026 now accepting orders 🎄"
+      }
     },
     {
       "id": "sNJXQzJShuA",
@@ -94,14 +124,95 @@
   ],
   "videos": [
     {
-      "id": "nYRVkBR0dmc",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 04】忙しくなるかも？メカニック頑張るぞ！【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/nYRVkBR0dmc/hqdefault.jpg",
-      "publishedAt": "2026-12-16T18:57:20Z",
-      "live": false
+      "id": "0UGRr7EcR24",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
+      "title": "【白銀の城】話題の新作RPGで遊ぶぞ～～～！！【#あまかみらいぶ】",
+      "thumb": "https://i.ytimg.com/vi/0UGRr7EcR24/hqdefault.jpg?v=6b21147f",
+      "publishedAt": "2026-12-17T13:00:03Z",
+      "live": false,
+      "en": {
+        "title": "[Silver Castle] Let's play the popular new RPG! ! [#Amakamirive]"
+      }
+    },
+    {
+      "id": "xlcX8YzT7Zo",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 アルタ-Aeruta- 〗ダンジョン×パン屋経営!?初見プレイでやってみる！〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/xlcX8YzT7Zo/hqdefault.jpg",
+      "publishedAt": "2026-12-17T12:43:47Z",
+      "live": false,
+      "en": {
+        "title": "[Aeruta] Dungeon x Bakery management!? Try it out for the first time! 〖 Nemugumo Tsukuri / MilliPro 〗"
+      }
+    },
+    {
+      "id": "WooB0_1PP6E",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【 #VCRSTORY🌈Day5 】ドーパミンを求めて【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/WooB0_1PP6E/hqdefault.jpg",
+      "publishedAt": "2026-12-17T12:29:54Z",
+      "live": false,
+      "en": {
+        "title": "[#VCRSTORY🌈Day5] In search of dopamine [Niji Fuka°nufu/Millipro]"
+      }
+    },
+    {
+      "id": "kwAgNwiaMX8",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【みんなはわかった？？】漢字のみの歌詞で曲を当てろ！！【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/kwAgNwiaMX8/hqdefault.jpg",
+      "publishedAt": "2026-12-17T09:01:54Z",
+      "live": false,
+      "en": {
+        "title": "[Did everyone understand? ? ] Guess the song with lyrics only in kanji! ! [Aoi Kairin/MilliPro]"
+      }
+    },
+    {
+      "id": "CBMrAtj0jnI",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 #5 VCRSTORY 】絶対事故らないバイク⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/CBMrAtj0jnI/hqdefault.jpg?v=6b239ba0",
+      "publishedAt": "2026-12-17T09:01:03Z",
+      "live": false,
+      "en": {
+        "title": "[#5 VCRSTORY] A bike that will never cause an accident⟡.· [Rei Yugiri/MilliPro]"
+      }
+    },
+    {
+      "id": "ffdToWwPZ6E",
+      "memberId": "mayoi",
+      "member": "旋風マヨイ",
+      "channelTitle": "旋風マヨイ / TsumujiMayoi",
+      "title": "【ついにモデル公開‼️】『KING』歌ってみた【旋風マヨイ/ミリプロ】#新人Vtuber",
+      "thumb": "https://i.ytimg.com/vi/ffdToWwPZ6E/hqdefault.jpg",
+      "publishedAt": "2026-12-17T09:00:26Z",
+      "live": false,
+      "en": {
+        "title": "[Finally model released!! ️] I tried singing “KING” [Senpu Mayoi/MilliPro] #New Vtuber"
+      }
+    },
+    {
+      "id": "gFl3nSHY1fg",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラ】テトリスに潰されずゴールを目指せ！【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/gFl3nSHY1fg/hqdefault.jpg",
+      "publishedAt": "2026-12-17T09:00:12Z",
+      "live": false,
+      "en": {
+        "title": "[Minecraft] Aim for the goal without being crushed by Tetris! [#MilliPro]"
+      }
     },
     {
       "id": "NaKGTNjKRpE",
@@ -109,9 +220,38 @@
       "member": "ゆらぎゆら",
       "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
       "title": "【VCR STORY┆DAY 05】今日も全力メカニック‼️【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/NaKGTNjKRpE/hqdefault.jpg?v=6b22dd32",
-      "publishedAt": "2026-12-16T18:49:20Z",
-      "live": false
+      "thumb": "https://i.ytimg.com/vi/NaKGTNjKRpE/hqdefault.jpg?v=6b23a420",
+      "publishedAt": "2026-12-17T09:00:08Z",
+      "live": false,
+      "en": {
+        "title": "[VCR STORY┆DAY 05] Full power mechanic today too!! ️ [Yuragiyura/MilliPro]"
+      }
+    },
+    {
+      "id": "7mCw_gIheU0",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
+      "title": "【VCR STORY ￤ 5日目】今日は何人救えるかな🎶【#あまかみらいぶ】",
+      "thumb": "https://i.ytimg.com/vi/7mCw_gIheU0/hqdefault.jpg?v=6b23a063",
+      "publishedAt": "2026-12-17T08:42:09Z",
+      "live": false,
+      "en": {
+        "title": "[VCR STORY ￤ Day 5] How many people can you save today? 🎶 [#Amakamirive]"
+      }
+    },
+    {
+      "id": "nYRVkBR0dmc",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 04】忙しくなるかも？メカニック頑張るぞ！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/nYRVkBR0dmc/hqdefault.jpg",
+      "publishedAt": "2026-12-16T18:57:20Z",
+      "live": false,
+      "en": {
+        "title": "[VCR STORY┆DAY 04] Might get busy? I'll do my best as a mechanic! [Yuragiyura/Millipro]"
+      }
     },
     {
       "id": "T1moTwzH0D4",
@@ -121,7 +261,10 @@
       "title": "【 #4 VCRSTORY 】赤ギャンライフ！！！！ ⟡.· 【 夕霧レイ/ミリプロ 】",
       "thumb": "https://i.ytimg.com/vi/T1moTwzH0D4/hqdefault.jpg",
       "publishedAt": "2026-12-16T18:24:22Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[#4 VCRSTORY] Red Gan Life! ! ! ! ⟡.· [Rei Yugiri/MilliPro]"
+      }
     },
     {
       "id": "TAYoPdlLqm0",
@@ -131,7 +274,10 @@
       "title": "【 #VCRSTORY🌈Day4 】Cafe de Cass を宣伝したいぜ🔥【虹深°ぬふ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/TAYoPdlLqm0/hqdefault.jpg",
       "publishedAt": "2026-12-16T17:30:08Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[#VCRSTORY🌈Day4] I want to promote Cafe de Cass🔥 [Niji Deep ° Nufu/MilliPro]"
+      }
     },
     {
       "id": "N0THPIqTBPQ",
@@ -141,7 +287,10 @@
       "title": "【#VCRSTORY】街の様子が昨日までとは…？救急隊のお仕事がんばるぞ～【鹿乃まほろ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/N0THPIqTBPQ/hqdefault.jpg",
       "publishedAt": "2026-12-16T15:05:25Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[#VCRSTORY] What was the state of the city like until yesterday...? I'll do my best at my job as an ambulance team ~ [Mahoro Kano/MilliPro]"
+      }
     },
     {
       "id": "YTscvRM_mjg",
@@ -151,7 +300,10 @@
       "title": "【VCR STORY ￤ 4日目】爆発しない爆発しない爆発しない爆発しない爆発しない【#あまかみらいぶ】",
       "thumb": "https://i.ytimg.com/vi/YTscvRM_mjg/hqdefault.jpg",
       "publishedAt": "2026-12-16T14:14:52Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[VCR STORY ￤ 4th day] Don't explode, don't explode, don't explode, don't explode, don't explode [#Amakamirive]"
+      }
     },
     {
       "id": "3Ki20cneTlA",
@@ -161,7 +313,10 @@
       "title": "【 #4 VCRSTORY 】赤ギャンライフ！！！！ ⟡.· 【 夕霧レイ/ミリプロ 】",
       "thumb": "https://i.ytimg.com/vi/3Ki20cneTlA/hqdefault.jpg",
       "publishedAt": "2026-12-16T12:58:14Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[#4 VCRSTORY] Red Gan Life! ! ! ! ⟡.· [Rei Yugiri/MilliPro]"
+      }
     },
     {
       "id": "IBdMd3K9T5s",
@@ -171,7 +326,10 @@
       "title": "【 歌枠 】初めましての人も！たくさん歌う【 #ゆらのやすらぎ 】",
       "thumb": "https://i.ytimg.com/vi/IBdMd3K9T5s/hqdefault.jpg",
       "publishedAt": "2026-12-16T12:09:39Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Song frame] Nice to meet you too! Sing a lot [#YuranoYasuragi]"
+      }
     },
     {
       "id": "hzUL59AowgU",
@@ -181,7 +339,10 @@
       "title": "【歌枠】冬眠しないために歌う！！！！！【海琳あおい/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/hzUL59AowgU/hqdefault.jpg",
       "publishedAt": "2026-12-16T11:06:38Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Song frame] Sing to avoid hibernation! ! ! ! ! [Aoi Kairin/MilliPro]"
+      }
     },
     {
       "id": "I1eQaB8FqSk",
@@ -191,7 +352,10 @@
       "title": "【スピカ】沢山リクエストありがとう！【小廻こま/ミリプロ】#歌ってみた",
       "thumb": "https://i.ytimg.com/vi/I1eQaB8FqSk/hqdefault.jpg",
       "publishedAt": "2026-12-16T09:00:35Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Spica] Thank you for all the requests! [Komakoma/MilliPro] #I tried singing"
+      }
     },
     {
       "id": "E8Q6iVRngG4",
@@ -201,7 +365,10 @@
       "title": "【どこまで知ってる？】2026年バズ曲メドレー！【眠雲ツクリ/ミリプロ】#歌ってみた #VTuber",
       "thumb": "https://i.ytimg.com/vi/E8Q6iVRngG4/hqdefault.jpg",
       "publishedAt": "2026-12-16T09:00:21Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[How much do you know? ] 2026 buzz song medley! [Nemugumo Tsukuri/MilliPro] #I tried singing #VTuber"
+      }
     },
     {
       "id": "-OIZjHHuL5c",
@@ -211,7 +378,10 @@
       "title": "2人のNGワードを同じにした結果www【#ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/-OIZjHHuL5c/hqdefault.jpg",
       "publishedAt": "2026-12-16T09:00:04Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "The result of making the NG words of two people the same www [#MilliPro]"
+      }
     },
     {
       "id": "ciwhHsKKd8o",
@@ -221,7 +391,10 @@
       "title": "〖 歌枠 〗お昼休憩一緒にいい？可能な限り歌枠ウィーク〖 眠雲ツクリ / ミリプロ 〗",
       "thumb": "https://i.ytimg.com/vi/ciwhHsKKd8o/hqdefault.jpg",
       "publishedAt": "2026-12-16T04:24:43Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Song Frame] Can I join you on your lunch break? As much as possible song frame week 〖 Negumo Tsukuri / Millipro 〗"
+      }
     },
     {
       "id": "Tp8WfaHfXe0",
@@ -231,7 +404,10 @@
       "title": "【VCR STORY┆DAY 03】やすらぎメカニック(新人)【ゆらぎゆら/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/Tp8WfaHfXe0/hqdefault.jpg",
       "publishedAt": "2026-12-15T18:44:15Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[VCR STORY┆DAY 03] Yasuragi Mechanic (Newcomer) [Yuragi Yura/MilliPro]"
+      }
     },
     {
       "id": "E4IE9TbAamk",
@@ -241,7 +417,10 @@
       "title": "【 #3 VCRSTORY 】運命のあみだくじ！！！！ ⟡.· 【 夕霧レイ/ミリプロ 】",
       "thumb": "https://i.ytimg.com/vi/E4IE9TbAamk/hqdefault.jpg",
       "publishedAt": "2026-12-15T18:33:29Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[#3 VCRSTORY] Amidakuji of destiny! ! ! ! ⟡.· [Rei Yugiri/MilliPro]"
+      }
     },
     {
       "id": "Ve3fDiBbm_U",
@@ -251,7 +430,10 @@
       "title": "【VCR STORY ￤ 3日目】なにやら街が動く予感【#あまかみらいぶ】",
       "thumb": "https://i.ytimg.com/vi/Ve3fDiBbm_U/hqdefault.jpg",
       "publishedAt": "2026-12-15T18:23:35Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[VCR STORY ￤ 3rd day] I feel like the city is moving [#AmakamiLive]"
+      }
     },
     {
       "id": "lAT6iWPxU8o",
@@ -261,7 +443,10 @@
       "title": "【#VCRSTORY】安心安全無事故の救急隊！…になりたい気持ち【鹿乃まほろ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/lAT6iWPxU8o/hqdefault.jpg",
       "publishedAt": "2026-12-15T18:22:28Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[#VCRSTORY] Safe, secure and accident-free emergency services! The feeling of wanting to be... [Mahoro Kano/MilliPro]"
+      }
     },
     {
       "id": "AR_xEkvaepQ",
@@ -271,7 +456,10 @@
       "title": "【 #VCRSTORY🌈Day3 】レモンサワー、増やすぞ～🍋【虹深°ぬふ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/AR_xEkvaepQ/hqdefault.jpg",
       "publishedAt": "2026-12-15T18:20:10Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[#VCRSTORY🌈Day3] Let's increase the lemon sour ~🍋 [Niji Deep ° Nufu/Millipro]"
+      }
     },
     {
       "id": "DD882w-CWFI",
@@ -281,7 +469,10 @@
       "title": "【歌枠】調子わるめゆるしてちょ┊︎#音ノ乃のの #ののん家",
       "thumb": "https://i.ytimg.com/vi/DD882w-CWFI/hqdefault.jpg",
       "publishedAt": "2026-12-15T13:40:34Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Song frame] Forgive me for being in a bad mood┊︎#Otononono#Nononya"
+      }
     },
     {
       "id": "Xl7G6iogh5U",
@@ -291,7 +482,10 @@
       "title": "〖 ゼルダの伝説 時のオカリナ 〗今行くぞガノンドロフ！！！#7〖 眠雲ツクリ / ミリプロ 〗",
       "thumb": "https://i.ytimg.com/vi/Xl7G6iogh5U/hqdefault.jpg",
       "publishedAt": "2026-12-15T13:30:41Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[The Legend of Zelda: Ocarina of Time] Let's go now, Ganondorf! ! ! #7〖 Sleeping Cloud Tsukuri / Millipro〗"
+      }
     },
     {
       "id": "q3tEzgAzLso",
@@ -301,17 +495,10 @@
       "title": "スピカ／小廻こま（cover）",
       "thumb": "https://i.ytimg.com/vi/q3tEzgAzLso/hqdefault.jpg",
       "publishedAt": "2026-12-15T11:00:07Z",
-      "live": false
-    },
-    {
-      "id": "0UGRr7EcR24",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "【白銀の城】話題の新作RPGで遊ぶぞ～～～！！【#あまかみらいぶ】",
-      "thumb": "https://i.ytimg.com/vi/0UGRr7EcR24/hqdefault.jpg?v=6b21147f",
-      "publishedAt": "2026-12-15T10:20:45Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "Spica/Komawarikoma (cover)"
+      }
     },
     {
       "id": "Wq5NGtYSIaM",
@@ -321,78 +508,36 @@
       "title": "究極の2択「全身タイツ…描くか着るか…」",
       "thumb": "https://i.ytimg.com/vi/Wq5NGtYSIaM/hqdefault.jpg",
       "publishedAt": "2026-12-15T10:00:08Z",
-      "live": false
-    },
-    {
-      "id": "q0NJ6eFXIm8",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "〖 歌枠 〗みんなにお帰りを言いたい、可能な限り歌枠ウィーク〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/q0NJ6eFXIm8/hqdefault.jpg",
-      "publishedAt": "2026-12-15T09:22:19Z",
-      "live": false
-    },
-    {
-      "id": "dcXBDzq772g",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【マイクラ】チャンスは3回！隠れた犯人を探し出せ！【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/dcXBDzq772g/hqdefault.jpg",
-      "publishedAt": "2026-12-15T09:00:07Z",
-      "live": false
-    },
-    {
-      "id": "E4aXYhOeA9g",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "「液タブってPCないと使えないの？」☞実は・・・【Kamvas Pad 12】#HUION",
-      "thumb": "https://i.ytimg.com/vi/E4aXYhOeA9g/hqdefault.jpg",
-      "publishedAt": "2026-12-15T09:00:03Z",
-      "live": false
-    },
-    {
-      "id": "aDNfwEPU6OI",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "【VCR STORY ￤ 2日目】たくさんの人を助けるぞ～！！【#あまかみらいぶ】",
-      "thumb": "https://i.ytimg.com/vi/aDNfwEPU6OI/hqdefault.jpg",
-      "publishedAt": "2026-12-14T20:04:33Z",
-      "live": false
-    },
-    {
-      "id": "L2nUHEN67uE",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 VCRSTORY 】人見知り、卒業？ ⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/L2nUHEN67uE/hqdefault.jpg",
-      "publishedAt": "2026-12-14T18:32:43Z",
-      "live": false
-    },
-    {
-      "id": "vSDkOIxktiA",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "【 #VCRSTORY🌈Day2 】飲食店のメニューを決めるのカモな！【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/vSDkOIxktiA/hqdefault.jpg",
-      "publishedAt": "2026-12-14T18:28:26Z",
-      "live": false
-    },
-    {
-      "id": "sK9onKz7AME",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 02】接客業時代を思い出せ！？新人メカニック🔧【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/sK9onKz7AME/hqdefault.jpg",
-      "publishedAt": "2026-12-14T15:59:52Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "The ultimate 2 choices: “Full body tights…draw it or wear it…”"
+      }
     }
   ],
-  "live": []
+  "live": [
+    {
+      "id": "NaKGTNjKRpE",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【VCR STORY┆DAY 05】今日も全力メカニック‼️【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/NaKGTNjKRpE/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-17T09:00:08Z",
+      "status": "live",
+      "en": {
+        "title": "[VCR STORY┆DAY 05] Full power mechanic today too!! ️ [Yuragiyura/MilliPro]"
+      }
+    },
+    {
+      "id": "CBMrAtj0jnI",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 #5 VCRSTORY 】絶対事故らないバイク⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/CBMrAtj0jnI/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-17T09:01:03Z",
+      "status": "live",
+      "en": {
+        "title": "[#5 VCRSTORY] A bike that will never cause an accident⟡.· [Rei Yugiri/MilliPro]"
+      }
+    }
+  ]
 }
