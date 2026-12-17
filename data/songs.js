@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-songs.js（変更しないでください） */
 window.SONGS = {
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-17",
   "official": [
     {
       "id": "Dj9D6ZA2bDo",
@@ -516,7 +516,10 @@ window.SONGS = {
           "memberId": "nuhu",
           "publishedAt": "2026-11-30"
         }
-      ]
+      ],
+      "en": {
+        "title": "100% for you"
+      }
     },
     {
       "title": "創聖のアクエリオン（AKINO） - 鹿乃まほろ cover.",
@@ -581,7 +584,10 @@ window.SONGS = {
           "memberId": "yura",
           "publishedAt": "2026-11-21"
         }
-      ]
+      ],
+      "en": {
+        "title": "Near"
+      }
     },
     {
       "title": "真生活",
@@ -592,7 +598,10 @@ window.SONGS = {
           "memberId": "yura",
           "publishedAt": "2026-11-21"
         }
-      ]
+      ],
+      "en": {
+        "title": "true life"
+      }
     },
     {
       "title": "セレナーデ - なとり",
@@ -614,7 +623,10 @@ window.SONGS = {
           "memberId": "aoi",
           "publishedAt": "2026-11-16"
         }
-      ]
+      ],
+      "en": {
+        "title": "Oni no Banquet"
+      }
     },
     {
       "title": "ただ声一つ / ロクデナシ",
@@ -750,7 +762,10 @@ window.SONGS = {
           "memberId": "tsukuri",
           "publishedAt": "2026-11-16"
         }
-      ]
+      ],
+      "en": {
+        "title": "from now"
+      }
     },
     {
       "title": "狂乱 Hey Kids!!",
@@ -822,7 +837,10 @@ window.SONGS = {
           "memberId": "tsukuri",
           "publishedAt": "2026-07-04"
         }
-      ]
+      ],
+      "en": {
+        "title": "rag train"
+      }
     },
     {
       "title": "Surges",
@@ -3153,7 +3171,10 @@ window.SONGS = {
           "memberId": "nono",
           "publishedAt": "2026-12-07"
         }
-      ]
+      ],
+      "en": {
+        "title": "melancholy kitchen"
+      }
     },
     {
       "title": "slash",
@@ -3211,7 +3232,10 @@ window.SONGS = {
           "memberId": "raco",
           "publishedAt": "2026-12-12"
         }
-      ]
+      ],
+      "en": {
+        "title": "Is your youth embarrassing?"
+      }
     },
     {
       "title": "恋するフォーチュンクッキー",

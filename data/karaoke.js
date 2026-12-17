@@ -209,7 +209,10 @@ window.KARAOKE = [
         "key": "おきらくスパスタ",
         "title": "おきらくスーパースター",
         "start": 7952,
-        "end": 8310
+        "end": 8310,
+        "en": {
+          "title": "Okiraku Super Star"
+        }
       },
       {
         "key": "夜明けと蛍",

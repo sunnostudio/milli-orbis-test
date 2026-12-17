@@ -1,23 +1,14 @@
 {
-  "updatedAt": "2026-12-16T17:44:15.892Z",
+  "updatedAt": "2026-12-17T00:42:34.339Z",
   "streams": [
     {
-      "id": "nYRVkBR0dmc",
+      "id": "NaKGTNjKRpE",
       "memberId": "yura",
       "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 04】忙しくなるかも？メカニック頑張るぞ！【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/nYRVkBR0dmc/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-16T12:13:26Z",
-      "status": "live"
-    },
-    {
-      "id": "T1moTwzH0D4",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #4 VCRSTORY 】赤ギャンライフ！！！！ ⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/T1moTwzH0D4/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-16T12:48:20Z",
-      "status": "live"
+      "title": "【VCR STORY┆DAY 05】今日も全力メカニック‼️【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/NaKGTNjKRpE/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-17T09:00:00Z",
+      "status": "upcoming"
     },
     {
       "id": "0UGRr7EcR24",
@@ -103,6 +94,36 @@
   ],
   "videos": [
     {
+      "id": "nYRVkBR0dmc",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 04】忙しくなるかも？メカニック頑張るぞ！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/nYRVkBR0dmc/hqdefault.jpg",
+      "publishedAt": "2026-12-16T18:57:20Z",
+      "live": false
+    },
+    {
+      "id": "NaKGTNjKRpE",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 05】今日も全力メカニック‼️【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/NaKGTNjKRpE/hqdefault.jpg?v=6b22dd32",
+      "publishedAt": "2026-12-16T18:49:20Z",
+      "live": false
+    },
+    {
+      "id": "T1moTwzH0D4",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 #4 VCRSTORY 】赤ギャンライフ！！！！ ⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/T1moTwzH0D4/hqdefault.jpg",
+      "publishedAt": "2026-12-16T18:24:22Z",
+      "live": false
+    },
+    {
       "id": "TAYoPdlLqm0",
       "memberId": "nuhu",
       "member": "虹深°ぬふ",
@@ -140,26 +161,6 @@
       "title": "【 #4 VCRSTORY 】赤ギャンライフ！！！！ ⟡.· 【 夕霧レイ/ミリプロ 】",
       "thumb": "https://i.ytimg.com/vi/3Ki20cneTlA/hqdefault.jpg",
       "publishedAt": "2026-12-16T12:58:14Z",
-      "live": false
-    },
-    {
-      "id": "T1moTwzH0D4",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 #4 VCRSTORY 】赤ギャンライフ！！！！ ⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/T1moTwzH0D4/hqdefault.jpg?v=6b228873",
-      "publishedAt": "2026-12-16T12:48:20Z",
-      "live": false
-    },
-    {
-      "id": "nYRVkBR0dmc",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 04】忙しくなるかも？メカニック頑張るぞ！【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/nYRVkBR0dmc/hqdefault.jpg?v=6b22721a",
-      "publishedAt": "2026-12-16T12:13:26Z",
       "live": false
     },
     {
@@ -391,36 +392,7 @@
       "thumb": "https://i.ytimg.com/vi/sK9onKz7AME/hqdefault.jpg",
       "publishedAt": "2026-12-14T15:59:52Z",
       "live": false
-    },
-    {
-      "id": "SKAINMFtxP0",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "〖 歌枠 〗可能な限り歌枠ウィーク、チルのお時間〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/SKAINMFtxP0/hqdefault.jpg",
-      "publishedAt": "2026-12-14T15:39:23Z",
-      "live": false
     }
   ],
-  "live": [
-    {
-      "id": "nYRVkBR0dmc",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 04】忙しくなるかも？メカニック頑張るぞ！【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/nYRVkBR0dmc/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-16T12:13:26Z",
-      "status": "live"
-    },
-    {
-      "id": "T1moTwzH0D4",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #4 VCRSTORY 】赤ギャンライフ！！！！ ⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/T1moTwzH0D4/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-16T12:48:20Z",
-      "status": "live"
-    }
-  ]
+  "live": []
 }
