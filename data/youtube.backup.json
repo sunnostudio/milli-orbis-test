@@ -1,41 +1,14 @@
 {
-  "updatedAt": "2026-12-17T13:56:00.184Z",
+  "updatedAt": "2026-12-17T22:38:38.104Z",
   "streams": [
     {
-      "id": "NaKGTNjKRpE",
+      "id": "nfc3-dDlpJY",
       "memberId": "yura",
       "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 05】今日も全力メカニック‼️【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/NaKGTNjKRpE/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-17T09:00:08Z",
-      "status": "live",
-      "en": {
-        "title": "[VCR STORY┆DAY 05] Full power mechanic today too!! ️ [Yuragiyura/MilliPro]"
-      }
-    },
-    {
-      "id": "CBMrAtj0jnI",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #5 VCRSTORY 】絶対事故らないバイク⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/CBMrAtj0jnI/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-17T09:01:03Z",
-      "status": "live",
-      "en": {
-        "title": "[#5 VCRSTORY] A bike that will never cause an accident⟡.· [Rei Yugiri/MilliPro]"
-      }
-    },
-    {
-      "id": "7mCw_gIheU0",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "title": "【VCR STORY ￤ 5日目】今日は何人救えるかな🎶【#あまかみらいぶ】",
-      "thumb": "https://i.ytimg.com/vi/7mCw_gIheU0/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-17T14:30:00Z",
-      "status": "upcoming",
-      "en": {
-        "title": "[VCR STORY ￤ Day 5] How many people can you save today? 🎶 [#Amakamirive]"
-      }
+      "title": "【VCR STORY┆DAY 06】出張メカニックも承っております✨🥷【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/nfc3-dDlpJY/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-18T09:00:00Z",
+      "status": "upcoming"
     },
     {
       "id": "oM59lDPtOc4",
@@ -60,6 +33,15 @@
       "en": {
         "title": "[Notice]🪄Fantasy different world collection now on sale!"
       }
+    },
+    {
+      "id": "V_8Z9GWJRGE",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "title": "【📢グッズ情報】誕生日記念グッズが販売中✨",
+      "thumb": "https://i.ytimg.com/vi/V_8Z9GWJRGE/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-29T11:00:00Z",
+      "status": "upcoming"
     },
     {
       "id": "8F-C9ivtBnE",
@@ -124,13 +106,62 @@
   ],
   "videos": [
     {
+      "id": "nfc3-dDlpJY",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 06】出張メカニックも承っております✨🥷【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/nfc3-dDlpJY/hqdefault.jpg?v=6b242e86",
+      "publishedAt": "2026-12-17T18:48:35Z",
+      "live": false
+    },
+    {
+      "id": "NaKGTNjKRpE",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 05】今日も全力メカニック‼️【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/NaKGTNjKRpE/hqdefault.jpg",
+      "publishedAt": "2026-12-17T18:42:29Z",
+      "live": false,
+      "en": {
+        "title": "[VCR STORY┆DAY 05] Full power mechanic today too!! ️ [Yuragiyura/MilliPro]"
+      }
+    },
+    {
+      "id": "CBMrAtj0jnI",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 #5 VCRSTORY 】絶対事故らないバイク⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/CBMrAtj0jnI/hqdefault.jpg",
+      "publishedAt": "2026-12-17T18:37:06Z",
+      "live": false,
+      "en": {
+        "title": "[#5 VCRSTORY] A bike that will never cause an accident⟡.· [Rei Yugiri/MilliPro]"
+      }
+    },
+    {
+      "id": "7mCw_gIheU0",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
+      "title": "【VCR STORY ￤ 5日目】今日は何人救えるかな🎶【#あまかみらいぶ】",
+      "thumb": "https://i.ytimg.com/vi/7mCw_gIheU0/hqdefault.jpg",
+      "publishedAt": "2026-12-17T18:14:46Z",
+      "live": false,
+      "en": {
+        "title": "[VCR STORY ￤ Day 5] How many people can you save today? 🎶 [#Amakamirive]"
+      }
+    },
+    {
       "id": "0UGRr7EcR24",
       "memberId": "konomi",
       "member": "甘狼このみ",
       "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
       "title": "【白銀の城】話題の新作RPGで遊ぶぞ～～～！！【#あまかみらいぶ】",
-      "thumb": "https://i.ytimg.com/vi/0UGRr7EcR24/hqdefault.jpg?v=6b21147f",
-      "publishedAt": "2026-12-17T13:00:03Z",
+      "thumb": "https://i.ytimg.com/vi/0UGRr7EcR24/hqdefault.jpg",
+      "publishedAt": "2026-12-17T14:55:02Z",
       "live": false,
       "en": {
         "title": "[Silver Castle] Let's play the popular new RPG! ! [#Amakamirive]"
@@ -176,19 +207,6 @@
       }
     },
     {
-      "id": "CBMrAtj0jnI",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 #5 VCRSTORY 】絶対事故らないバイク⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/CBMrAtj0jnI/hqdefault.jpg?v=6b239ba0",
-      "publishedAt": "2026-12-17T09:01:03Z",
-      "live": false,
-      "en": {
-        "title": "[#5 VCRSTORY] A bike that will never cause an accident⟡.· [Rei Yugiri/MilliPro]"
-      }
-    },
-    {
       "id": "ffdToWwPZ6E",
       "memberId": "mayoi",
       "member": "旋風マヨイ",
@@ -212,32 +230,6 @@
       "live": false,
       "en": {
         "title": "[Minecraft] Aim for the goal without being crushed by Tetris! [#MilliPro]"
-      }
-    },
-    {
-      "id": "NaKGTNjKRpE",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 05】今日も全力メカニック‼️【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/NaKGTNjKRpE/hqdefault.jpg?v=6b23a420",
-      "publishedAt": "2026-12-17T09:00:08Z",
-      "live": false,
-      "en": {
-        "title": "[VCR STORY┆DAY 05] Full power mechanic today too!! ️ [Yuragiyura/MilliPro]"
-      }
-    },
-    {
-      "id": "7mCw_gIheU0",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "【VCR STORY ￤ 5日目】今日は何人救えるかな🎶【#あまかみらいぶ】",
-      "thumb": "https://i.ytimg.com/vi/7mCw_gIheU0/hqdefault.jpg?v=6b23a063",
-      "publishedAt": "2026-12-17T08:42:09Z",
-      "live": false,
-      "en": {
-        "title": "[VCR STORY ￤ Day 5] How many people can you save today? 🎶 [#Amakamirive]"
       }
     },
     {
@@ -303,19 +295,6 @@
       "live": false,
       "en": {
         "title": "[VCR STORY ￤ 4th day] Don't explode, don't explode, don't explode, don't explode, don't explode [#Amakamirive]"
-      }
-    },
-    {
-      "id": "3Ki20cneTlA",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 #4 VCRSTORY 】赤ギャンライフ！！！！ ⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/3Ki20cneTlA/hqdefault.jpg",
-      "publishedAt": "2026-12-16T12:58:14Z",
-      "live": false,
-      "en": {
-        "title": "[#4 VCRSTORY] Red Gan Life! ! ! ! ⟡.· [Rei Yugiri/MilliPro]"
       }
     },
     {
@@ -514,30 +493,5 @@
       }
     }
   ],
-  "live": [
-    {
-      "id": "NaKGTNjKRpE",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 05】今日も全力メカニック‼️【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/NaKGTNjKRpE/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-17T09:00:08Z",
-      "status": "live",
-      "en": {
-        "title": "[VCR STORY┆DAY 05] Full power mechanic today too!! ️ [Yuragiyura/MilliPro]"
-      }
-    },
-    {
-      "id": "CBMrAtj0jnI",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #5 VCRSTORY 】絶対事故らないバイク⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/CBMrAtj0jnI/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-17T09:01:03Z",
-      "status": "live",
-      "en": {
-        "title": "[#5 VCRSTORY] A bike that will never cause an accident⟡.· [Rei Yugiri/MilliPro]"
-      }
-    }
-  ]
+  "live": []
 }

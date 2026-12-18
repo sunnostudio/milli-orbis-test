@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-songs.js（変更しないでください） */
 window.SONGS = {
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "official": [
     {
       "id": "Dj9D6ZA2bDo",
@@ -4615,6 +4615,20 @@ window.SONGS = {
       ],
       "en": {
         "title": "Hello/Hawayu sang"
+      }
+    },
+    {
+      "title": "アスノヨゾラ哨戒班 arrange ver.",
+      "key": "アスノヨゾラ哨戒班arrangever.",
+      "urls": [
+        {
+          "id": "IGkuG2eFmyk",
+          "memberId": "aoi",
+          "publishedAt": "2026-12-18"
+        }
+      ],
+      "en": {
+        "title": "Asuno Yozora Patrol Team arrange ver."
       }
     }
   ]
