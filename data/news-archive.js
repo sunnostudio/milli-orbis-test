@@ -1,5 +1,19 @@
 window.NEWS_ARCHIVE = [
   {
+    date: "2026-12-19",
+    tag: "Milli Unishare",
+    title: "Milli Unishare、UI/UX大幅刷新の全体構想を発表",
+    desc: "MilliVideo・Millivibe・MilliFlowをひとつのブランドへ。3サービスのUI/UXを大きく刷新する全体構想を発表します。完成後に一括公開予定です。",
+    image: "/news/press/milli-unishare-ui-refresh/ogp.png",
+    url: "/news/press/milli-unishare-ui-refresh/",
+    source: "milliorbis",
+    en: {
+      tag: "Milli Unishare",
+      title: "Milli Unishare Announces Overall Concept for Major UI/UX Renewal",
+      desc: "Milli Unishare unveils its overall concept for a major UI/UX renewal bringing MilliVideo, Millivibe, and MilliFlow together under one brand. The new UI is planned for a single release once complete."
+    }
+  },
+  {
     date: "2026-12-12",
     tag: "お正月",
     title: "Brand New Years 2027、予告ページ「ミリ神社、開門。」を公開",
