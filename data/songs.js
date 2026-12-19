@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-songs.js（変更しないでください） */
 window.SONGS = {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-19",
   "official": [
     {
       "id": "Dj9D6ZA2bDo",
@@ -3369,6 +3369,20 @@ window.SONGS = {
           "publishedAt": "2026-06-27"
         }
       ]
+    },
+    {
+      "title": "初めての恋が終わる時 / ryo(supercell) - 鹿乃まほろ cover.",
+      "key": "初めての恋が終わる時ryo-.",
+      "urls": [
+        {
+          "id": "kYnzIRLH6yg",
+          "memberId": "mahoro",
+          "publishedAt": "2026-12-19"
+        }
+      ],
+      "en": {
+        "title": "When the first love ends / ryo(supercell) - Mahoro Kano cover."
+      }
     },
     {
       "title": "DAYBREAK FRONTLINE（Orangestar）/ acoustic cover. 鹿乃",

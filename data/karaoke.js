@@ -1,6 +1,17 @@
 /* 自動生成: node scripts/fetch-karaoke.js（変更しないでください） */
 window.KARAOKE = [
   {
+    "id": "E38uFzycMo8",
+    "memberId": "tsukuri",
+    "publishedAt": "2026-12-19",
+    "title": "〖 30万人耐久歌枠 〗重大告知アリ‼絶対に迎えるぞ‼〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 0,
+    "songs": [],
+    "en": {
+      "title": "[300,000 people endurance singing quota] Important announcement!! I will definitely welcome you! 〖 Nemugumo Tsukuri / MilliPro 〗"
+    }
+  },
+  {
     "id": "IBdMd3K9T5s",
     "memberId": "yura",
     "publishedAt": "2026-12-16",

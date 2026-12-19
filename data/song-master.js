@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-album-arts.js（変更しないでください） */
 window.SONG_MASTER = {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-19",
   "songs": {
     "123": {
       "title": "1・2・3",
@@ -312,12 +312,12 @@ window.SONG_MASTER = {
       }
     },
     "夏色えがおで1,2,jump!": {
-      "title": "夏色えがおで1,2,Jump! (MAKI Mix)",
-      "artist": "西木野真姫(CV.Pile)",
-      "album": "ラブライブ! Solo Live! Collection from μ's 西木野真姫 TRUE DIVA",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/aa/3a/75aa3a6b-ef2e-0163-b929-4053a8218926/4540774200597.png/600x600bb.jpg",
+      "title": "夏色えがおで1,2,Jump!",
+      "artist": "μ's",
+      "album": "μ's Complete BEST BOX Chapter.01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/42/d5/c642d5f1-c39c-fa71-9e82-0687bb89c8bb/4540774907212.png/600x600bb.jpg",
       "en": {
-        "title": "Natsuiro Egaode 1,2,Jump! (MAKI Mix)"
+        "title": "Summer color picture 1,2,Jump!"
       }
     },
     "カゲロウデイズfeat.": {
@@ -783,21 +783,21 @@ window.SONG_MASTER = {
       }
     },
     "男の子の目的は何？": {
-      "title": "ツバメ (feat. ミドリーズ)",
-      "artist": "YOASOBI",
-      "album": "ツバメ (feat. ミドリーズ) - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5a/66/8d/5a668da4-c94d-b208-19cd-8bc649f725e2/196292629439.jpg/600x600bb.jpg",
+      "title": "メロリ",
+      "artist": "Hey! Say! JUMP",
+      "album": "S say",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/ca/56/a8ca56fa-2106-4056-1ffa-dc4a0fa0af2e/4517331098560.jpg/600x600bb.jpg",
       "en": {
-        "title": "Swallow (feat. Midleys)"
+        "title": "Melori"
       }
     },
     "1000年生きてる": {
-      "title": "筆舌",
-      "artist": "RADWIMPS",
-      "album": "あにゅー",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/08/1e/5e081ea4-1f2f-d6f8-7db0-2d94740be7f5/25UM1IM46836.rgb.jpg/600x600bb.jpg",
+      "title": "レナセールセレナーデ",
+      "artist": "ももいろクローバーZ",
+      "album": "レナセールセレナーデ - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/39/84/a1/3984a1dd-cb84-d388-ac65-c2107242a5ed/NOPA-6129.jpg/600x600bb.jpg",
       "en": {
-        "title": "diction"
+        "title": "lenacer serenade"
       }
     },
     "メランコリック": {
@@ -1445,6 +1445,15 @@ window.SONG_MASTER = {
       "album": "HANA",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/16/2c/5b162ca7-fd06-103b-c8db-344b24fd2a80/4547366806434.jpg/600x600bb.jpg"
     },
+    "初めての恋が終わる時ryo-.": {
+      "title": "初めての恋が終わる時",
+      "artist": "supercell & 初音ミク",
+      "album": "初音ミク「マジカルミライ 2024」OFFICIAL ALBUM",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/60/ba/8160ba24-21cb-6676-e4e8-ea2ab725ee01/4511820-60313.jpg/600x600bb.jpg",
+      "en": {
+        "title": "When your first love ends"
+      }
+    },
     "ドライフラワacoustic.": {
       "title": "ドライフラワー",
       "artist": "Uru",
@@ -1812,10 +1821,13 @@ window.SONG_MASTER = {
       }
     },
     "嘘つきは恋のはじまりarrangever.40mp": {
-      "title": "Sharon",
-      "artist": "Official髭男dism",
-      "album": "Rejoice",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/35/b0/5e35b0e7-4c59-d77b-5856-5edc4413adae/PCCA_06304_A.jpg/600x600bb.jpg"
+      "title": "バンド",
+      "artist": "back number",
+      "album": "もしも生まれ変わったならそっとこんな声になって",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/23/a7/1023a79c-dc39-dd88-2d4e-6e259455b76f/24UMGIM90423.rgb.jpg/600x600bb.jpg",
+      "en": {
+        "title": "band"
+      }
     },
     "会いたい《想见你想见你想见你》": {
       "title": "输入法记得你",
@@ -1989,7 +2001,10 @@ window.SONG_MASTER = {
       "title": "灯火",
       "artist": "Vaundy",
       "album": "strobo",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/09/89/00/09890002-b2de-3637-39b2-f6c2d34d0e93/197189854859.jpg/600x600bb.jpg"
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/09/89/00/09890002-b2de-3637-39b2-f6c2d34d0e93/197189854859.jpg/600x600bb.jpg",
+      "en": {
+        "title": "light"
+      }
     },
     "繰り返し一粒いました": {
       "title": "夜に駆ける",
@@ -2028,10 +2043,13 @@ window.SONG_MASTER = {
       }
     },
     "アイロニいました": {
-      "title": "ランデヴー",
-      "artist": "シャイトープ",
-      "album": "誘拐 / ランデヴー - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5c/a6/7e/5ca67e94-826d-b772-853e-2082a213444b/859759591631_cover.jpg/600x600bb.jpg"
+      "title": "ツキミソウ",
+      "artist": "Novelbright",
+      "album": "ツキミソウ - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/39/33/1a/39331a3d-a1e5-f1e8-904e-8be6438e13a3/20UM1IM05202.rgb.jpg/600x600bb.jpg",
+      "en": {
+        "title": "Tsukimiso"
+      }
     },
     "サディスティックラブいました": {
       "title": "ロマンティックいか焼き",
@@ -2110,9 +2128,9 @@ window.SONG_MASTER = {
     },
     "会心の一撃": {
       "title": "会心の一撃",
-      "artist": "YOASOBI",
+      "artist": "yosugala",
       "album": "会心の一撃 - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7b/74/12/7b741277-744a-e758-7ca5-67fd3adf6566/199806415856.jpg/600x600bb.jpg",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/bc/ba/0f/bcba0f7e-4a26-a40f-f2c7-3cccd13f495b/PA00103372_0_153211_jacket.jpg/600x600bb.jpg",
       "en": {
         "title": "critical blow"
       }
@@ -2217,12 +2235,12 @@ window.SONG_MASTER = {
       }
     },
     "ヒバナ": {
-      "title": "ヒバナ",
-      "artist": "相宮零",
-      "album": "相宮零/胃腸薬/柘榴/橘優/NORISTRY/雪見 presents PALETTE2",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/99/cb/f9/99cbf9a8-3581-c5ab-03d0-86ebc23783ed/QWCE_00685.jpg/600x600bb.jpg",
+      "title": "モニタリング",
+      "artist": "DECO*27 & 初音ミク",
+      "album": "モニタリング - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/76/6c/39766c80-c1b8-6e9a-edea-3ee7423448d6/4511820-60460.jpg/600x600bb.jpg",
       "en": {
-        "title": "Hibana"
+        "title": "monitoring"
       }
     },
     "栞": {
@@ -2997,13 +3015,10 @@ window.SONG_MASTER = {
       }
     },
     "お披露目2": {
-      "title": "ノーダウト",
-      "artist": "Official髭男dism",
-      "album": "ノーダウト - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/96/f6/f996f6a8-565d-9b10-890a-699ad454cd3e/PCCA_70529.jpg/600x600bb.jpg",
-      "en": {
-        "title": "no doubt"
-      }
+      "title": "Butter",
+      "artist": "BTS",
+      "album": "Butter - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d6/fe/92/d6fe9214-3d65-cecf-2290-5e52d5f36279/21UMGIM63543.rgb.jpg/600x600bb.jpg"
     },
     "お披露目3": {
       "title": "高嶺の花子さん",
