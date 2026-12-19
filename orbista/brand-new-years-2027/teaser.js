@@ -1,5 +1,5 @@
 (() => {
-  const OPEN_AT = Date.parse('2026-12-26T00:00:00+09:00');
+  const OPEN_AT = Date.parse('2027-01-01T00:00:00+09:00');
   const countdown = document.querySelector('[data-countdown]');
   const openLink = document.querySelector('[data-open-link]');
   const openLabel = document.querySelector('[data-open-label]');
