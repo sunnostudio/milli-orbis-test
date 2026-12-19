@@ -1,64 +1,16 @@
 {
-  "updatedAt": "2026-12-19T12:54:28.861Z",
+  "updatedAt": "2026-12-19T21:49:28.422Z",
   "streams": [
-    {
-      "id": "ba2EgeYOWLk",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "title": "【 #VCRSTORY🌈Day7 】まったりカフェ経営～💃【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/ba2EgeYOWLk/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-19T09:34:54Z",
-      "status": "live",
-      "en": {
-        "title": "[#VCRSTORY🌈Day7] Chilling cafe management ~💃 [Niji Fuka ° Nufu/MilliPro]"
-      }
-    },
-    {
-      "id": "l-n75Z-uoqs",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 TEAMFIGHT TACTICS 】#FAST8 DAY2！スクリム⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/l-n75Z-uoqs/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-19T10:59:28Z",
-      "status": "live",
-      "en": {
-        "title": "[TEAMFIGHT TACTICS] #FAST8 DAY2! Scrim⟡.· [Rei Yugiri/MilliPro]"
-      }
-    },
-    {
-      "id": "qh7VgRSvoss",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "title": "〖 恐応研式 恐怖診断 〗自分体張れます〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/qh7VgRSvoss/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-19T12:02:39Z",
-      "status": "live",
-      "en": {
-        "title": "〖 Horror Research Style Fear Diagnosis 〗Be proud of yourself〖 Sleepy Cloud Tsukuri / Millipro〗"
-      }
-    },
     {
       "id": "gYSFtNozhwA",
       "memberId": "mahoro",
       "member": "鹿乃まほろ",
       "title": "【雑談】今週もお疲れ様！チルゲーをしながらおしゃべりしよう【鹿乃まほろ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/gYSFtNozhwA/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-19T13:00:00Z",
-      "status": "upcoming",
+      "scheduledStartTime": "2026-12-19T13:01:05Z",
+      "status": "live",
       "en": {
         "title": "[Chat] Thank you for your hard work this week! Let's talk while playing chill games [Mahoro Kano/MilliPro]"
-      }
-    },
-    {
-      "id": "fLHCIZ_x3No",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 07】今日も働く！※帰宅次第【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/fLHCIZ_x3No/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-19T15:00:00Z",
-      "status": "upcoming",
-      "en": {
-        "title": "[VCR STORY┆DAY 07] Working today too! *As soon as I get home [Yuragiyura/MilliPro]"
       }
     },
     {
@@ -184,17 +136,40 @@
   ],
   "videos": [
     {
-      "id": "qh7VgRSvoss",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "〖 恐応研式 恐怖診断 〗自分体張れます〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/qh7VgRSvoss/hqdefault.jpg?v=6b264ef3",
-      "publishedAt": "2026-12-19T12:02:39Z",
+      "id": "fLHCIZ_x3No",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 07】今日も働く！※帰宅次第【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/fLHCIZ_x3No/hqdefault.jpg",
+      "publishedAt": "2026-12-19T19:31:28Z",
       "live": false,
       "en": {
-        "title": "〖 Horror Research Style Fear Diagnosis 〗Be proud of yourself〖 Sleepy Cloud Tsukuri / Millipro〗"
+        "title": "[VCR STORY┆DAY 07] Working today too! *As soon as I get home [Yuragiyura/MilliPro]"
       }
+    },
+    {
+      "id": "ba2EgeYOWLk",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【 #VCRSTORY🌈Day7 】まったりカフェ経営～💃【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/ba2EgeYOWLk/hqdefault.jpg",
+      "publishedAt": "2026-12-19T18:42:27Z",
+      "live": false,
+      "en": {
+        "title": "[#VCRSTORY🌈Day7] Chilling cafe management ~💃 [Niji Fuka ° Nufu/MilliPro]"
+      }
+    },
+    {
+      "id": "IpdL48N8UiM",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 #7 VCRSTORY 】パラゴンにV12積むぞ！！！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/IpdL48N8UiM/hqdefault.jpg",
+      "publishedAt": "2026-12-19T18:29:02Z",
+      "live": false
     },
     {
       "id": "l-n75Z-uoqs",
@@ -202,11 +177,37 @@
       "member": "夕霧レイ",
       "channelTitle": "夕霧レイ / YugiriRay",
       "title": "【 TEAMFIGHT TACTICS 】#FAST8 DAY2！スクリム⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/l-n75Z-uoqs/hqdefault.jpg?v=6b24d89b",
-      "publishedAt": "2026-12-19T10:59:28Z",
+      "thumb": "https://i.ytimg.com/vi/l-n75Z-uoqs/hqdefault.jpg",
+      "publishedAt": "2026-12-19T14:13:39Z",
       "live": false,
       "en": {
         "title": "[TEAMFIGHT TACTICS] #FAST8 DAY2! Scrim⟡.· [Rei Yugiri/MilliPro]"
+      }
+    },
+    {
+      "id": "qh7VgRSvoss",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 恐応研式 恐怖診断 〗自分体張れます〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/qh7VgRSvoss/hqdefault.jpg",
+      "publishedAt": "2026-12-19T13:57:02Z",
+      "live": false,
+      "en": {
+        "title": "〖 Horror Research Style Fear Diagnosis 〗Be proud of yourself〖 Sleepy Cloud Tsukuri / Millipro〗"
+      }
+    },
+    {
+      "id": "gYSFtNozhwA",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "【雑談】今週もお疲れ様！チルゲーをしながらおしゃべりしよう【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/gYSFtNozhwA/hqdefault.jpg?v=6b262f11",
+      "publishedAt": "2026-12-19T13:01:05Z",
+      "live": true,
+      "en": {
+        "title": "[Chat] Thank you for your hard work this week! Let's talk while playing chill games [Mahoro Kano/MilliPro]"
       }
     },
     {
@@ -233,19 +234,6 @@
       "live": false,
       "en": {
         "title": "I want to draw the cutest illustrations using only 100 yen art supplies!"
-      }
-    },
-    {
-      "id": "ba2EgeYOWLk",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "【 #VCRSTORY🌈Day7 】まったりカフェ経営～💃【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/ba2EgeYOWLk/hqdefault.jpg?v=6b264e36",
-      "publishedAt": "2026-12-19T09:34:54Z",
-      "live": false,
-      "en": {
-        "title": "[#VCRSTORY🌈Day7] Chilling cafe management ~💃 [Niji Fuka ° Nufu/MilliPro]"
       }
     },
     {
@@ -298,32 +286,6 @@
       "live": false,
       "en": {
         "title": "[Minecraft] There's no way you can find it! ? The extremely difficult search for the culprit! [#MilliPro]"
-      }
-    },
-    {
-      "id": "fLHCIZ_x3No",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 07】今日も働く！※帰宅次第【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/fLHCIZ_x3No/hqdefault.jpg?v=6b263fcd",
-      "publishedAt": "2026-12-19T08:26:51Z",
-      "live": false,
-      "en": {
-        "title": "[VCR STORY┆DAY 07] Working today too! *As soon as I get home [Yuragiyura/MilliPro]"
-      }
-    },
-    {
-      "id": "gYSFtNozhwA",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【雑談】今週もお疲れ様！チルゲーをしながらおしゃべりしよう【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/gYSFtNozhwA/hqdefault.jpg?v=6b262f11",
-      "publishedAt": "2026-12-19T07:15:27Z",
-      "live": true,
-      "en": {
-        "title": "[Chat] Thank you for your hard work this week! Let's talk while playing chill games [Mahoro Kano/MilliPro]"
       }
     },
     {
@@ -559,56 +521,19 @@
       "en": {
         "title": "[VCR STORY┆DAY 05] Full power mechanic today too!! ️ [Yuragiyura/MilliPro]"
       }
-    },
-    {
-      "id": "CBMrAtj0jnI",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 #5 VCRSTORY 】絶対事故らないバイク⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/CBMrAtj0jnI/hqdefault.jpg",
-      "publishedAt": "2026-12-17T18:37:06Z",
-      "live": false,
-      "en": {
-        "title": "[#5 VCRSTORY] A bike that will never cause an accident⟡.· [Rei Yugiri/MilliPro]"
-      }
     }
   ],
   "live": [
     {
-      "id": "ba2EgeYOWLk",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "title": "【 #VCRSTORY🌈Day7 】まったりカフェ経営～💃【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/ba2EgeYOWLk/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-19T09:34:54Z",
+      "id": "gYSFtNozhwA",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "title": "【雑談】今週もお疲れ様！チルゲーをしながらおしゃべりしよう【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/gYSFtNozhwA/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-19T13:01:05Z",
       "status": "live",
       "en": {
-        "title": "[#VCRSTORY🌈Day7] Chilling cafe management ~💃 [Niji Fuka ° Nufu/MilliPro]"
-      }
-    },
-    {
-      "id": "l-n75Z-uoqs",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 TEAMFIGHT TACTICS 】#FAST8 DAY2！スクリム⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/l-n75Z-uoqs/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-19T10:59:28Z",
-      "status": "live",
-      "en": {
-        "title": "[TEAMFIGHT TACTICS] #FAST8 DAY2! Scrim⟡.· [Rei Yugiri/MilliPro]"
-      }
-    },
-    {
-      "id": "qh7VgRSvoss",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "title": "〖 恐応研式 恐怖診断 〗自分体張れます〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/qh7VgRSvoss/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-19T12:02:39Z",
-      "status": "live",
-      "en": {
-        "title": "〖 Horror Research Style Fear Diagnosis 〗Be proud of yourself〖 Sleepy Cloud Tsukuri / Millipro〗"
+        "title": "[Chat] Thank you for your hard work this week! Let's talk while playing chill games [Mahoro Kano/MilliPro]"
       }
     }
   ]

@@ -783,21 +783,21 @@ window.SONG_MASTER = {
       }
     },
     "男の子の目的は何？": {
-      "title": "メロリ",
-      "artist": "Hey! Say! JUMP",
-      "album": "S say",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/ca/56/a8ca56fa-2106-4056-1ffa-dc4a0fa0af2e/4517331098560.jpg/600x600bb.jpg",
+      "title": "ツバメ (feat. ミドリーズ)",
+      "artist": "YOASOBI",
+      "album": "ツバメ (feat. ミドリーズ) - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5a/66/8d/5a668da4-c94d-b208-19cd-8bc649f725e2/196292629439.jpg/600x600bb.jpg",
       "en": {
-        "title": "Melori"
+        "title": "Swallow (feat. Midleys)"
       }
     },
     "1000年生きてる": {
-      "title": "レナセールセレナーデ",
-      "artist": "ももいろクローバーZ",
-      "album": "レナセールセレナーデ - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/39/84/a1/3984a1dd-cb84-d388-ac65-c2107242a5ed/NOPA-6129.jpg/600x600bb.jpg",
+      "title": "筆舌",
+      "artist": "RADWIMPS",
+      "album": "あにゅー",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/08/1e/5e081ea4-1f2f-d6f8-7db0-2d94740be7f5/25UM1IM46836.rgb.jpg/600x600bb.jpg",
       "en": {
-        "title": "lenacer serenade"
+        "title": "diction"
       }
     },
     "メランコリック": {
@@ -984,10 +984,10 @@ window.SONG_MASTER = {
       }
     },
     "stay": {
-      "title": "Stay",
-      "artist": "Zedd & アレッシア・カーラ",
-      "album": "Stay - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/08/90/e50890a8-205e-a810-dcda-44b614f99f5f/00602557442878.rgb.jpg/600x600bb.jpg"
+      "title": "STAY",
+      "artist": "ザ・キッド・ラロイ & ジャスティン・ビーバー",
+      "album": "Hits 2025 - As Mais Tocadas",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/63/56/0663567d-acdb-e1bc-acf6-95b823b09974/196872724431.jpg/600x600bb.jpg"
     },
     "粛聖!!ロリ神レクイエム☆": {
       "title": "粛聖!! ロリ神レクイエム☆",
@@ -1233,12 +1233,12 @@ window.SONG_MASTER = {
       }
     },
     "マシャルマキシマイザ": {
-      "title": "マーシャル・マキシマイザー (feat. 可不)",
-      "artist": "柊マグネタイト",
-      "album": "KAF+YOU KAFU COMPILATION ALBUM シンメトリー",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6a/25/39/6a2539f1-882e-9822-3876-14ec354ca6e6/ANTCD-46511.jpg/600x600bb.jpg",
+      "title": "マーシャル・マキシマイザー",
+      "artist": "吉乃",
+      "album": "PALETTE5",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a1/92/22/a1922258-5ccd-edba-3fdb-67721181c362/PCSP_03942.jpg/600x600bb.jpg",
       "en": {
-        "title": "Marshall Maximizer (feat. Kafu)"
+        "title": "marshall maximizer"
       }
     },
     "きゅうくらりん": {
@@ -1686,10 +1686,13 @@ window.SONG_MASTER = {
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/36/af/8136afa9-cf94-f4d5-8460-9510c8f6e99f/PA00077485_0_180113_jacket.jpg/600x600bb.jpg"
     },
     "僕が死のうと思ったのは.": {
-      "title": "YOKAZE",
-      "artist": "変態紳士クラブ",
-      "album": "HERO - EP",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8c/62/4d/8c624de0-718a-9f05-4ca8-6b2d25f29b68/TFDS-00585WW.jpg/600x600bb.jpg"
+      "title": "ブルーアンビエンス (feat. asmi)",
+      "artist": "Mrs. GREEN APPLE",
+      "album": "Unity - EP",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/45/11/66/45116621-c965-642d-43ef-b8cf33711bde/22UMGIM58754.rgb.jpg/600x600bb.jpg",
+      "en": {
+        "title": "Blue Ambience (feat. asmi)"
+      }
     },
     "無理に笑わなくて良いよ.": {
       "title": "ハロ/ハワユ",
@@ -1938,12 +1941,12 @@ window.SONG_MASTER = {
       }
     },
     "ハイタ": {
-      "title": "マリーゴールド",
+      "title": "君はロックを聴かない",
       "artist": "あいみょん",
-      "album": "マリーゴールド - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/67/34/90/67349087-0609-2be4-4963-fd4682ae8c46/190295600341.jpg/600x600bb.jpg",
+      "album": "青春のエキサイトメント",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/7b/7c/d87b7cfd-c88c-1003-bc5d-883882043e33/190295747138.jpg/600x600bb.jpg",
       "en": {
-        "title": "marigold"
+        "title": "you don't listen to rock"
       }
     },
     "打上花火": {
@@ -2332,9 +2335,9 @@ window.SONG_MASTER = {
     },
     "回る空うさぎ": {
       "title": "回る空うさぎ",
-      "artist": "ダズビー",
-      "album": "Remindful.One - EP",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/71/1f/ae/711fae0d-a9b8-fc0e-2b65-dce01ec90841/21UM1IM58695.rgb.jpg/600x600bb.jpg",
+      "artist": "Akuya",
+      "album": "回る空うさぎ - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/de/2a/b5/de2ab533-4774-75ca-c634-278cab2eeeb5/5059741176807_cover.jpg/600x600bb.jpg",
       "en": {
         "title": "spinning sky rabbit"
       }
@@ -2580,13 +2583,10 @@ window.SONG_MASTER = {
       }
     },
     "ジングルベル🔔": {
-      "title": "ジングル・ベル",
-      "artist": "フランク・シナトラ",
-      "album": "Ultimate Christmas",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b4/0f/e0/b40fe0d6-c3c1-682e-e86a-ad65f6d9f071/17UM1IM07246.rgb.jpg/600x600bb.jpg",
-      "en": {
-        "title": "jingle bells"
-      }
+      "title": "ジングルベル (オルゴール)",
+      "artist": "azuqilin",
+      "album": "クリスマスオルゴール ベストセレクト",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/ad/a0/34ada0cf-96a8-4c88-a728-ad1caa515113/4550797542284_cover.jpg/600x600bb.jpg"
     },
     "たばこ": {
       "title": "たばこ",
@@ -3021,12 +3021,12 @@ window.SONG_MASTER = {
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d6/fe/92/d6fe9214-3d65-cecf-2290-5e52d5f36279/21UMGIM63543.rgb.jpg/600x600bb.jpg"
     },
     "お披露目3": {
-      "title": "高嶺の花子さん",
-      "artist": "back number",
-      "album": "アンコール",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f6/4c/e7/f64ce745-cb2a-c64c-2a18-6089665897ac/00602577303777.rgb.jpg/600x600bb.jpg",
+      "title": "アイドル",
+      "artist": "YOASOBI",
+      "album": "アイドル - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/17/eb/3a17eb30-eacb-82eb-51df-d1321dbb55bc/197188492205.jpg/600x600bb.jpg",
       "en": {
-        "title": "Hanako from Takamine"
+        "title": "idol"
       }
     },
     "クリエイタ様ご紹介": {
