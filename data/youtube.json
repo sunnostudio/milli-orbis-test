@@ -1,31 +1,13 @@
 {
-  "updatedAt": "2026-12-20T12:59:31.417Z",
+  "updatedAt": "2026-12-20T22:03:35.093Z",
   "streams": [
     {
-      "id": "S4masoplTY0",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 TEAMFIGHT TACTICS 】#FAST8 DAY3！本番⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/S4masoplTY0/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-20T08:40:14Z",
-      "status": "live"
-    },
-    {
-      "id": "C5WXwrcgeXk",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 08】出張用の車探すぞ～！！！！【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/C5WXwrcgeXk/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-20T09:00:53Z",
-      "status": "live"
-    },
-    {
-      "id": "GOvm2sFV-_Q",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "title": "【歌枠】リクエストタイム多めかも？【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/GOvm2sFV-_Q/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-20T12:48:07Z",
+      "id": "OMGIUiUKL2Q",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "title": "【朝活】ねおき参加型麻雀┊︎#音ノ乃のの #ののん家",
+      "thumb": "https://i.ytimg.com/vi/OMGIUiUKL2Q/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-20T19:33:11Z",
       "status": "live"
     },
     {
@@ -136,13 +118,43 @@
   ],
   "videos": [
     {
-      "id": "QIhp9qmtVtY",
-      "memberId": "pukaama",
-      "member": "ぷかあまぱーく",
-      "channelTitle": "ぷかあまぱーく",
-      "title": "【公開収録】UNIと髪型を入れ替える!?",
-      "thumb": "https://i.ytimg.com/vi/QIhp9qmtVtY/hqdefault.jpg?v=6b27cf3f",
-      "publishedAt": "2026-12-20T12:51:09Z",
+      "id": "WQqeJsEHxek",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【 #VCRSTORY🌈Day8 】絵の依頼をこなすイラストレーター(本職)【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/WQqeJsEHxek/hqdefault.jpg",
+      "publishedAt": "2026-12-20T21:15:04Z",
+      "live": false
+    },
+    {
+      "id": "OMGIUiUKL2Q",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "channelTitle": "音ノ乃のの / NononoNono",
+      "title": "【朝活】ねおき参加型麻雀┊︎#音ノ乃のの #ののん家",
+      "thumb": "https://i.ytimg.com/vi/OMGIUiUKL2Q/hqdefault.jpg?v=6b282d69",
+      "publishedAt": "2026-12-20T19:33:11Z",
+      "live": false
+    },
+    {
+      "id": "C5WXwrcgeXk",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 08】出張用の車探すぞ～！！！！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/C5WXwrcgeXk/hqdefault.jpg",
+      "publishedAt": "2026-12-20T18:32:18Z",
+      "live": false
+    },
+    {
+      "id": "bMEaLJ0i8Ck",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 #8 VCRSTORY 】撃ち合いがんばる！！！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/bMEaLJ0i8Ck/hqdefault.jpg",
+      "publishedAt": "2026-12-20T18:20:06Z",
       "live": false
     },
     {
@@ -151,8 +163,38 @@
       "member": "音ノ瀬らこ",
       "channelTitle": "音ノ瀬らこ / Otonose Raco",
       "title": "【歌枠】リクエストタイム多めかも？【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/GOvm2sFV-_Q/hqdefault.jpg?v=6b27cd47",
-      "publishedAt": "2026-12-20T12:48:07Z",
+      "thumb": "https://i.ytimg.com/vi/GOvm2sFV-_Q/hqdefault.jpg",
+      "publishedAt": "2026-12-20T16:31:41Z",
+      "live": false
+    },
+    {
+      "id": "sQy-OixJy5Q",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "【歌枠】リクエストタイム多めかも？【音ノ瀬らこ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/sQy-OixJy5Q/hqdefault.jpg?v=6b280098",
+      "publishedAt": "2026-12-20T16:21:44Z",
+      "live": false
+    },
+    {
+      "id": "S4masoplTY0",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 TEAMFIGHT TACTICS 】#FAST8 DAY3！本番⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/S4masoplTY0/hqdefault.jpg",
+      "publishedAt": "2026-12-20T13:19:42Z",
+      "live": false
+    },
+    {
+      "id": "QIhp9qmtVtY",
+      "memberId": "pukaama",
+      "member": "ぷかあまぱーく",
+      "channelTitle": "ぷかあまぱーく",
+      "title": "【公開収録】UNIと髪型を入れ替える!?",
+      "thumb": "https://i.ytimg.com/vi/QIhp9qmtVtY/hqdefault.jpg?v=6b27cf3f",
+      "publishedAt": "2026-12-20T12:51:09Z",
       "live": false
     },
     {
@@ -199,16 +241,6 @@
       "live": false
     },
     {
-      "id": "C5WXwrcgeXk",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 08】出張用の車探すぞ～！！！！【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/C5WXwrcgeXk/hqdefault.jpg?v=6b273c6a",
-      "publishedAt": "2026-12-20T09:00:53Z",
-      "live": false
-    },
-    {
       "id": "N7_1n10Y_Iw",
       "memberId": "mayoi",
       "member": "旋風マヨイ",
@@ -236,26 +268,6 @@
       "title": "【ボカロ厨集合】難読漢字メドレー歌ってみた！【小廻こま/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/MpRPOH2TYKM/hqdefault.jpg",
       "publishedAt": "2026-12-20T09:00:01Z",
-      "live": false
-    },
-    {
-      "id": "S4masoplTY0",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 TEAMFIGHT TACTICS 】#FAST8 DAY3！本番⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/S4masoplTY0/hqdefault.jpg?v=6b24d8c6",
-      "publishedAt": "2026-12-20T08:40:14Z",
-      "live": false
-    },
-    {
-      "id": "bMEaLJ0i8Ck",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 #8 VCRSTORY 】撃ち合いがんばる！！！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/bMEaLJ0i8Ck/hqdefault.jpg?v=6b27676e",
-      "publishedAt": "2026-12-20T05:28:12Z",
       "live": false
     },
     {
@@ -449,73 +461,16 @@
       "en": {
         "title": "[VCR STORY ￤ 6th day] Let's relax and relax [#AmakamiLive]"
       }
-    },
-    {
-      "id": "Xd2K0LDoMa8",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "【 #VCRSTORY🌈Day6 】Cafe de Cassにメニュー増やしたりする🎶【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/Xd2K0LDoMa8/hqdefault.jpg",
-      "publishedAt": "2026-12-18T15:04:15Z",
-      "live": false,
-      "en": {
-        "title": "[#VCRSTORY🌈Day6] Adding more menus to Cafe de Cass 🎶 [Nijibuka°nufu/Millipro]"
-      }
-    },
-    {
-      "id": "hIa1WSGTTHE",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【歌枠】飲む前に歌う！！【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/hIa1WSGTTHE/hqdefault.jpg",
-      "publishedAt": "2026-12-18T14:59:05Z",
-      "live": false,
-      "en": {
-        "title": "[Song frame] Sing before drinking! ! [Rako Otonose/MilliPro]"
-      }
-    },
-    {
-      "id": "9s6Lh06dD6Q",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【#VCRSTORY】今日はどんな出会いがあるのかな？【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/9s6Lh06dD6Q/hqdefault.jpg",
-      "publishedAt": "2026-12-18T12:19:42Z",
-      "live": false,
-      "en": {
-        "title": "[#VCRSTORY] What kind of encounter will we have today? [Mahoro Kano/MilliPro]"
-      }
     }
   ],
   "live": [
     {
-      "id": "S4masoplTY0",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 TEAMFIGHT TACTICS 】#FAST8 DAY3！本番⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/S4masoplTY0/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-20T08:40:14Z",
-      "status": "live"
-    },
-    {
-      "id": "C5WXwrcgeXk",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 08】出張用の車探すぞ～！！！！【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/C5WXwrcgeXk/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-20T09:00:53Z",
-      "status": "live"
-    },
-    {
-      "id": "GOvm2sFV-_Q",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "title": "【歌枠】リクエストタイム多めかも？【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/GOvm2sFV-_Q/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-20T12:48:07Z",
+      "id": "OMGIUiUKL2Q",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "title": "【朝活】ねおき参加型麻雀┊︎#音ノ乃のの #ののん家",
+      "thumb": "https://i.ytimg.com/vi/OMGIUiUKL2Q/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-20T19:33:11Z",
       "status": "live"
     }
   ]
