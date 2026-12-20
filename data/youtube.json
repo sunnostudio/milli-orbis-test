@@ -1,41 +1,41 @@
 {
-  "updatedAt": "2026-12-19T21:49:28.422Z",
+  "updatedAt": "2026-12-20T12:59:31.417Z",
   "streams": [
     {
-      "id": "gYSFtNozhwA",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "title": "【雑談】今週もお疲れ様！チルゲーをしながらおしゃべりしよう【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/gYSFtNozhwA/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-19T13:01:05Z",
-      "status": "live",
-      "en": {
-        "title": "[Chat] Thank you for your hard work this week! Let's talk while playing chill games [Mahoro Kano/MilliPro]"
-      }
+      "id": "S4masoplTY0",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 TEAMFIGHT TACTICS 】#FAST8 DAY3！本番⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/S4masoplTY0/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-20T08:40:14Z",
+      "status": "live"
     },
     {
-      "id": "_6RgT3HKMdM",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "title": "【歌枠】20万人耐久！！いくぞおおおおおおおお！！！！！【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/_6RgT3HKMdM/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-20T03:00:00Z",
-      "status": "upcoming",
-      "en": {
-        "title": "[Song frame] 200,000 people endurance! ! Let's go ooooooooooooo! ! ! ! ! [Aoi Kairin/MilliPro]"
-      }
+      "id": "C5WXwrcgeXk",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【VCR STORY┆DAY 08】出張用の車探すぞ～！！！！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/C5WXwrcgeXk/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-20T09:00:53Z",
+      "status": "live"
     },
     {
-      "id": "E38uFzycMo8",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "title": "〖 30万人耐久歌枠 〗重大告知アリ‼絶対に迎えるぞ‼〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/E38uFzycMo8/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-20T10:00:00Z",
-      "status": "upcoming",
-      "en": {
-        "title": "[300,000 people endurance singing quota] Important announcement!! I will definitely welcome you! 〖 Nemugumo Tsukuri / MilliPro 〗"
-      }
+      "id": "GOvm2sFV-_Q",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "title": "【歌枠】リクエストタイム多めかも？【音ノ瀬らこ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/GOvm2sFV-_Q/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-20T12:48:07Z",
+      "status": "live"
+    },
+    {
+      "id": "QIhp9qmtVtY",
+      "memberId": "pukaama",
+      "member": "ぷかあまぱーく",
+      "title": "【公開収録】UNIと髪型を入れ替える!?",
+      "thumb": "https://i.ytimg.com/vi/QIhp9qmtVtY/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-21T10:00:00Z",
+      "status": "upcoming"
     },
     {
       "id": "mZl7QBu4ZlM",
@@ -136,6 +136,142 @@
   ],
   "videos": [
     {
+      "id": "QIhp9qmtVtY",
+      "memberId": "pukaama",
+      "member": "ぷかあまぱーく",
+      "channelTitle": "ぷかあまぱーく",
+      "title": "【公開収録】UNIと髪型を入れ替える!?",
+      "thumb": "https://i.ytimg.com/vi/QIhp9qmtVtY/hqdefault.jpg?v=6b27cf3f",
+      "publishedAt": "2026-12-20T12:51:09Z",
+      "live": false
+    },
+    {
+      "id": "GOvm2sFV-_Q",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "【歌枠】リクエストタイム多めかも？【音ノ瀬らこ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/GOvm2sFV-_Q/hqdefault.jpg?v=6b27cd47",
+      "publishedAt": "2026-12-20T12:48:07Z",
+      "live": false
+    },
+    {
+      "id": "E38uFzycMo8",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 30万人耐久歌枠 〗重大告知アリ‼絶対に迎えるぞ‼〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/E38uFzycMo8/hqdefault.jpg",
+      "publishedAt": "2026-12-20T12:35:53Z",
+      "live": false,
+      "en": {
+        "title": "[300,000 people endurance singing quota] Important announcement!! I will definitely welcome you! 〖 Nemugumo Tsukuri / MilliPro 〗"
+      }
+    },
+    {
+      "id": "wdBdOYzfhs8",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【クリスマス🎄】VTuberが3Dでオリジナルケーキを作ったら個性爆発してヤバイｗｗｗ",
+      "thumb": "https://i.ytimg.com/vi/wdBdOYzfhs8/hqdefault.jpg",
+      "publishedAt": "2026-12-20T10:00:07Z",
+      "live": false
+    },
+    {
+      "id": "WcRbYtnuMao",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "【令和平成】最強ボカロメドレー！【眠雲ツクリ/ミリプロ】#歌ってみた #VTuber  #ボカロ",
+      "thumb": "https://i.ytimg.com/vi/WcRbYtnuMao/hqdefault.jpg",
+      "publishedAt": "2026-12-20T09:03:53Z",
+      "live": false
+    },
+    {
+      "id": "p-Dq-jKbH9M",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【20万人記念🎉】Mile Stone 歌ってみた！！！【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/p-Dq-jKbH9M/hqdefault.jpg",
+      "publishedAt": "2026-12-20T09:01:38Z",
+      "live": false
+    },
+    {
+      "id": "C5WXwrcgeXk",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 08】出張用の車探すぞ～！！！！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/C5WXwrcgeXk/hqdefault.jpg?v=6b273c6a",
+      "publishedAt": "2026-12-20T09:00:53Z",
+      "live": false
+    },
+    {
+      "id": "N7_1n10Y_Iw",
+      "memberId": "mayoi",
+      "member": "旋風マヨイ",
+      "channelTitle": "旋風マヨイ / TsumujiMayoi",
+      "title": "【MIX前後比較】ブリキノダンス歌ってみた【旋風マヨイ/ミリプロ】#歌ってみた",
+      "thumb": "https://i.ytimg.com/vi/N7_1n10Y_Iw/hqdefault.jpg",
+      "publishedAt": "2026-12-20T09:00:31Z",
+      "live": false
+    },
+    {
+      "id": "mewO6IdFcRM",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "見えない攻撃を防げ！ドキドキのリズム対決！【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/mewO6IdFcRM/hqdefault.jpg",
+      "publishedAt": "2026-12-20T09:00:18Z",
+      "live": false
+    },
+    {
+      "id": "MpRPOH2TYKM",
+      "memberId": "koma",
+      "member": "小廻こま",
+      "channelTitle": "小廻こま / Komawari Koma",
+      "title": "【ボカロ厨集合】難読漢字メドレー歌ってみた！【小廻こま/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/MpRPOH2TYKM/hqdefault.jpg",
+      "publishedAt": "2026-12-20T09:00:01Z",
+      "live": false
+    },
+    {
+      "id": "S4masoplTY0",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 TEAMFIGHT TACTICS 】#FAST8 DAY3！本番⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/S4masoplTY0/hqdefault.jpg?v=6b24d8c6",
+      "publishedAt": "2026-12-20T08:40:14Z",
+      "live": false
+    },
+    {
+      "id": "bMEaLJ0i8Ck",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 #8 VCRSTORY 】撃ち合いがんばる！！！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/bMEaLJ0i8Ck/hqdefault.jpg?v=6b27676e",
+      "publishedAt": "2026-12-20T05:28:12Z",
+      "live": false
+    },
+    {
+      "id": "gYSFtNozhwA",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "【雑談】今週もお疲れ様！チルゲーをしながらおしゃべりしよう【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/gYSFtNozhwA/hqdefault.jpg",
+      "publishedAt": "2026-12-19T22:17:10Z",
+      "live": true,
+      "en": {
+        "title": "[Chat] Thank you for your hard work this week! Let's talk while playing chill games [Mahoro Kano/MilliPro]"
+      }
+    },
+    {
       "id": "fLHCIZ_x3No",
       "memberId": "yura",
       "member": "ゆらぎゆら",
@@ -195,32 +331,6 @@
       "live": false,
       "en": {
         "title": "〖 Horror Research Style Fear Diagnosis 〗Be proud of yourself〖 Sleepy Cloud Tsukuri / Millipro〗"
-      }
-    },
-    {
-      "id": "gYSFtNozhwA",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【雑談】今週もお疲れ様！チルゲーをしながらおしゃべりしよう【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/gYSFtNozhwA/hqdefault.jpg?v=6b262f11",
-      "publishedAt": "2026-12-19T13:01:05Z",
-      "live": true,
-      "en": {
-        "title": "[Chat] Thank you for your hard work this week! Let's talk while playing chill games [Mahoro Kano/MilliPro]"
-      }
-    },
-    {
-      "id": "E38uFzycMo8",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "〖 30万人耐久歌枠 〗重大告知アリ‼絶対に迎えるぞ‼〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/E38uFzycMo8/hqdefault.jpg?v=6b265ebe",
-      "publishedAt": "2026-12-19T10:38:52Z",
-      "live": false,
-      "en": {
-        "title": "[300,000 people endurance singing quota] Important announcement!! I will definitely welcome you! 〖 Nemugumo Tsukuri / MilliPro 〗"
       }
     },
     {
@@ -328,32 +438,6 @@
       }
     },
     {
-      "id": "s0JyxcbdOts",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 #6 VCRSTORY 】パラゴンを買うの巻！！！！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/s0JyxcbdOts/hqdefault.jpg",
-      "publishedAt": "2026-12-18T18:14:21Z",
-      "live": false,
-      "en": {
-        "title": "[#6 VCRSTORY] Buying Paragon! ! ! ! ⟡.· [Rei Yugiri/MilliPro]"
-      }
-    },
-    {
-      "id": "_6RgT3HKMdM",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【歌枠】20万人耐久！！いくぞおおおおおおおお！！！！！【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/_6RgT3HKMdM/hqdefault.jpg?v=6b257050",
-      "publishedAt": "2026-12-18T17:41:32Z",
-      "live": false,
-      "en": {
-        "title": "[Song frame] 200,000 people endurance! ! Let's go ooooooooooooo! ! ! ! ! [Aoi Kairin/MilliPro]"
-      }
-    },
-    {
       "id": "C9KaVExwqAQ",
       "memberId": "konomi",
       "member": "甘狼このみ",
@@ -393,32 +477,6 @@
       }
     },
     {
-      "id": "GOvm2sFV-_Q",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【歌枠】飲む前に歌う！！【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/GOvm2sFV-_Q/hqdefault.jpg?v=6b2548ff",
-      "publishedAt": "2026-12-18T14:53:51Z",
-      "live": false,
-      "en": {
-        "title": "[Song frame] Sing before drinking! ! [Rako Otonose/MilliPro]"
-      }
-    },
-    {
-      "id": "EcFPTqU2xdU",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 TEAMFIGHT TACTICS 】#FAST8 DAY1！TFTを勉強する⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/EcFPTqU2xdU/hqdefault.jpg",
-      "publishedAt": "2026-12-18T14:38:04Z",
-      "live": false,
-      "en": {
-        "title": "[TEAMFIGHT TACTICS] #FAST8 DAY1! Studying TFT⟡.· [Rei Yugiri/MilliPro]"
-      }
-    },
-    {
       "id": "9s6Lh06dD6Q",
       "memberId": "mahoro",
       "member": "鹿乃まほろ",
@@ -430,111 +488,35 @@
       "en": {
         "title": "[#VCRSTORY] What kind of encounter will we have today? [Mahoro Kano/MilliPro]"
       }
-    },
-    {
-      "id": "oM59lDPtOc4",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【歌枠】告知があるだと！？みんな集合だ～～！！！！【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/oM59lDPtOc4/hqdefault.jpg",
-      "publishedAt": "2026-12-18T11:08:42Z",
-      "live": false,
-      "en": {
-        "title": "[Song frame] There is an announcement! ? Everyone gather! ! ! ! [Aoi Kairin/MilliPro]"
-      }
-    },
-    {
-      "id": "IGkuG2eFmyk",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "アスノヨゾラ哨戒班 arrange ver. / 海琳あおい (cover)",
-      "thumb": "https://i.ytimg.com/vi/IGkuG2eFmyk/hqdefault.jpg",
-      "publishedAt": "2026-12-18T11:00:08Z",
-      "live": false,
-      "en": {
-        "title": "Asunoyozora Patrol Team arrange ver. / Aoi Kairin (cover)"
-      }
-    },
-    {
-      "id": "yNwlvLQeHe0",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【みんなで】デビットビット 歌ってみた【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/yNwlvLQeHe0/hqdefault.jpg",
-      "publishedAt": "2026-12-18T09:00:38Z",
-      "live": false,
-      "en": {
-        "title": "[Everyone] I tried singing David Bit [Mahoro Kano/MilliPro]"
-      }
-    },
-    {
-      "id": "EU1UgQM8LLU",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "【みんなで】ヒバナ歌ってみた🔫【眠雲ツクリミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/EU1UgQM8LLU/hqdefault.jpg",
-      "publishedAt": "2026-12-18T09:00:09Z",
-      "live": false,
-      "en": {
-        "title": "[Everyone] Let's sing Hibana 🔫 [Nemugumo Tsukuri Milli Pro]"
-      }
-    },
-    {
-      "id": "iyuLFxEkO8E",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【アニメ】自由すぎるグリコ #ミリプロ #anime",
-      "thumb": "https://i.ytimg.com/vi/iyuLFxEkO8E/hqdefault.jpg",
-      "publishedAt": "2026-12-18T09:00:07Z",
-      "live": false,
-      "en": {
-        "title": "[Anime] Too free Glico #Miripro #anime"
-      }
-    },
-    {
-      "id": "uCHulTEDMuM",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【ミリプロメンバーで】島のうた #歌ってみた",
-      "thumb": "https://i.ytimg.com/vi/uCHulTEDMuM/hqdefault.jpg",
-      "publishedAt": "2026-12-18T08:30:01Z",
-      "live": false,
-      "en": {
-        "title": "[With Millipro members] I tried singing the island song #"
-      }
-    },
-    {
-      "id": "NaKGTNjKRpE",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 05】今日も全力メカニック‼️【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/NaKGTNjKRpE/hqdefault.jpg",
-      "publishedAt": "2026-12-17T18:42:29Z",
-      "live": false,
-      "en": {
-        "title": "[VCR STORY┆DAY 05] Full power mechanic today too!! ️ [Yuragiyura/MilliPro]"
-      }
     }
   ],
   "live": [
     {
-      "id": "gYSFtNozhwA",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "title": "【雑談】今週もお疲れ様！チルゲーをしながらおしゃべりしよう【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/gYSFtNozhwA/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-19T13:01:05Z",
-      "status": "live",
-      "en": {
-        "title": "[Chat] Thank you for your hard work this week! Let's talk while playing chill games [Mahoro Kano/MilliPro]"
-      }
+      "id": "S4masoplTY0",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 TEAMFIGHT TACTICS 】#FAST8 DAY3！本番⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/S4masoplTY0/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-20T08:40:14Z",
+      "status": "live"
+    },
+    {
+      "id": "C5WXwrcgeXk",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【VCR STORY┆DAY 08】出張用の車探すぞ～！！！！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/C5WXwrcgeXk/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-20T09:00:53Z",
+      "status": "live"
+    },
+    {
+      "id": "GOvm2sFV-_Q",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "title": "【歌枠】リクエストタイム多めかも？【音ノ瀬らこ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/GOvm2sFV-_Q/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-20T12:48:07Z",
+      "status": "live"
     }
   ]
 }

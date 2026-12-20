@@ -1,12 +1,57 @@
 /* 自動生成: node scripts/fetch-album-arts.js（変更しないでください） */
 window.SONG_MASTER = {
-  "generatedAt": "2026-12-19",
+  "generatedAt": "2026-12-20",
   "songs": {
     "123": {
       "title": "1・2・3",
       "artist": "After the Rain, そらる & まふまふ",
       "album": "1・2・3 - Single",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/27/62/1e/27621e1a-7525-616a-d21b-e4bc0e09a6ff/jacket_SRXX03336B00Z_550.jpg/600x600bb.jpg"
+    },
+    "初めての恋が終わる時ryo-.": {
+      "title": "初めての恋が終わる時",
+      "artist": "supercell & 初音ミク",
+      "album": "初音ミク「マジカルミライ 2024」OFFICIAL ALBUM",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/60/ba/8160ba24-21cb-6676-e4e8-ea2ab725ee01/4511820-60313.jpg/600x600bb.jpg",
+      "en": {
+        "title": "When your first love ends"
+      }
+    },
+    "アスノヨゾラ哨戒班arrangever.": {
+      "title": "アスノヨゾラ哨戒班",
+      "artist": "ゆある",
+      "album": "アスノヨゾラ哨戒班 - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0b/c1/ff/0bc1ffbd-fa1a-f1c5-d584-374c0a2049ed/PCSP_03081.jpg/600x600bb.jpg",
+      "en": {
+        "title": "Asuno Yozora Patrol Team"
+      }
+    },
+    "スピカ": {
+      "title": "スピカ",
+      "artist": "ロクデナシ",
+      "album": "スピカ - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7c/31/04/7c310455-24ed-6750-359f-890332ecfbdb/VEATP-41440.jpg/600x600bb.jpg",
+      "en": {
+        "title": "Spica"
+      }
+    },
+    "恥ずかしいか青春は": {
+      "title": "恥ずかしいか青春は",
+      "artist": "緑黄色社会",
+      "album": "恥ずかしいか青春は - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/90/69/7a906962-bfef-8554-35ad-7f332f2168d7/4547366692822.jpg/600x600bb.jpg",
+      "en": {
+        "title": "Is your youth embarrassing?"
+      }
+    },
+    "メランコリキッチン": {
+      "title": "メランコリーキッチン",
+      "artist": "米津玄師",
+      "album": "YANKEE",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9d/1e/4d/9d1e4da0-f56e-5375-a780-7dd04f06479b/00600406441225.rgb.jpg/600x600bb.jpg",
+      "en": {
+        "title": "melancholy kitchen"
+      }
     },
     "キミに100パセント": {
       "title": "キミに100パーセント",
@@ -199,9 +244,9 @@ window.SONG_MASTER = {
     },
     "surges＆": {
       "title": "Surges",
-      "artist": "m",
+      "artist": "Orangestar",
       "album": "Surges - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/8d/1b/d38d1baf-7312-ee15-f952-8fc668c7a9a3/4562424562909.jpg/600x600bb.jpg"
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f8/93/65/f8936589-9412-28c5-bba5-5de355fe34b7/859757272648_cover.jpg/600x600bb.jpg"
     },
     "helpme,erinnnnnn!!": {
       "title": "Help me, ERINNNNNN!!",
@@ -211,9 +256,9 @@ window.SONG_MASTER = {
     },
     "おもかげ": {
       "title": "おもかげ",
-      "artist": "KG",
-      "album": "Brand New Days",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/65/df/c5/65dfc5d3-8437-3329-c876-08f64f764906/825646279241.jpg/600x600bb.jpg",
+      "artist": "林原めぐみ",
+      "album": "Northern lights - EP",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/5a/09/cc/mzi.pbyoqgta.jpg/600x600bb.jpg",
       "en": {
         "title": "Omokage"
       }
@@ -783,12 +828,12 @@ window.SONG_MASTER = {
       }
     },
     "男の子の目的は何？": {
-      "title": "ツバメ (feat. ミドリーズ)",
-      "artist": "YOASOBI",
-      "album": "ツバメ (feat. ミドリーズ) - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5a/66/8d/5a668da4-c94d-b208-19cd-8bc649f725e2/196292629439.jpg/600x600bb.jpg",
+      "title": "メロリ",
+      "artist": "Hey! Say! JUMP",
+      "album": "S say",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/ca/56/a8ca56fa-2106-4056-1ffa-dc4a0fa0af2e/4517331098560.jpg/600x600bb.jpg",
       "en": {
-        "title": "Swallow (feat. Midleys)"
+        "title": "Melori"
       }
     },
     "1000年生きてる": {
@@ -1233,12 +1278,12 @@ window.SONG_MASTER = {
       }
     },
     "マシャルマキシマイザ": {
-      "title": "マーシャル・マキシマイザー",
-      "artist": "吉乃",
-      "album": "PALETTE5",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a1/92/22/a1922258-5ccd-edba-3fdb-67721181c362/PCSP_03942.jpg/600x600bb.jpg",
+      "title": "マーシャル・マキシマイザー (feat. 可不)",
+      "artist": "柊マグネタイト",
+      "album": "KAF+YOU KAFU COMPILATION ALBUM シンメトリー",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6a/25/39/6a2539f1-882e-9822-3876-14ec354ca6e6/ANTCD-46511.jpg/600x600bb.jpg",
       "en": {
-        "title": "marshall maximizer"
+        "title": "Marshall Maximizer (feat. Kafu)"
       }
     },
     "きゅうくらりん": {
@@ -1331,29 +1376,11 @@ window.SONG_MASTER = {
         "title": "I'm the cutest in the world"
       }
     },
-    "メランコリキッチン": {
-      "title": "メランコリーキッチン",
-      "artist": "米津玄師",
-      "album": "YANKEE",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9d/1e/4d/9d1e4da0-f56e-5375-a780-7dd04f06479b/00600406441225.rgb.jpg/600x600bb.jpg",
-      "en": {
-        "title": "melancholy kitchen"
-      }
-    },
     "slashyama": {
       "title": "slash",
       "artist": "yama",
       "album": "slash - Single",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/e5/75/38e57594-3fb3-b71c-55fd-6aa2e7ce6d7e/4547366615692.jpg/600x600bb.jpg"
-    },
-    "スピカ": {
-      "title": "スピカ",
-      "artist": "ロクデナシ",
-      "album": "スピカ - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7c/31/04/7c310455-24ed-6750-359f-890332ecfbdb/VEATP-41440.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Spica"
-      }
     },
     "legendofmermaid": {
       "title": "Legend of Mermaid",
@@ -1368,15 +1395,6 @@ window.SONG_MASTER = {
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/68/f6/5b68f64c-c7d5-e95d-18ac-c13915e44fe7/199999632047.png/600x600bb.jpg",
       "en": {
         "title": "A faint flower"
-      }
-    },
-    "恥ずかしいか青春は": {
-      "title": "恥ずかしいか青春は",
-      "artist": "緑黄色社会",
-      "album": "恥ずかしいか青春は - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/90/69/7a906962-bfef-8554-35ad-7f332f2168d7/4547366692822.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Is your youth embarrassing?"
       }
     },
     "恋するフォチュンクッキ＆あつまる＆ぴこぴこぐらむ＆ほし": {
@@ -1444,15 +1462,6 @@ window.SONG_MASTER = {
       "artist": "HANA",
       "album": "HANA",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/16/2c/5b162ca7-fd06-103b-c8db-344b24fd2a80/4547366806434.jpg/600x600bb.jpg"
-    },
-    "初めての恋が終わる時ryo-.": {
-      "title": "初めての恋が終わる時",
-      "artist": "supercell & 初音ミク",
-      "album": "初音ミク「マジカルミライ 2024」OFFICIAL ALBUM",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/60/ba/8160ba24-21cb-6676-e4e8-ea2ab725ee01/4511820-60313.jpg/600x600bb.jpg",
-      "en": {
-        "title": "When your first love ends"
-      }
     },
     "ドライフラワacoustic.": {
       "title": "ドライフラワー",
@@ -1762,9 +1771,9 @@ window.SONG_MASTER = {
     },
     "キュトなカノジョ": {
       "title": "キュートなカノジョ",
-      "artist": "IZUMI",
-      "album": "PALETTE5",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a1/92/22/a1922258-5ccd-edba-3fdb-67721181c362/PCSP_03942.jpg/600x600bb.jpg",
+      "artist": "春猿火",
+      "album": "CREAM PUFF LIVE 2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0d/24/18/0d241844-7ee4-5192-cd81-ca07eae4607a/ANTCD-46565.jpg/600x600bb.jpg",
       "en": {
         "title": "cute girlfriend"
       }
@@ -1824,13 +1833,10 @@ window.SONG_MASTER = {
       }
     },
     "嘘つきは恋のはじまりarrangever.40mp": {
-      "title": "バンド",
-      "artist": "back number",
-      "album": "もしも生まれ変わったならそっとこんな声になって",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/23/a7/1023a79c-dc39-dd88-2d4e-6e259455b76f/24UMGIM90423.rgb.jpg/600x600bb.jpg",
-      "en": {
-        "title": "band"
-      }
+      "title": "Sharon",
+      "artist": "Official髭男dism",
+      "album": "Rejoice",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/35/b0/5e35b0e7-4c59-d77b-5856-5edc4413adae/PCCA_06304_A.jpg/600x600bb.jpg"
     },
     "会いたい《想见你想见你想见你》": {
       "title": "输入法记得你",
@@ -1941,12 +1947,12 @@ window.SONG_MASTER = {
       }
     },
     "ハイタ": {
-      "title": "君はロックを聴かない",
+      "title": "マリーゴールド",
       "artist": "あいみょん",
-      "album": "青春のエキサイトメント",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/7b/7c/d87b7cfd-c88c-1003-bc5d-883882043e33/190295747138.jpg/600x600bb.jpg",
+      "album": "マリーゴールド - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/67/34/90/67349087-0609-2be4-4963-fd4682ae8c46/190295600341.jpg/600x600bb.jpg",
       "en": {
-        "title": "you don't listen to rock"
+        "title": "marigold"
       }
     },
     "打上花火": {
@@ -2046,13 +2052,10 @@ window.SONG_MASTER = {
       }
     },
     "アイロニいました": {
-      "title": "ツキミソウ",
-      "artist": "Novelbright",
-      "album": "ツキミソウ - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/39/33/1a/39331a3d-a1e5-f1e8-904e-8be6438e13a3/20UM1IM05202.rgb.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Tsukimiso"
-      }
+      "title": "ランデヴー",
+      "artist": "シャイトープ",
+      "album": "誘拐 / ランデヴー - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5c/a6/7e/5ca67e94-826d-b772-853e-2082a213444b/859759591631_cover.jpg/600x600bb.jpg"
     },
     "サディスティックラブいました": {
       "title": "ロマンティックいか焼き",
@@ -2109,15 +2112,6 @@ window.SONG_MASTER = {
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9d/1e/4d/9d1e4da0-f56e-5375-a780-7dd04f06479b/00600406441225.rgb.jpg/600x600bb.jpg",
       "en": {
         "title": "Donut hole (COVER)"
-      }
-    },
-    "アスノヨゾラ哨戒班arrangever.": {
-      "title": "アスノヨゾラ哨戒班",
-      "artist": "ゆある",
-      "album": "アスノヨゾラ哨戒班 - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0b/c1/ff/0bc1ffbd-fa1a-f1c5-d584-374c0a2049ed/PCSP_03081.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Asuno Yozora Patrol Team"
       }
     },
     "愛言葉iii": {
@@ -2238,12 +2232,12 @@ window.SONG_MASTER = {
       }
     },
     "ヒバナ": {
-      "title": "モニタリング",
-      "artist": "DECO*27 & 初音ミク",
-      "album": "モニタリング - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/76/6c/39766c80-c1b8-6e9a-edea-3ee7423448d6/4511820-60460.jpg/600x600bb.jpg",
+      "title": "ヒバナ",
+      "artist": "相宮零",
+      "album": "相宮零/胃腸薬/柘榴/橘優/NORISTRY/雪見 presents PALETTE2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/99/cb/f9/99cbf9a8-3581-c5ab-03d0-86ebc23783ed/QWCE_00685.jpg/600x600bb.jpg",
       "en": {
-        "title": "monitoring"
+        "title": "Hibana"
       }
     },
     "栞": {
@@ -2335,9 +2329,9 @@ window.SONG_MASTER = {
     },
     "回る空うさぎ": {
       "title": "回る空うさぎ",
-      "artist": "Akuya",
-      "album": "回る空うさぎ - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/de/2a/b5/de2ab533-4774-75ca-c634-278cab2eeeb5/5059741176807_cover.jpg/600x600bb.jpg",
+      "artist": "ダズビー",
+      "album": "Remindful.One - EP",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/71/1f/ae/711fae0d-a9b8-fc0e-2b65-dce01ec90841/21UM1IM58695.rgb.jpg/600x600bb.jpg",
       "en": {
         "title": "spinning sky rabbit"
       }
@@ -2889,10 +2883,10 @@ window.SONG_MASTER = {
       }
     },
     "すぱなチャット": {
-      "title": "Streamer",
-      "artist": "すとぷり",
-      "album": "Streamer - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/23/6c/30/236c30da-7cc3-24bd-d526-0dcf2eccf69a/20UMGIM70644.rgb.jpg/600x600bb.jpg"
+      "title": "SHAMPOO",
+      "artist": "PUNPEE, BIM & Elle Teresa",
+      "album": "Iced Out - EP",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/2f/d4/3f2fd442-0514-722f-1dba-dd0f2403a098/4573268541708_cover.png/600x600bb.jpg"
     },
     "名言": {
       "title": "名言",
@@ -3015,18 +3009,21 @@ window.SONG_MASTER = {
       }
     },
     "お披露目2": {
-      "title": "Butter",
-      "artist": "BTS",
-      "album": "Butter - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d6/fe/92/d6fe9214-3d65-cecf-2290-5e52d5f36279/21UMGIM63543.rgb.jpg/600x600bb.jpg"
+      "title": "ノーダウト",
+      "artist": "Official髭男dism",
+      "album": "ノーダウト - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/96/f6/f996f6a8-565d-9b10-890a-699ad454cd3e/PCCA_70529.jpg/600x600bb.jpg",
+      "en": {
+        "title": "no doubt"
+      }
     },
     "お披露目3": {
-      "title": "アイドル",
-      "artist": "YOASOBI",
-      "album": "アイドル - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/17/eb/3a17eb30-eacb-82eb-51df-d1321dbb55bc/197188492205.jpg/600x600bb.jpg",
+      "title": "高嶺の花子さん",
+      "artist": "back number",
+      "album": "アンコール",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f6/4c/e7/f64ce745-cb2a-c64c-2a18-6089665897ac/00602577303777.rgb.jpg/600x600bb.jpg",
       "en": {
-        "title": "idol"
+        "title": "Hanako from Takamine"
       }
     },
     "クリエイタ様ご紹介": {
@@ -3286,9 +3283,9 @@ window.SONG_MASTER = {
     },
     "サマタイムレコド": {
       "title": "サマータイムレコード",
-      "artist": "じん",
-      "album": "MEKAKUCITY M’s 2 ~メカクシティアクターズ・ヴォーカル&サウンド コレクション~",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/67/dc/c1/67dcc184-6816-e260-c391-220746774b46/JK_MekakucityMs2_FIX_JK_1.jpg/600x600bb.jpg",
+      "artist": "莉犬",
+      "album": "サマータイムレコード - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/88/8f/3d/888f3d94-27ae-3e80-ab6b-a2110a6b09a9/22UMGIM95865.rgb.jpg/600x600bb.jpg",
       "en": {
         "title": "summer time record"
       }

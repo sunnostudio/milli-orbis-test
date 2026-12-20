@@ -1,11 +1,19 @@
 /* 自動生成: node scripts/fetch-karaoke.js（変更しないでください） */
 window.KARAOKE = [
   {
+    "id": "GOvm2sFV-_Q",
+    "memberId": "raco",
+    "publishedAt": "2026-12-20",
+    "title": "【歌枠】リクエストタイム多めかも？【音ノ瀬らこ/ミリプロ】",
+    "duration": 0,
+    "songs": []
+  },
+  {
     "id": "E38uFzycMo8",
     "memberId": "tsukuri",
     "publishedAt": "2026-12-19",
     "title": "〖 30万人耐久歌枠 〗重大告知アリ‼絶対に迎えるぞ‼〖 眠雲ツクリ / ミリプロ 〗",
-    "duration": 0,
+    "duration": 8511,
     "songs": [],
     "en": {
       "title": "[300,000 people endurance singing quota] Important announcement!! I will definitely welcome you! 〖 Nemugumo Tsukuri / MilliPro 〗"
