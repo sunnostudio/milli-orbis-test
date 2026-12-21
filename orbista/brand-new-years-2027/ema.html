@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fffaf0">
   <title>絵馬 | ミリ神社 | ORBISTA Brand New Years 2027</title>
-  <meta name="description" content="願いを書いて、一枚の絵馬に。ミリ神社の絵馬ジェネレーター。願い事とニックネームから、オリジナルの絵馬画像を作成できます。">
+  <meta name="description" content="願いを書いて、一枚の絵馬に。ミリ神社の絵馬ジェネレーター。願い事とニックネームからオリジナルの絵馬画像を作成でき、希望すれば「みんなの絵馬」に飾ることもできます。">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Milli Orbis">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="絵馬 | ミリ神社 | ORBISTA Brand New Years 2027">
-  <meta property="og:description" content="願いを書いて、一枚の絵馬に。ミリ神社の絵馬ジェネレーター。">
+  <meta property="og:description" content="願いを書いて、一枚の絵馬に。ミリ神社の絵馬ジェネレーター。作成した絵馬を「みんなの絵馬」に飾ることもできます。">
   <meta property="og:url" content="https://milli-orbis-portal.pages.dev/orbista/brand-new-years-2027/ema">
   <meta property="og:image" content="https://milli-orbis-portal.pages.dev/orbista/brand-new-years-2027/assets/shrine/ogp-1200x630.jpg">
   <meta property="og:image:width" content="1200">
@@ -19,7 +19,7 @@
   <meta property="og:image:alt" content="昼のミリ神社とBrand New Years 2027のロゴ">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="絵馬 | ミリ神社 | ORBISTA Brand New Years 2027">
-  <meta name="twitter:description" content="願いを書いて、一枚の絵馬に。ミリ神社の絵馬ジェネレーター。">
+  <meta name="twitter:description" content="願いを書いて、一枚の絵馬に。ミリ神社の絵馬ジェネレーター。作成した絵馬を「みんなの絵馬」に飾ることもできます。">
   <meta name="twitter:image" content="https://milli-orbis-portal.pages.dev/orbista/brand-new-years-2027/assets/shrine/ogp-1200x630.jpg">
   <meta name="twitter:image:alt" content="昼のミリ神社とBrand New Years 2027のロゴ">
   <link rel="canonical" href="https://milli-orbis-portal.pages.dev/orbista/brand-new-years-2027/ema">
@@ -48,7 +48,7 @@
       </div>
       <p class="page-head__lead">
         願いを書いて、一枚の絵馬に。<br>
-        書いた願いは、この端末の中だけで絵馬になります。
+        画像として保存したり、希望すれば「みんなの絵馬」に飾ったりできます。
       </p>
       <div class="page-head__rule" aria-hidden="true"><span></span><i>✦</i><span></span></div>
     </header>
@@ -109,6 +109,30 @@
           </div>
 
           <p class="ema-status" id="emaStatus" role="status" aria-live="polite"></p>
+
+          <section class="ema-publish" aria-labelledby="emaPublishTitle">
+            <div class="ema-publish__head">
+              <span class="ema-publish__step">02 — 飾る</span>
+              <span class="ema-publish__optional">任意</span>
+            </div>
+            <h3 class="ema-publish__title" id="emaPublishTitle">みんなの絵馬に飾る</h3>
+            <p class="ema-publish__copy">
+              書いた絵馬を、サイト内の「みんなの絵馬」に飾れます。飾る場合は、願い事・ニックネーム・飾り・日付が公開データとして保存されます（画像は保存しません）。
+            </p>
+            <label class="ema-consent">
+              <input type="checkbox" id="emaConsent">
+              <span>上記を理解し、みんなの絵馬に飾ることに同意します。本名や連絡先など、個人情報は書かないでください。</span>
+            </label>
+            <button class="ema-button ema-button--publish" id="emaPublishBtn" type="button">
+              <span class="ema-button__icon" aria-hidden="true">✦</span>
+              <span class="ema-button__label">みんなの絵馬に飾る</span>
+            </button>
+            <p class="ema-publish__status" id="emaPublishStatus" role="status" aria-live="polite"></p>
+            <p class="ema-publish__limit">同じ端末からは30秒に1枚、1日3枚まで。受付は2027年1月31日までを予定しています。</p>
+            <div class="ema-trap" aria-hidden="true">
+              <label>この欄には入力しないでください <input type="text" id="emaTrap" tabindex="-1" autocomplete="off"></label>
+            </div>
+          </section>
         </form>
       </div>
 
@@ -124,14 +148,37 @@
       </div>
     </section>
 
+    <section class="ema-gallery" id="ema-gallery" aria-labelledby="ema-gallery-title">
+      <div class="ema-gallery__head">
+        <p class="ema-gallery__kicker">MINNA NO EMA</p>
+        <h2 class="ema-gallery__title" id="ema-gallery-title">みんなの絵馬</h2>
+        <p class="ema-gallery__lead">
+          ミリ神社に飾られた、みんなの願い。<br>
+          絵馬をタップすると大きく表示し、画像として保存できます。
+        </p>
+      </div>
+      <p class="ema-gallery__status" id="emaGalleryStatus" role="status" aria-live="polite"></p>
+      <ul class="ema-gallery__grid" id="emaGalleryGrid" aria-label="みんなの絵馬の一覧"></ul>
+      <div class="ema-gallery__more" id="emaGalleryMoreRow" hidden>
+        <button class="ema-gallery__more-btn" id="emaGalleryMore" type="button">もっと見る</button>
+      </div>
+      <button class="ema-gallery__retry" id="emaGalleryRetry" type="button" hidden>再読み込み</button>
+      <p class="ema-gallery__note">
+        掲載中の絵馬に問題がある場合は、各絵馬の「通報・削除依頼」からご連絡ください。運営の判断で予告なく削除することがあります。
+      </p>
+    </section>
+
     <section class="notes" aria-labelledby="notes-title">
       <h2 id="notes-title">絵馬について</h2>
       <ul>
-        <li>入力内容はブラウザー内だけで処理され、サーバーには送信・保存されません。</li>
+        <li>入力内容はブラウザー内で処理され、通常はサーバーに送信・保存されません。</li>
+        <li>「みんなの絵馬に飾る」に同意して飾った場合のみ、願い事・ニックネーム・飾り・日付が公開データとして保存されます（画像は保存しません）。</li>
+        <li>みんなの絵馬は任意です。飾った絵馬はどなたでも閲覧でき、運営が不適切と判断した場合は予告なく削除します。削除依頼は各絵馬の「通報・削除依頼」からご連絡ください。</li>
+        <li>みんなの絵馬への掲示は、同じ端末から30秒に1枚、1日3枚までです。受付は2027年1月31日までを予定しています。</li>
         <li>願い事は40文字、ニックネームは12文字までです。本名や連絡先など、個人情報は入力しないでください。</li>
         <li>画像はPNGで保存できます。iPhone・iPadでは保存ボタンから共有シートが開き、写真アプリへ保存できます。PC・Androidではダウンロードされます。</li>
         <li>「Xで投稿」ボタンは投稿文だけを開きます。画像は自動で付きません。先に画像を保存し、Xの投稿画面で画像を添付してください。</li>
-        <li>不適切な表現が含まれる場合、画像の生成・共有をブロックします。すべての表現を検出できるものではありません。</li>
+        <li>不適切な表現が含まれる場合、画像の生成・共有・掲示をブロックします。すべての表現を検出できるものではありません。</li>
         <li>本イベントはファンによる有志制作・運営であり、ミリプロ公式および関係各社とは一切関係ありません。</li>
       </ul>
     </section>
@@ -159,6 +206,24 @@
       <form method="dialog" class="ema-zoom__actions">
         <button class="ema-zoom__close" type="submit">閉じる</button>
       </form>
+    </div>
+  </dialog>
+
+  <dialog class="ema-zoom ema-zoom--gallery" id="emaGalleryDialog" aria-labelledby="emaGalleryDialogTitle">
+    <div class="ema-zoom__inner">
+      <h2 class="sr-only" id="emaGalleryDialogTitle">みんなの絵馬を拡大表示</h2>
+      <img class="ema-zoom__image" id="emaGalleryDialogImage" alt="" width="1200" height="1080" decoding="async">
+      <p class="ema-zoom__caption" id="emaGalleryDialogCaption"></p>
+      <div class="ema-zoom__actions">
+        <button class="ema-zoom__save" id="emaGalleryDialogSave" type="button" disabled>
+          <span aria-hidden="true">↓</span>
+          <span>画像を保存</span>
+        </button>
+        <form method="dialog">
+          <button class="ema-zoom__close" type="submit">閉じる</button>
+        </form>
+      </div>
+      <p class="ema-zoom__status" id="emaGalleryDialogStatus" role="status" aria-live="polite"></p>
     </div>
   </dialog>
 

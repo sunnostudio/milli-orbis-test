@@ -532,9 +532,13 @@
   function renderPageForm(root, preset) {
     if (!root) return;
     var pg = { entry: "service", target: "orbis", kind: "other" };
-    var hasEntrySrc = false, hasTargetSrc = false;
+    var hasEntrySrc = false, hasTargetSrc = false, urlKind = null, prefillBody = null;
     try {
       var q = new URLSearchParams(location.search);
+      var qk = q.get("kind");
+      if (validKind(qk)) urlKind = qk;
+      var qb = q.get("body");
+      if (qb) prefillBody = trimStr(qb, 2000);
       if (q.get("entry") === "service" || q.get("entry") === "millidex") { pg.entry = q.get("entry"); hasEntrySrc = true; }
       var qt = q.get("target");
       if (qt === "map" || qt === "goods") { pg.entry = "millidex"; pg.target = qt; hasEntrySrc = true; hasTargetSrc = true; }
@@ -557,6 +561,7 @@
       }
       if (pg.entry === "service" && (pg.target === "map" || pg.target === "goods")) pg.target = "orbis";
       if (pg.entry === "millidex" && pg.target !== "map" && pg.target !== "goods") pg.target = "map";
+      if (urlKind && pg.entry === "service") pg.kind = urlKind;
     } catch (e) {}
     function persistPageDraft() {
       try {
@@ -659,6 +664,13 @@
         + '<p class="acct-msg" data-pg-msg></p>'
         + '<button type="button" class="btn" data-pg-send style="width:100%;justify-content:center">送信する</button>';
       restore(mergeKeep(keep));
+      if (prefillBody) {
+        var bodyField = root.querySelector('[data-f="body"]');
+        if (bodyField) {
+          bodyField.value = prefillBody;
+          prefillBody = null;
+        }
+      }
       root.querySelectorAll("[data-pg-entry]").forEach(function (b) {
         b.addEventListener("click", function () {
           pg.entry = b.getAttribute("data-pg-entry");

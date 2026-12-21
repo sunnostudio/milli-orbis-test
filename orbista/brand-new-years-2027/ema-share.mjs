@@ -13,7 +13,7 @@ export function isIOSDevice() {
 }
 
 export function emaFilename(dateKey) {
-  const safe = String(dateKey || "2027-01-01").replace(/[^0-9-]+/g, "-");
+  const safe = String(dateKey || "2027-01-01").replace(/[^0-9A-Za-z-]+/g, "-");
   return `milli-ema-${safe}.png`;
 }
 

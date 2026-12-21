@@ -21,6 +21,12 @@ import {
   isIOSDevice,
   openEmaX
 } from "./ema-share.mjs";
+import {
+  clampChars,
+  countChars,
+  isEmaBlocked
+} from "./ema-filter.mjs";
+import { initEmaGallery } from "./ema-gallery.mjs";
 
 const WISH_MAX = 40;
 const NAME_MAX = 12;
@@ -34,9 +40,6 @@ const EMA_FONT_LOADS = [
   '500 16px "Noto Sans JP"',
   '600 16px "Noto Sans JP"'
 ];
-
-const NG_JP = /死ね|殺す|殺害|消えろ|レイプ|セックス|ヌード|痴漢|オナニー|援助交際|売春|暴力|脅迫|爆破|放火|テロ|差別|障害者/;
-const NG_EN = /\b(kill|rape|sex|nude|terror|bomb)\b/i;
 
 const canvas = document.querySelector("#emaCanvas");
 const form = document.querySelector("#emaForm");
@@ -54,6 +57,12 @@ const actionsHintText = document.querySelector("#emaActionsHintText");
 const zoomOpenButton = document.querySelector("#emaZoomOpen");
 const zoomDialog = document.querySelector("#emaZoomDialog");
 const zoomImage = document.querySelector("#emaZoomImage");
+const galleryDialog = document.querySelector("#emaGalleryDialog");
+const galleryDialogImage = document.querySelector("#emaGalleryDialogImage");
+const galleryDialogCaption = document.querySelector("#emaGalleryDialogCaption");
+const galleryDialogStatus = document.querySelector("#emaGalleryDialogStatus");
+const galleryDialogSave = document.querySelector("#emaGalleryDialogSave");
+const galleryCanvas = document.createElement("canvas");
 const iosDevice = isIOSDevice();
 
 const state = {
@@ -70,6 +79,9 @@ let blobCache = { key: "", blob: null, promise: null };
 let renderQueued = false;
 let fontLoadTimer = 0;
 let statusTimer = 0;
+let galleryControls = null;
+let galleryView = null;
+let galleryOpenToken = 0;
 
 function loadEmaFonts(text = "") {
   if (!document.fonts || typeof document.fonts.load !== "function") {
@@ -91,25 +103,6 @@ function requestFontLoad(text) {
   fontLoadTimer = window.setTimeout(() => {
     loadEmaFonts(text);
   }, 220);
-}
-
-function clampChars(value, max) {
-  const chars = [...String(value ?? "")];
-  return chars.length > max ? chars.slice(0, max).join("") : chars.join("");
-}
-
-function countChars(value) {
-  return [...String(value ?? "")].length;
-}
-
-function normalizeForNg(value) {
-  return String(value ?? "").normalize("NFKC").toLowerCase();
-}
-
-function isBlocked(value) {
-  const normalized = normalizeForNg(value);
-  const compact = normalized.replace(/[\s\u3000]+/g, "");
-  return NG_JP.test(compact) || NG_EN.test(normalized);
 }
 
 function dateKey() {
@@ -190,6 +183,118 @@ function setStatus(message) {
   }
 }
 
+function setGalleryDialogStatus(message = "") {
+  if (galleryDialogStatus) galleryDialogStatus.textContent = message;
+}
+
+function releaseGalleryView() {
+  if (galleryView?.url) URL.revokeObjectURL(galleryView.url);
+  galleryView = null;
+  galleryOpenToken += 1;
+  if (galleryDialogImage) {
+    galleryDialogImage.removeAttribute("src");
+    delete galleryDialogImage.dataset.url;
+  }
+  if (galleryDialogCaption) galleryDialogCaption.textContent = "";
+  if (galleryDialogSave) galleryDialogSave.disabled = true;
+  setGalleryDialogStatus();
+}
+
+function closeGalleryDialog() {
+  if (!galleryDialog) return;
+  if (typeof galleryDialog.close === "function") {
+    galleryDialog.close();
+  } else {
+    galleryDialog.removeAttribute("open");
+  }
+}
+
+async function openGalleryEntry(entry) {
+  if (!galleryDialog || !galleryDialogImage || !entry) return;
+
+  const token = ++galleryOpenToken;
+  if (galleryView?.url) URL.revokeObjectURL(galleryView.url);
+  galleryView = null;
+  if (galleryDialogSave) galleryDialogSave.disabled = true;
+  setGalleryDialogStatus("絵馬を準備しています…");
+
+  try {
+    await loadEmaFonts(`${entry.wish}${entry.nickname}`);
+    if (!state.logo) state.logo = await loadEmaLogo();
+    if (token !== galleryOpenToken) return;
+
+    const dateLabel = formatEmaDate(new Date(entry.createdAt));
+    renderEma(galleryCanvas, {
+      wish: entry.wish,
+      nickname: entry.nickname,
+      talentId: entry.talentId,
+      date: dateLabel,
+      logo: state.logo,
+      blocked: false
+    });
+    const blob = await canvasToPngBlob(galleryCanvas);
+    if (token !== galleryOpenToken) return;
+
+    const url = URL.createObjectURL(blob);
+    const idText = `No. ${entry.id.slice(-6)}`;
+    const namePart = entry.nickname ? `、ニックネーム「${entry.nickname}」` : "";
+    galleryDialogImage.src = url;
+    galleryDialogImage.dataset.url = url;
+    galleryDialogImage.alt = `願い事「${entry.wish}」${namePart}の絵馬`;
+    if (galleryDialogCaption) {
+      galleryDialogCaption.textContent = `${idText} — ${entry.nickname || "名無し"}`;
+    }
+    galleryView = {
+      entry,
+      blob,
+      url,
+      filename: emaFilename(`${dateLabel}-${entry.id.slice(-6)}`)
+    };
+    if (galleryDialogSave) galleryDialogSave.disabled = false;
+    setGalleryDialogStatus();
+
+    if (typeof galleryDialog.showModal === "function") {
+      if (!galleryDialog.open) galleryDialog.showModal();
+    } else {
+      galleryDialog.setAttribute("open", "");
+    }
+  } catch (error) {
+    if (token !== galleryOpenToken) return;
+    console.warn("みんなの絵馬を表示できませんでした。", error);
+    setStatus("みんなの絵馬を表示できませんでした。時間をおいて、もう一度お試しください。");
+    setGalleryDialogStatus("絵馬を表示できませんでした。時間をおいて、もう一度お試しください。");
+  }
+}
+
+function saveGalleryImage() {
+  if (!galleryView?.blob) return;
+  const view = galleryView;
+  galleryDialogSave.disabled = true;
+  setGalleryDialogStatus("画像を準備しています…");
+
+  deliverEmaImage(view.blob, view.filename, {
+    title: "ミリ神社の絵馬",
+    text: "ミリ神社の絵馬"
+  }).then((result) => {
+    if (result === "shared") {
+      setGalleryDialogStatus("共有が完了しました。写真アプリへ保存できます。");
+    } else if (result === "cancelled") {
+      setGalleryDialogStatus("共有をキャンセルしました。");
+    } else if (result === "unsupported") {
+      setGalleryDialogStatus("このブラウザーでは共有シートを開けません。Safariでお試しください。");
+    } else if (result === "downloaded") {
+      setGalleryDialogStatus("画像をダウンロードしました。");
+    } else {
+      setGalleryDialogStatus("画像を保存できませんでした。もう一度お試しください。");
+    }
+  }).catch((error) => {
+    console.error(error);
+    setGalleryDialogStatus("画像を保存できませんでした。もう一度お試しください。");
+  }).finally(() => {
+    if (galleryView === view && galleryDialogSave) galleryDialogSave.disabled = false;
+  });
+}
+
 function openZoom() {
   if (!zoomDialog || !zoomImage) return;
   try {
@@ -215,7 +320,7 @@ function closeZoom() {
 }
 
 function render() {
-  state.blocked = isBlocked(state.wish) || isBlocked(state.nickname);
+  state.blocked = isEmaBlocked(state.wish) || isEmaBlocked(state.nickname);
   renderEma(canvas, {
     wish: state.wish,
     nickname: state.nickname,
@@ -227,12 +332,21 @@ function render() {
   updateCanvasLabel();
   updateActions();
   invalidateBlob();
+  galleryControls?.syncPublishButton();
 
   if (state.blocked) {
     showError("入力内容に、絵馬へ書けない表現が含まれています。言葉を変えて、もう一度お試しください。");
   } else {
     clearError();
   }
+}
+
+function getDraft() {
+  return {
+    wish: state.wish,
+    nickname: state.nickname,
+    talentId: state.talentId
+  };
 }
 
 function scheduleRender() {
@@ -469,6 +583,13 @@ zoomDialog?.addEventListener("close", () => {
   zoomImage?.removeAttribute("src");
 });
 
+galleryDialog?.addEventListener("click", (event) => {
+  if (event.target === galleryDialog) closeGalleryDialog();
+});
+
+galleryDialog?.addEventListener("close", releaseGalleryView);
+galleryDialogSave?.addEventListener("click", saveGalleryImage);
+
 if (document.fonts?.addEventListener) {
   document.fonts.addEventListener("loadingdone", scheduleRender);
 }
@@ -481,6 +602,11 @@ wishInput.addEventListener("keydown", (event) => {
 });
 
 render();
+
+galleryControls = initEmaGallery({
+  getDraft,
+  onOpenEntry: openGalleryEntry
+});
 
 loadEmaFonts().then(() => scheduleRender());
 

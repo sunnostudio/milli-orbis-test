@@ -105,6 +105,6 @@
 - `target:map` は `sightingsLive` へ公開レコードをpush（送信時にNominatimでジオコーディング、失敗時は県庁所在地フォールバック）。連絡先欄なし
 - `goods/map.html`：`sightings.json`（既存承認分）＋`sightingsLive`（購読・即時反映）をマージ表示。全出力項目をエスケープ（XSS対策）
 - モーダルは `acct-overlay`／`acct-box` 意匠を流用し `scripts/contact.js` 内で生成（各頁HTMLは触らない）
-- 専用ページ `contact.html`：`ContactHub.renderPageForm()` でインライン描画（`?entry=`・`?target=` で初期選択可）。他画面からの導線は未設置
+- 専用ページ `contact.html`：`ContactHub.renderPageForm()` でインライン描画（`?entry=`・`?target=`・`?kind=`・`?body=` で初期選択・本文プリフィル可。`body` は最大2000字）。他画面からの導線は未設置（みんなの絵馬の通報・削除依頼リンクが利用）
 - テスト用直リンク：`?contact=service`／`millidex-map`／`millidex-goods`（`openFromUrl` が自動オープン。UI導線は出さない）
 - 導線：全頁フッター＋全頁ドロワーへ2リンク注入（`script.js boot` から `ContactHub.inject()` 呼び出し）。`goods/map.html` の提供リンク・`goods/archive.html` の追加依頼ボタンは各専用フォームへ直結
