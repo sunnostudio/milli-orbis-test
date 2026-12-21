@@ -1,6 +1,14 @@
 /* 自動生成: node scripts/fetch-karaoke.js（変更しないでください） */
 window.KARAOKE = [
   {
+    "id": "UPW697-HqGw",
+    "memberId": "yura",
+    "publishedAt": "2026-12-21",
+    "title": "【 歌枠 】ちょっと歌ってみるなど【 #ゆらのやすらぎ 】",
+    "duration": 7467,
+    "songs": []
+  },
+  {
     "id": "GOvm2sFV-_Q",
     "memberId": "raco",
     "publishedAt": "2026-12-20",

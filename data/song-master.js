@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-album-arts.js（変更しないでください） */
 window.SONG_MASTER = {
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-21",
   "songs": {
     "123": {
       "title": "1・2・3",
@@ -357,12 +357,12 @@ window.SONG_MASTER = {
       }
     },
     "夏色えがおで1,2,jump!": {
-      "title": "夏色えがおで1,2,Jump!",
-      "artist": "μ's",
-      "album": "μ's Complete BEST BOX Chapter.01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/42/d5/c642d5f1-c39c-fa71-9e82-0687bb89c8bb/4540774907212.png/600x600bb.jpg",
+      "title": "夏色えがおで1,2,Jump! (MAKI Mix)",
+      "artist": "西木野真姫(CV.Pile)",
+      "album": "ラブライブ! Solo Live! Collection from μ's 西木野真姫 TRUE DIVA",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/aa/3a/75aa3a6b-ef2e-0163-b929-4053a8218926/4540774200597.png/600x600bb.jpg",
       "en": {
-        "title": "Summer color picture 1,2,Jump!"
+        "title": "Natsuiro Egaode 1,2,Jump! (MAKI Mix)"
       }
     },
     "カゲロウデイズfeat.": {
@@ -735,12 +735,12 @@ window.SONG_MASTER = {
       }
     },
     "嫌々-halvesshortby": {
-      "title": "ダーリン",
-      "artist": "Mrs. GREEN APPLE",
-      "album": "ダーリン - EP",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/b9/27/7bb92776-1f4a-06c6-e36e-de889f2b8620/25UMGIM01757.rgb.jpg/600x600bb.jpg",
+      "title": "夜に駆ける",
+      "artist": "YOASOBI",
+      "album": "夜に駆ける - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fe/58/79/fe58795c-1628-230a-9ffe-300c04b6627c/194491717186.jpg/600x600bb.jpg",
       "en": {
-        "title": "darling"
+        "title": "run into the night"
       }
     },
     "メルト": {
@@ -1297,9 +1297,9 @@ window.SONG_MASTER = {
     },
     "生きる": {
       "title": "生きる",
-      "artist": "LANA",
+      "artist": "水野あつ",
       "album": "生きる - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/96/fe/3c96fedb-f03b-9192-84e3-d50e5d073a65/ANTCD-A0000021531.jpg/600x600bb.jpg",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/00/38/5f/00385f84-4951-99a1-00d2-3296cd654e79/859757176199_cover.jpg/600x600bb.jpg",
       "en": {
         "title": "live"
       }
@@ -1869,7 +1869,7 @@ window.SONG_MASTER = {
       "title": "执笔江湖",
       "artist": "王富貴",
       "album": "执笔江湖 - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/22/ed/0b/22ed0bd6-9e41-f161-6037-f2ce99b1d45e/4894894710758.jpg/600x600bb.jpg",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ae/14/f0/ae14f0a3-70b4-7467-0912-03cd423fe492/cover.jpg/600x600bb.jpg",
       "en": {
         "title": "Lake Okinawa"
       }
@@ -1947,12 +1947,12 @@ window.SONG_MASTER = {
       }
     },
     "ハイタ": {
-      "title": "マリーゴールド",
+      "title": "君はロックを聴かない",
       "artist": "あいみょん",
-      "album": "マリーゴールド - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/67/34/90/67349087-0609-2be4-4963-fd4682ae8c46/190295600341.jpg/600x600bb.jpg",
+      "album": "青春のエキサイトメント",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/7b/7c/d87b7cfd-c88c-1003-bc5d-883882043e33/190295747138.jpg/600x600bb.jpg",
       "en": {
-        "title": "marigold"
+        "title": "you don't listen to rock"
       }
     },
     "打上花火": {
@@ -2007,12 +2007,12 @@ window.SONG_MASTER = {
       }
     },
     "東京レトロいました": {
-      "title": "灯火",
-      "artist": "Vaundy",
-      "album": "strobo",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/09/89/00/09890002-b2de-3637-39b2-f6c2d34d0e93/197189854859.jpg/600x600bb.jpg",
+      "title": "ベイビー・アイラブユー",
+      "artist": "TEE",
+      "album": "Baby I Love You",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a6/5d/97/a65d97f9-c02a-0702-305c-72e364e84910/00600406136404.rgb.jpg/600x600bb.jpg",
       "en": {
-        "title": "light"
+        "title": "baby i love you"
       }
     },
     "繰り返し一粒いました": {
@@ -2052,10 +2052,13 @@ window.SONG_MASTER = {
       }
     },
     "アイロニいました": {
-      "title": "ランデヴー",
-      "artist": "シャイトープ",
-      "album": "誘拐 / ランデヴー - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5c/a6/7e/5ca67e94-826d-b772-853e-2082a213444b/859759591631_cover.jpg/600x600bb.jpg"
+      "title": "ツキミソウ",
+      "artist": "Novelbright",
+      "album": "ツキミソウ - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/39/33/1a/39331a3d-a1e5-f1e8-904e-8be6438e13a3/20UM1IM05202.rgb.jpg/600x600bb.jpg",
+      "en": {
+        "title": "Tsukimiso"
+      }
     },
     "サディスティックラブいました": {
       "title": "ロマンティックいか焼き",
@@ -2579,8 +2582,11 @@ window.SONG_MASTER = {
     "ジングルベル🔔": {
       "title": "ジングルベル (オルゴール)",
       "artist": "azuqilin",
-      "album": "クリスマスオルゴール ベストセレクト",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/ad/a0/34ada0cf-96a8-4c88-a728-ad1caa515113/4550797542284_cover.jpg/600x600bb.jpg"
+      "album": "12月に聴きたい!クリスマスオルゴール 人気曲",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/29/71/042971b6-f512-68cd-3a99-f182b23889a1/4550797542321_cover.jpg/600x600bb.jpg",
+      "en": {
+        "title": "Jingle Bells (Music Box)"
+      }
     },
     "たばこ": {
       "title": "たばこ",
@@ -2598,13 +2604,10 @@ window.SONG_MASTER = {
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/f9/06/5bf9064c-9e3c-005f-22c8-0ad331a55c84/4547366741339.jpg/600x600bb.jpg"
     },
     "godknows...": {
-      "title": "君がくれた夏",
-      "artist": "家入レオ",
-      "album": "5th Anniversary Best",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/83/3d/f3/833df3eb-081b-fa44-79bf-45b4d9aefa7c/VEATP-34005.jpg/600x600bb.jpg",
-      "en": {
-        "title": "The summer you gave me"
-      }
+      "title": "LOOP",
+      "artist": "SIRUP",
+      "album": "SIRUP EP2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d7/0e/54/d70e54e8-fd86-ecc8-7eb7-106bb130120b/4538182763476_cov.jpg/600x600bb.jpg"
     },
     "気まぐれロマンティック": {
       "title": "気まぐれロマンティック",
@@ -2883,10 +2886,10 @@ window.SONG_MASTER = {
       }
     },
     "すぱなチャット": {
-      "title": "SHAMPOO",
-      "artist": "PUNPEE, BIM & Elle Teresa",
-      "album": "Iced Out - EP",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/2f/d4/3f2fd442-0514-722f-1dba-dd0f2403a098/4573268541708_cover.png/600x600bb.jpg"
+      "title": "Streamer",
+      "artist": "すとぷり",
+      "album": "Streamer - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/23/6c/30/236c30da-7cc3-24bd-d526-0dcf2eccf69a/20UMGIM70644.rgb.jpg/600x600bb.jpg"
     },
     "名言": {
       "title": "名言",
@@ -3009,12 +3012,12 @@ window.SONG_MASTER = {
       }
     },
     "お披露目2": {
-      "title": "ノーダウト",
-      "artist": "Official髭男dism",
-      "album": "ノーダウト - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/96/f6/f996f6a8-565d-9b10-890a-699ad454cd3e/PCCA_70529.jpg/600x600bb.jpg",
+      "title": "虹",
+      "artist": "菅田 将暉",
+      "album": "虹 - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/b0/3e/2eb03e07-08bf-df9e-2815-1b88f8146e79/4547366482928.jpg/600x600bb.jpg",
       "en": {
-        "title": "no doubt"
+        "title": "rainbow"
       }
     },
     "お披露目3": {
