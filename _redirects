@@ -29,7 +29,8 @@
 # お正月イベント（ORBISTA Brand New Years 2027）
 # 12/12〜12/31: ティザーとその資産だけを公開。トップページ・ミリみくじ・絵馬・試作ページは404。
 # 12/26: Milli Unishare「お正月スペシャル」のみ公開。Milli Orbis本編は解除しない。
-# 1/1: 次の8行（トップ・ミリみくじ・絵馬）を削除する。試作ページの8行は残す。
+# 1/1: 次の8行（トップ・ミリみくじ・絵馬）を削除する。試作ページの6行は残す。
+# 12/21: Milli Orbisでの年越しページ・カウントダウンは実施しないため、year-endの2行を削除。
 /orbista/brand-new-years-2027 /404.html 302
 /orbista/brand-new-years-2027/ /404.html 302
 /orbista/brand-new-years-2027/index /404.html 302
@@ -40,8 +41,6 @@
 /orbista/brand-new-years-2027/ema.html /404.html 302
 /orbista/brand-new-years-2027/omikuji-demo /404.html 302
 /orbista/brand-new-years-2027/omikuji-demo.html /404.html 302
-/orbista/brand-new-years-2027/year-end /404.html 302
-/orbista/brand-new-years-2027/year-end.html /404.html 302
 /orbista/brand-new-years-2027/gem-gallery /404.html 302
 /orbista/brand-new-years-2027/gem-gallery.html /404.html 302
 /orbista/brand-new-years-2027/gem-lab /404.html 302

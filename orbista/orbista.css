@@ -1527,7 +1527,18 @@ ul { padding: 0; }
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.03em;
+  text-decoration: none;
+  transition: color 0.2s ease;
 }
+
+.event-cta:hover {
+  color: var(--accent-deep);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.event-cta span { transition: transform 0.2s ease; }
+.event-cta:hover span { transform: translateX(3px); }
 
 .event-cta.is-disabled { color: var(--faint); }
 .event-item.is-next .event-cta.is-disabled { color: #b93466; }
