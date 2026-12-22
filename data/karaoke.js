@@ -6,7 +6,10 @@ window.KARAOKE = [
     "publishedAt": "2026-12-21",
     "title": "【 歌枠 】ちょっと歌ってみるなど【 #ゆらのやすらぎ 】",
     "duration": 7467,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Try singing a little [#YuranoYasuragi]"
+    }
   },
   {
     "id": "GOvm2sFV-_Q",
@@ -14,7 +17,10 @@ window.KARAOKE = [
     "publishedAt": "2026-12-20",
     "title": "【歌枠】リクエストタイム多めかも？【音ノ瀬らこ/ミリプロ】",
     "duration": 12793,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Is there a lot of request time? [Rako Otonose/MilliPro]"
+    }
   },
   {
     "id": "E38uFzycMo8",

@@ -1,36 +1,6 @@
 {
-  "updatedAt": "2026-12-20T22:03:35.093Z",
+  "updatedAt": "2026-12-21T16:30:40.287Z",
   "streams": [
-    {
-      "id": "OMGIUiUKL2Q",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "title": "【朝活】ねおき参加型麻雀┊︎#音ノ乃のの #ののん家",
-      "thumb": "https://i.ytimg.com/vi/OMGIUiUKL2Q/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-20T19:33:11Z",
-      "status": "live"
-    },
-    {
-      "id": "QIhp9qmtVtY",
-      "memberId": "pukaama",
-      "member": "ぷかあまぱーく",
-      "title": "【公開収録】UNIと髪型を入れ替える!?",
-      "thumb": "https://i.ytimg.com/vi/QIhp9qmtVtY/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-21T10:00:00Z",
-      "status": "upcoming"
-    },
-    {
-      "id": "mZl7QBu4ZlM",
-      "memberId": "koma",
-      "member": "小廻こま",
-      "title": "【告知】🪄ファンタジー異世界コレクション販売中！",
-      "thumb": "https://i.ytimg.com/vi/mZl7QBu4ZlM/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-21T13:30:00Z",
-      "status": "upcoming",
-      "en": {
-        "title": "[Notice]🪄Fantasy different world collection now on sale!"
-      }
-    },
     {
       "id": "V_8Z9GWJRGE",
       "memberId": "nuhu",
@@ -118,13 +88,53 @@
   ],
   "videos": [
     {
-      "id": "WQqeJsEHxek",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "【 #VCRSTORY🌈Day8 】絵の依頼をこなすイラストレーター(本職)【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/WQqeJsEHxek/hqdefault.jpg",
-      "publishedAt": "2026-12-20T21:15:04Z",
+      "id": "UPW697-HqGw",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【 歌枠 】ちょっと歌ってみるなど【 #ゆらのやすらぎ 】",
+      "thumb": "https://i.ytimg.com/vi/UPW697-HqGw/hqdefault.jpg",
+      "publishedAt": "2026-12-21T14:40:16Z",
+      "live": false
+    },
+    {
+      "id": "QIhp9qmtVtY",
+      "memberId": "pukaama",
+      "member": "ぷかあまぱーく",
+      "channelTitle": "ぷかあまぱーく",
+      "title": "【公開収録】UNIと髪型を入れ替える!?",
+      "thumb": "https://i.ytimg.com/vi/QIhp9qmtVtY/hqdefault.jpg",
+      "publishedAt": "2026-12-21T14:11:44Z",
+      "live": false
+    },
+    {
+      "id": "4dDX5KvRmsA",
+      "memberId": "liz",
+      "member": "雨夜リズ",
+      "channelTitle": "雨夜リズ / Amayo Liz",
+      "title": "【みんなで】『ブリキノダンス』歌ってみた#shorts 【雨夜リズ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/4dDX5KvRmsA/hqdefault.jpg",
+      "publishedAt": "2026-12-21T09:00:29Z",
+      "live": false
+    },
+    {
+      "id": "abSWxOwUKyw",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラ】一筆だけで伝えられる！？お絵描き伝言ゲーム！【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/abSWxOwUKyw/hqdefault.jpg",
+      "publishedAt": "2026-12-21T09:00:14Z",
+      "live": false
+    },
+    {
+      "id": "a1DckRACnMM",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "【喧嘩勃発💥】Shortsオリ曲『もういっかい！』【音ノ瀬らこ/小廻こま】#ミリプロ",
+      "thumb": "https://i.ytimg.com/vi/a1DckRACnMM/hqdefault.jpg",
+      "publishedAt": "2026-12-21T09:00:03Z",
       "live": false
     },
     {
@@ -132,9 +142,19 @@
       "memberId": "nono",
       "member": "音ノ乃のの",
       "channelTitle": "音ノ乃のの / NononoNono",
-      "title": "【朝活】ねおき参加型麻雀┊︎#音ノ乃のの #ののん家",
-      "thumb": "https://i.ytimg.com/vi/OMGIUiUKL2Q/hqdefault.jpg?v=6b282d69",
-      "publishedAt": "2026-12-20T19:33:11Z",
+      "title": "【朝活】ねおき歌枠→参加型麻雀┊︎#音ノ乃のの #ののん家",
+      "thumb": "https://i.ytimg.com/vi/OMGIUiUKL2Q/hqdefault.jpg",
+      "publishedAt": "2026-12-20T22:22:55Z",
+      "live": false
+    },
+    {
+      "id": "WQqeJsEHxek",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【 #VCRSTORY🌈Day8 】絵の依頼をこなすイラストレーター(本職)【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/WQqeJsEHxek/hqdefault.jpg",
+      "publishedAt": "2026-12-20T21:15:04Z",
       "live": false
     },
     {
@@ -185,16 +205,6 @@
       "title": "【 TEAMFIGHT TACTICS 】#FAST8 DAY3！本番⟡.· 【 夕霧レイ/ミリプロ 】",
       "thumb": "https://i.ytimg.com/vi/S4masoplTY0/hqdefault.jpg",
       "publishedAt": "2026-12-20T13:19:42Z",
-      "live": false
-    },
-    {
-      "id": "QIhp9qmtVtY",
-      "memberId": "pukaama",
-      "member": "ぷかあまぱーく",
-      "channelTitle": "ぷかあまぱーく",
-      "title": "【公開収録】UNIと髪型を入れ替える!?",
-      "thumb": "https://i.ytimg.com/vi/QIhp9qmtVtY/hqdefault.jpg?v=6b27cf3f",
-      "publishedAt": "2026-12-20T12:51:09Z",
       "live": false
     },
     {
@@ -409,69 +419,7 @@
       "en": {
         "title": "[Minecraft] There's no way you can find it! ? The extremely difficult search for the culprit! [#MilliPro]"
       }
-    },
-    {
-      "id": "nfc3-dDlpJY",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 06】出張メカニックも承っております✨🥷【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/nfc3-dDlpJY/hqdefault.jpg",
-      "publishedAt": "2026-12-18T20:57:35Z",
-      "live": false,
-      "en": {
-        "title": "[VCR STORY┆DAY 06] We also accept on-site mechanics ✨🥷 [Yuragiyura/MilliPro]"
-      }
-    },
-    {
-      "id": "lylPLjh4218",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【 PUKEY GODDESS SHOT TRICK】ファムちゃんと飲むぞ～～！！【 音ノ瀬らこ 】",
-      "thumb": "https://i.ytimg.com/vi/lylPLjh4218/hqdefault.jpg",
-      "publishedAt": "2026-12-18T19:54:05Z",
-      "live": false,
-      "en": {
-        "title": "[PUKEY GODDESS SHOT TRICK] Let's drink with Fam! ! [Rako Otonose]"
-      }
-    },
-    {
-      "id": "ocd_nzkapPo",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "【 #VCRSTORY🌈Day6 (2枠目)】おれって、この世界で生きられますか？【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/ocd_nzkapPo/hqdefault.jpg",
-      "publishedAt": "2026-12-18T18:28:21Z",
-      "live": false,
-      "en": {
-        "title": "[#VCRSTORY🌈Day6 (2nd slot)] Can I live in this world? [Rainbow deep °nufu/Millipro]"
-      }
-    },
-    {
-      "id": "C9KaVExwqAQ",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "【VCR STORY ￤ 6日目】のんびりまったりいきましょう【#あまかみらいぶ】",
-      "thumb": "https://i.ytimg.com/vi/C9KaVExwqAQ/hqdefault.jpg",
-      "publishedAt": "2026-12-18T15:42:26Z",
-      "live": false,
-      "en": {
-        "title": "[VCR STORY ￤ 6th day] Let's relax and relax [#AmakamiLive]"
-      }
     }
   ],
-  "live": [
-    {
-      "id": "OMGIUiUKL2Q",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "title": "【朝活】ねおき参加型麻雀┊︎#音ノ乃のの #ののん家",
-      "thumb": "https://i.ytimg.com/vi/OMGIUiUKL2Q/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-20T19:33:11Z",
-      "status": "live"
-    }
-  ]
+  "live": []
 }

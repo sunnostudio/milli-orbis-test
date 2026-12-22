@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:30:40.287Z",
+  "updatedAt": "2026-12-22T01:09:56.403Z",
   "streams": [
     {
       "id": "V_8Z9GWJRGE",
@@ -95,7 +95,10 @@
       "title": "【 歌枠 】ちょっと歌ってみるなど【 #ゆらのやすらぎ 】",
       "thumb": "https://i.ytimg.com/vi/UPW697-HqGw/hqdefault.jpg",
       "publishedAt": "2026-12-21T14:40:16Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Song frame] Try singing a little [#YuranoYasuragi]"
+      }
     },
     {
       "id": "QIhp9qmtVtY",
@@ -105,7 +108,10 @@
       "title": "【公開収録】UNIと髪型を入れ替える!?",
       "thumb": "https://i.ytimg.com/vi/QIhp9qmtVtY/hqdefault.jpg",
       "publishedAt": "2026-12-21T14:11:44Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Public Recording] Swap hairstyles with UNI!?"
+      }
     },
     {
       "id": "4dDX5KvRmsA",
@@ -115,7 +121,10 @@
       "title": "【みんなで】『ブリキノダンス』歌ってみた#shorts 【雨夜リズ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/4dDX5KvRmsA/hqdefault.jpg",
       "publishedAt": "2026-12-21T09:00:29Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Everyone] I tried singing “Burikino Dance” #shorts [Ameya Liz/MilliPro]"
+      }
     },
     {
       "id": "abSWxOwUKyw",
@@ -125,7 +134,10 @@
       "title": "【マイクラ】一筆だけで伝えられる！？お絵描き伝言ゲーム！【#ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/abSWxOwUKyw/hqdefault.jpg",
       "publishedAt": "2026-12-21T09:00:14Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Minecraft] Can be conveyed with just one stroke! ? Drawing message game! [#MilliPro]"
+      }
     },
     {
       "id": "a1DckRACnMM",
@@ -135,7 +147,10 @@
       "title": "【喧嘩勃発💥】Shortsオリ曲『もういっかい！』【音ノ瀬らこ/小廻こま】#ミリプロ",
       "thumb": "https://i.ytimg.com/vi/a1DckRACnMM/hqdefault.jpg",
       "publishedAt": "2026-12-21T09:00:03Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[A fight breaks out💥] Shorts original song “Mouikai! ” [Rako Otonose/Komakoma] #Millipro"
+      }
     },
     {
       "id": "OMGIUiUKL2Q",
@@ -145,7 +160,10 @@
       "title": "【朝活】ねおき歌枠→参加型麻雀┊︎#音ノ乃のの #ののん家",
       "thumb": "https://i.ytimg.com/vi/OMGIUiUKL2Q/hqdefault.jpg",
       "publishedAt": "2026-12-20T22:22:55Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Morning activity] Neoki song frame → Participatory mahjong ┊︎ #Otononono #Nononya"
+      }
     },
     {
       "id": "WQqeJsEHxek",
@@ -155,7 +173,10 @@
       "title": "【 #VCRSTORY🌈Day8 】絵の依頼をこなすイラストレーター(本職)【虹深°ぬふ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/WQqeJsEHxek/hqdefault.jpg",
       "publishedAt": "2026-12-20T21:15:04Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[#VCRSTORY🌈Day8] Illustrator (real job) who handles drawing requests [Niji Fuka°nufu/MilliPro]"
+      }
     },
     {
       "id": "C5WXwrcgeXk",
@@ -165,7 +186,10 @@
       "title": "【VCR STORY┆DAY 08】出張用の車探すぞ～！！！！【ゆらぎゆら/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/C5WXwrcgeXk/hqdefault.jpg",
       "publishedAt": "2026-12-20T18:32:18Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[VCR STORY┆DAY 08] I'm looking for a car for a business trip! ! ! ! [Yuragiyura/Millipro]"
+      }
     },
     {
       "id": "bMEaLJ0i8Ck",
@@ -175,7 +199,10 @@
       "title": "【 #8 VCRSTORY 】撃ち合いがんばる！！！⟡.· 【 夕霧レイ/ミリプロ 】",
       "thumb": "https://i.ytimg.com/vi/bMEaLJ0i8Ck/hqdefault.jpg",
       "publishedAt": "2026-12-20T18:20:06Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[#8 VCRSTORY] Let's do our best to shoot each other! ! ! ⟡.· [Rei Yugiri/MilliPro]"
+      }
     },
     {
       "id": "GOvm2sFV-_Q",
@@ -185,7 +212,10 @@
       "title": "【歌枠】リクエストタイム多めかも？【音ノ瀬らこ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/GOvm2sFV-_Q/hqdefault.jpg",
       "publishedAt": "2026-12-20T16:31:41Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Song frame] Is there a lot of request time? [Rako Otonose/MilliPro]"
+      }
     },
     {
       "id": "sQy-OixJy5Q",
@@ -195,7 +225,10 @@
       "title": "【歌枠】リクエストタイム多めかも？【音ノ瀬らこ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/sQy-OixJy5Q/hqdefault.jpg?v=6b280098",
       "publishedAt": "2026-12-20T16:21:44Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Song frame] Is there a lot of request time? [Rako Otonose/MilliPro]"
+      }
     },
     {
       "id": "S4masoplTY0",
@@ -205,7 +238,10 @@
       "title": "【 TEAMFIGHT TACTICS 】#FAST8 DAY3！本番⟡.· 【 夕霧レイ/ミリプロ 】",
       "thumb": "https://i.ytimg.com/vi/S4masoplTY0/hqdefault.jpg",
       "publishedAt": "2026-12-20T13:19:42Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[TEAMFIGHT TACTICS] #FAST8 DAY3! Actual⟡.· [Rei Yugiri/MilliPro]"
+      }
     },
     {
       "id": "E38uFzycMo8",
@@ -228,7 +264,10 @@
       "title": "【クリスマス🎄】VTuberが3Dでオリジナルケーキを作ったら個性爆発してヤバイｗｗｗ",
       "thumb": "https://i.ytimg.com/vi/wdBdOYzfhs8/hqdefault.jpg",
       "publishedAt": "2026-12-20T10:00:07Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Christmas 🎄] When a VTuber makes an original cake in 3D, it explodes with individuality and is crazy lol"
+      }
     },
     {
       "id": "WcRbYtnuMao",
@@ -238,7 +277,10 @@
       "title": "【令和平成】最強ボカロメドレー！【眠雲ツクリ/ミリプロ】#歌ってみた #VTuber  #ボカロ",
       "thumb": "https://i.ytimg.com/vi/WcRbYtnuMao/hqdefault.jpg",
       "publishedAt": "2026-12-20T09:03:53Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Reiwa Heisei] The strongest Vocaloid medley! [Nemugumo Tsukuri/MilliPro] #I tried singing #VTuber #Vocaloid"
+      }
     },
     {
       "id": "p-Dq-jKbH9M",
@@ -248,7 +290,10 @@
       "title": "【20万人記念🎉】Mile Stone 歌ってみた！！！【海琳あおい/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/p-Dq-jKbH9M/hqdefault.jpg",
       "publishedAt": "2026-12-20T09:01:38Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[200,000 people commemoration🎉] I tried singing Mile Stone! ! ! [Aoi Kairin/MilliPro]"
+      }
     },
     {
       "id": "N7_1n10Y_Iw",
@@ -258,7 +303,10 @@
       "title": "【MIX前後比較】ブリキノダンス歌ってみた【旋風マヨイ/ミリプロ】#歌ってみた",
       "thumb": "https://i.ytimg.com/vi/N7_1n10Y_Iw/hqdefault.jpg",
       "publishedAt": "2026-12-20T09:00:31Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Comparison before and after MIX] I tried singing Burikino Dance [Senpu Mayoi/MilliPro] #I tried singing"
+      }
     },
     {
       "id": "mewO6IdFcRM",
@@ -268,7 +316,10 @@
       "title": "見えない攻撃を防げ！ドキドキのリズム対決！【#ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/mewO6IdFcRM/hqdefault.jpg",
       "publishedAt": "2026-12-20T09:00:18Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "Prevent invisible attacks! A thrilling rhythm showdown! [#MilliPro]"
+      }
     },
     {
       "id": "MpRPOH2TYKM",
@@ -278,7 +329,10 @@
       "title": "【ボカロ厨集合】難読漢字メドレー歌ってみた！【小廻こま/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/MpRPOH2TYKM/hqdefault.jpg",
       "publishedAt": "2026-12-20T09:00:01Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Vocaloid group] I tried singing a medley of difficult to read kanji! [Komakoma/MilliPro]"
+      }
     },
     {
       "id": "gYSFtNozhwA",
@@ -327,7 +381,10 @@
       "title": "【 #7 VCRSTORY 】パラゴンにV12積むぞ！！！⟡.· 【 夕霧レイ/ミリプロ 】",
       "thumb": "https://i.ytimg.com/vi/IpdL48N8UiM/hqdefault.jpg",
       "publishedAt": "2026-12-19T18:29:02Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[#7 VCRSTORY] Let's put V12 in Paragon! ! ! ⟡.· [Rei Yugiri/MilliPro]"
+      }
     },
     {
       "id": "l-n75Z-uoqs",
