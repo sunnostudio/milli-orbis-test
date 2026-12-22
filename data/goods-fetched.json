@@ -1,5 +1,270 @@
 [
   {
+    "id": "tsukuri_30_full",
+    "name": "眠雲ツクリ 30万人記念グッズ フルセット",
+    "handle": "tsukuri_30_full",
+    "memberId": "tsukuri",
+    "memberLabel": "",
+    "kind": "fullset",
+    "category": "常設",
+    "price": 12500,
+    "oldPrice": 12800,
+    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/tsukuri_30_full_touka_ba1b9452-973f-4e0c-8161-bb22a3b2c6cf.png?v=1797476470",
+    "url": "https://shop.milpr.com/products/tsukuri_30_full",
+    "shop": "official",
+    "place": "ミリプロオフィシャルショップ",
+    "period": {
+      "orderFrom": "2026-12-20T00:00:00",
+      "orderTo": "2027-01-20T23:59:00",
+      "shipFrom": "2026-12-20T00:00:00",
+      "shipTo": "2027-01-20T23:59:00",
+      "rawOrder": "2026年12月20日 〜 2027年1月20日",
+      "rawShip": "2026年12月20日 〜 2027年1月20日"
+    },
+    "status": "onSale",
+    "permanent": false,
+    "tag": null,
+    "tags": [
+      "デジタルグッズ",
+      "常設同梱不可",
+      "眠雲ツクリ"
+    ],
+    "product_type": "フルセット",
+    "available": true,
+    "published_at": "2026-12-20T20:48:35+09:00"
+  },
+  {
+    "id": "tsukuri_30_guitarpickkey",
+    "name": "眠雲ツクリ 30万人記念グッズ ピックキーホルダー",
+    "handle": "tsukuri_30_guitarpickkey",
+    "memberId": "tsukuri",
+    "memberLabel": "",
+    "kind": "keyholder",
+    "category": "常設",
+    "price": 1300,
+    "oldPrice": null,
+    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/tsukuri_30_guitarpickkey_touka_3062a477-45de-477e-9fd9-ae487d2b944f.png?v=1797476515",
+    "url": "https://shop.milpr.com/products/tsukuri_30_guitarpickkey",
+    "shop": "official",
+    "place": "ミリプロオフィシャルショップ",
+    "period": {
+      "orderFrom": "2026-12-20T00:00:00",
+      "orderTo": "2027-01-20T23:59:00",
+      "shipFrom": "2027-07-01",
+      "shipTo": "2027-07-28",
+      "rawOrder": "2026年12月20日 〜 2027年1月20日",
+      "rawShip": "2027年7月中旬頃まで"
+    },
+    "status": "onSale",
+    "permanent": false,
+    "tag": null,
+    "tags": [
+      "常設同梱不可",
+      "眠雲ツクリ"
+    ],
+    "product_type": "生活雑貨・小物",
+    "available": true,
+    "published_at": "2026-12-20T20:47:49+09:00"
+  },
+  {
+    "id": "tsukuri_30_bookmarker",
+    "name": "眠雲ツクリ 30万人記念グッズ ブックマーカー",
+    "handle": "tsukuri_30_bookmarker",
+    "memberId": "tsukuri",
+    "memberLabel": "",
+    "kind": "clearfile",
+    "category": "常設",
+    "price": 2300,
+    "oldPrice": null,
+    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/tsukuri_30_bookmarker_touka_8734ce31-940a-4f1e-8493-a3e9d5b7fc8e.png?v=1797476509",
+    "url": "https://shop.milpr.com/products/tsukuri_30_bookmarker",
+    "shop": "official",
+    "place": "ミリプロオフィシャルショップ",
+    "period": {
+      "orderFrom": "2026-12-20T00:00:00",
+      "orderTo": "2027-01-20T23:59:00",
+      "shipFrom": "2027-07-01",
+      "shipTo": "2027-07-28",
+      "rawOrder": "2026年12月20日 〜 2027年1月20日 ＜発送時期＞ 2027年7月中旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、 別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】",
+      "rawShip": "2027年7月中旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、 別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】"
+    },
+    "status": "onSale",
+    "permanent": false,
+    "tag": null,
+    "tags": [
+      "常設同梱不可",
+      "眠雲ツクリ"
+    ],
+    "product_type": "生活雑貨・小物",
+    "available": true,
+    "published_at": "2026-12-20T20:47:48+09:00"
+  },
+  {
+    "id": "tsukuri_30_diorama_acrylicstand",
+    "name": "眠雲ツクリ 30万人記念グッズ ジオラマアクリルスタンド",
+    "handle": "tsukuri_30_diorama_acrylicstand",
+    "memberId": "tsukuri",
+    "memberLabel": "",
+    "kind": "stand",
+    "category": "常設",
+    "price": 3900,
+    "oldPrice": null,
+    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/tsukuri_30_diorama_acrylicstand_touka_a02c5405-1cd7-4694-a6a4-0a133b9422e6.png?v=1797476503",
+    "url": "https://shop.milpr.com/products/tsukuri_30_diorama_acrylicstand",
+    "shop": "official",
+    "place": "ミリプロオフィシャルショップ",
+    "period": {
+      "orderFrom": "2026-12-20T00:00:00",
+      "orderTo": "2027-01-20T23:59:00",
+      "shipFrom": "2027-07-01",
+      "shipTo": "2027-07-28",
+      "rawOrder": "2026年12月20日 〜 2027年1月20日",
+      "rawShip": "2027年7月中旬頃まで"
+    },
+    "status": "onSale",
+    "permanent": false,
+    "tag": null,
+    "tags": [
+      "常設同梱不可",
+      "眠雲ツクリ"
+    ],
+    "product_type": "アクリルグッズ",
+    "available": true,
+    "published_at": "2026-12-20T20:47:47+09:00"
+  },
+  {
+    "id": "tsukuri_30_record_coaster",
+    "name": "眠雲ツクリ 30万人記念グッズ レコード風コースター",
+    "handle": "tsukuri_30_record_coaster",
+    "memberId": "tsukuri",
+    "memberLabel": "",
+    "kind": "clearfile",
+    "category": "常設",
+    "price": 1800,
+    "oldPrice": null,
+    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/tsukuri_30_record_coaster_touka_ffc20bf8-1dd3-4931-9326-6f279a79e045.png?v=1797476497",
+    "url": "https://shop.milpr.com/products/tsukuri_30_record_coaster",
+    "shop": "official",
+    "place": "ミリプロオフィシャルショップ",
+    "period": {
+      "orderFrom": "2026-12-20T00:00:00",
+      "orderTo": "2027-01-20T23:59:00",
+      "shipFrom": "2027-07-01",
+      "shipTo": "2027-07-28",
+      "rawOrder": "2026年12月20日 〜 2027年1月20日 ＜発送時期＞ 2027年7月中旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、 別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】",
+      "rawShip": "2027年7月中旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、 別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】"
+    },
+    "status": "onSale",
+    "permanent": false,
+    "tag": null,
+    "tags": [
+      "常設同梱不可",
+      "眠雲ツクリ"
+    ],
+    "product_type": "生活雑貨・小物",
+    "available": true,
+    "published_at": "2026-12-20T20:47:46+09:00"
+  },
+  {
+    "id": "tsukuri_30_nfc-charm",
+    "name": "眠雲ツクリ 30万人記念グッズ NFCタグキーホルダー",
+    "handle": "tsukuri_30_nfc-charm",
+    "memberId": "tsukuri",
+    "memberLabel": "",
+    "kind": "stand",
+    "category": "常設",
+    "price": 2000,
+    "oldPrice": null,
+    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/tsukuri_30_NFC-charm_touka_bb6e0f92-34aa-46b8-a3e9-fca7f2497a1e.png?v=1797476491",
+    "url": "https://shop.milpr.com/products/tsukuri_30_nfc-charm",
+    "shop": "official",
+    "place": "ミリプロオフィシャルショップ",
+    "period": {
+      "orderFrom": "2026-12-20T00:00:00",
+      "orderTo": "2027-01-20T23:59:00",
+      "shipFrom": "2027-07-01",
+      "shipTo": "2027-07-28",
+      "rawOrder": "2026年12月20日 〜 2027年1月20日 ＜発送時期＞ 2027年7月中旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、 別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】",
+      "rawShip": "2027年7月中旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、 別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】"
+    },
+    "status": "onSale",
+    "permanent": false,
+    "tag": null,
+    "tags": [
+      "常設同梱不可",
+      "眠雲ツクリ"
+    ],
+    "product_type": "アクリルグッズ",
+    "available": true,
+    "published_at": "2026-12-20T20:47:45+09:00"
+  },
+  {
+    "id": "tsukuri_30_random_kanbadge",
+    "name": "眠雲ツクリ 30万人記念グッズ ランダム缶バッジ 全5種",
+    "handle": "tsukuri_30_random_kanbadge",
+    "memberId": "tsukuri",
+    "memberLabel": "",
+    "kind": "badge",
+    "category": "常設",
+    "price": 500,
+    "oldPrice": null,
+    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/tsukuri_30_random_kanbadge_touka_874d224d-5fa4-42f3-b9d8-f290a396131b.png?v=1797476484",
+    "url": "https://shop.milpr.com/products/tsukuri_30_random_kanbadge",
+    "shop": "official",
+    "place": "ミリプロオフィシャルショップ",
+    "period": {
+      "orderFrom": "2026-12-20T00:00:00",
+      "orderTo": "2027-01-20T23:59:00",
+      "shipFrom": "2026-12-20T00:00:00",
+      "shipTo": "2027-01-20T23:59:00",
+      "rawOrder": "2026年12月20日 〜 2027年1月20日 ＜発送時期＞ 2027年7月中旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、 別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】",
+      "rawShip": "2026年12月20日 〜 2027年1月20日 ＜発送時期＞ 2027年7月中旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、 別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】"
+    },
+    "status": "onSale",
+    "permanent": false,
+    "tag": null,
+    "tags": [
+      "常設同梱不可",
+      "眠雲ツクリ"
+    ],
+    "product_type": "バッジ・ピンバッジ",
+    "available": true,
+    "published_at": "2026-12-20T20:47:44+09:00"
+  },
+  {
+    "id": "tsukuri_30_voice",
+    "name": "眠雲ツクリ 30万人記念グッズ シャッフル睡眠法ボイス",
+    "handle": "tsukuri_30_voice",
+    "memberId": "tsukuri",
+    "memberLabel": "",
+    "kind": "voice",
+    "category": "ボイス",
+    "price": 1000,
+    "oldPrice": null,
+    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/tsukuri_30_voice_touka_f11d8ee5-c63b-4dc5-93ca-e77a9a9164aa.png?v=1797476478",
+    "url": "https://shop.milpr.com/products/tsukuri_30_voice",
+    "shop": "official",
+    "place": "ミリプロオフィシャルショップ",
+    "period": {
+      "orderFrom": "2026-12-20T00:00:00",
+      "orderTo": "2027-01-20T23:59:00",
+      "shipFrom": null,
+      "shipTo": null,
+      "rawOrder": "2026年12月20日 〜 2027年1月20日 【商品説明】",
+      "rawShip": null
+    },
+    "status": "onSale",
+    "permanent": false,
+    "tag": null,
+    "tags": [
+      "デジタルグッズ",
+      "眠雲ツクリ"
+    ],
+    "product_type": "ボイス",
+    "available": true,
+    "published_at": "2026-12-20T20:47:43+09:00"
+  },
+  {
     "id": "christmas2026_voice",
     "name": "ミリプロ クリスマスコレクション 2026 シチュエーションボイス",
     "handle": "christmas2026_voice",
@@ -757,17 +1022,17 @@
       "rawOrder": "2026年11月21日 〜 2026年12月21日",
       "rawShip": "2027年6月下旬頃"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
-      "まもなく終了",
+      "inventory-policy-denied",
       "夕霧レイ",
       "小廻こま",
       "常設同梱不可"
     ],
     "product_type": "アクリルグッズ",
-    "available": true,
+    "available": false,
     "published_at": "2026-11-21T19:00:43+09:00"
   },
   {
@@ -792,12 +1057,12 @@
       "rawOrder": "2026年11月21日 〜 2026年12月21日",
       "rawShip": "2027年6月下旬頃"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
+      "inventory-policy-denied",
       "あくび・でもんすぺーど",
-      "まもなく終了",
       "ゆらぎゆら",
       "デジタルグッズ",
       "夕霧レイ",
@@ -813,7 +1078,7 @@
       "鹿乃まほろ"
     ],
     "product_type": "フルセット",
-    "available": true,
+    "available": false,
     "published_at": "2026-11-21T19:00:42+09:00"
   },
   {
@@ -838,12 +1103,12 @@
       "rawOrder": "2026年11月21日 〜 2026年12月21日",
       "rawShip": "2027年6月下旬頃"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
+      "inventory-policy-denied",
       "あくび・でもんすぺーど",
-      "まもなく終了",
       "ゆらぎゆら",
       "デジタルグッズ",
       "夕霧レイ",
@@ -859,7 +1124,7 @@
       "鹿乃まほろ"
     ],
     "product_type": "フルセット",
-    "available": true,
+    "available": false,
     "published_at": "2026-11-21T19:00:42+09:00"
   },
   {
@@ -884,12 +1149,12 @@
       "rawOrder": "2026年11月21日 〜 2026年12月21日",
       "rawShip": "2026年11月21日 〜 2026年12月21日"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
+      "inventory-policy-denied",
       "あくび・でもんすぺーど",
-      "まもなく終了",
       "ゆらぎゆら",
       "デジタルグッズ",
       "夕霧レイ",
@@ -904,7 +1169,7 @@
       "鹿乃まほろ"
     ],
     "product_type": "ボイス",
-    "available": true,
+    "available": false,
     "published_at": "2026-11-21T19:00:41+09:00"
   },
   {
