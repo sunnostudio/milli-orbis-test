@@ -1,6 +1,17 @@
 /* 自動生成: node scripts/fetch-karaoke.js（変更しないでください） */
 window.KARAOKE = [
   {
+    "id": "HGnJNqgW3X4",
+    "memberId": "nono",
+    "publishedAt": "2026-12-23",
+    "title": "【歌枠】夢がいっぱいだよね┊︎#音ノ乃のの #ののん家",
+    "duration": 0,
+    "songs": [],
+    "en": {
+      "title": "[Song frame] I have so many dreams┊︎ #Otononono #Nononya"
+    }
+  },
+  {
     "id": "UPW697-HqGw",
     "memberId": "yura",
     "publishedAt": "2026-12-21",

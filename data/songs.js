@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-songs.js（変更しないでください） */
 window.SONGS = {
-  "generatedAt": "2026-12-22",
+  "generatedAt": "2026-12-23",
   "official": [
     {
       "id": "Dj9D6ZA2bDo",
@@ -4643,6 +4643,20 @@ window.SONGS = {
       ],
       "en": {
         "title": "Hello/Hawayu sang"
+      }
+    },
+    {
+      "title": "？？？ - 鹿乃まほろ cover.",
+      "key": "？？？-.",
+      "urls": [
+        {
+          "id": "1LwEa2L0tFU",
+          "memberId": "mahoro",
+          "publishedAt": "2026-12-23"
+        }
+      ],
+      "en": {
+        "title": "? ? ? - Mahoro Kano cover."
       }
     }
   ]
