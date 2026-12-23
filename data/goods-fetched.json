@@ -1,5 +1,303 @@
 [
   {
+    "id": "konomi_4th_anniversary_voice",
+    "name": "甘狼このみ 4周年記念グッズ シチュエーションボイス",
+    "handle": "konomi_4th_anniversary_voice",
+    "memberId": "konomi",
+    "memberLabel": "",
+    "kind": "voice",
+    "category": "周年記念",
+    "price": 1000,
+    "oldPrice": null,
+    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/4_76be2e40-3863-4c42-8832-87c23a208532.png?v=1797921218",
+    "url": "https://shop.milpr.com/products/konomi_4th_anniversary_voice",
+    "shop": "official",
+    "place": "ミリプロオフィシャルショップ",
+    "period": {
+      "orderFrom": "2026-12-23T00:00:00",
+      "orderTo": "2027-01-23T23:59:00",
+      "shipFrom": null,
+      "shipTo": null,
+      "rawOrder": "2026年12月23日 〜 2027年1月23日",
+      "rawShip": null
+    },
+    "status": "onSale",
+    "permanent": false,
+    "tag": null,
+    "tags": [
+      "デジタルグッズ",
+      "甘狼このみ"
+    ],
+    "product_type": "ボイス",
+    "available": true,
+    "published_at": "2026-12-23T20:26:41+09:00"
+  },
+  {
+    "id": "konomi_4th_anniversary_random_illustcard",
+    "name": "甘狼このみ 4周年記念グッズ ランダムイラストカード 全6種",
+    "handle": "konomi_4th_anniversary_random_illustcard",
+    "memberId": "konomi",
+    "memberLabel": "",
+    "kind": "card",
+    "category": "周年記念",
+    "price": 500,
+    "oldPrice": null,
+    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/4_4ad27e5d-1cbe-4eae-84ce-d14638ef45a2.png?v=1797921258",
+    "url": "https://shop.milpr.com/products/konomi_4th_anniversary_random_illustcard",
+    "shop": "official",
+    "place": "ミリプロオフィシャルショップ",
+    "period": {
+      "orderFrom": "2026-12-23T00:00:00",
+      "orderTo": "2027-01-23T23:59:00",
+      "shipFrom": "2026-12-23T00:00:00",
+      "shipTo": "2027-01-23T23:59:00",
+      "rawOrder": "2026年12月23日 〜 2027年1月23日",
+      "rawShip": "2026年12月23日 〜 2027年1月23日"
+    },
+    "status": "onSale",
+    "permanent": false,
+    "tag": null,
+    "tags": [
+      "常設同梱不可",
+      "甘狼このみ"
+    ],
+    "product_type": "ブロマイド・カード",
+    "available": true,
+    "published_at": "2026-12-23T20:26:40+09:00"
+  },
+  {
+    "id": "konomi_4th_anniversary_random_kanbadge",
+    "name": "甘狼このみ 4周年記念グッズ ランダム缶バッジ 全5種",
+    "handle": "konomi_4th_anniversary_random_kanbadge",
+    "memberId": "konomi",
+    "memberLabel": "",
+    "kind": "badge",
+    "category": "周年記念",
+    "price": 500,
+    "oldPrice": null,
+    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/4_e1602612-a25e-47f7-a2a4-ceb306d341c4.png?v=1797921284",
+    "url": "https://shop.milpr.com/products/konomi_4th_anniversary_random_kanbadge",
+    "shop": "official",
+    "place": "ミリプロオフィシャルショップ",
+    "period": {
+      "orderFrom": "2026-12-23T00:00:00",
+      "orderTo": "2027-01-23T23:59:00",
+      "shipFrom": "2026-12-23T00:00:00",
+      "shipTo": "2027-01-23T23:59:00",
+      "rawOrder": "2026年12月23日 〜 2027年1月23日",
+      "rawShip": "2026年12月23日 〜 2027年1月23日"
+    },
+    "status": "onSale",
+    "permanent": false,
+    "tag": null,
+    "tags": [
+      "常設同梱不可",
+      "甘狼このみ"
+    ],
+    "product_type": "バッジ・ピンバッジ",
+    "available": true,
+    "published_at": "2026-12-23T20:26:39+09:00"
+  },
+  {
+    "id": "konomi_4th_anniversary_acrylicstand",
+    "name": "甘狼このみ 4周年記念グッズ アクリルスタンド",
+    "handle": "konomi_4th_anniversary_acrylicstand",
+    "memberId": "konomi",
+    "memberLabel": "",
+    "kind": "stand",
+    "category": "周年記念",
+    "price": 1800,
+    "oldPrice": null,
+    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/fde3d83add6e559df4671aba4f3b8510.png?v=1797994278",
+    "url": "https://shop.milpr.com/products/konomi_4th_anniversary_acrylicstand",
+    "shop": "official",
+    "place": "ミリプロオフィシャルショップ",
+    "period": {
+      "orderFrom": "2026-12-23T00:00:00",
+      "orderTo": "2027-01-23T23:59:00",
+      "shipFrom": "2027-07-01",
+      "shipTo": "2027-07-28",
+      "rawOrder": "2026年12月23日 〜 2027年1月23日",
+      "rawShip": "2027年7月下旬頃まで"
+    },
+    "status": "onSale",
+    "permanent": false,
+    "tag": null,
+    "tags": [
+      "常設同梱不可",
+      "甘狼このみ"
+    ],
+    "product_type": "アクリルグッズ",
+    "available": true,
+    "published_at": "2026-12-23T20:26:39+09:00"
+  },
+  {
+    "id": "konomi_4th_anniversary_hairclip",
+    "name": "甘狼このみ 4周年記念グッズ ヘアクリップ",
+    "handle": "konomi_4th_anniversary_hairclip",
+    "memberId": "konomi",
+    "memberLabel": "",
+    "kind": "clearfile",
+    "category": "周年記念",
+    "price": 1200,
+    "oldPrice": null,
+    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/4_f59630b4-ab27-4404-a6a8-3f85e7c3f843.png?v=1797921336",
+    "url": "https://shop.milpr.com/products/konomi_4th_anniversary_hairclip",
+    "shop": "official",
+    "place": "ミリプロオフィシャルショップ",
+    "period": {
+      "orderFrom": "2026-12-23T00:00:00",
+      "orderTo": "2027-01-23T23:59:00",
+      "shipFrom": "2027-07-01",
+      "shipTo": "2027-07-28",
+      "rawOrder": "2026年12月23日 〜 2027年1月23日",
+      "rawShip": "2027年7月下旬頃まで"
+    },
+    "status": "onSale",
+    "permanent": false,
+    "tag": null,
+    "tags": [
+      "常設同梱不可",
+      "甘狼このみ"
+    ],
+    "product_type": "ファッション雑貨・アパレル",
+    "available": true,
+    "published_at": "2026-12-23T20:26:38+09:00"
+  },
+  {
+    "id": "konomi_4th_anniversary_keycap_keyholder",
+    "name": "甘狼このみ 4周年記念グッズ 2連キーキャップキーホルダー",
+    "handle": "konomi_4th_anniversary_keycap_keyholder",
+    "memberId": "konomi",
+    "memberLabel": "",
+    "kind": "keyholder",
+    "category": "周年記念",
+    "price": 2000,
+    "oldPrice": null,
+    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/4_b5742028-5dee-421e-b400-403de3de6fc4.png?v=1797921385",
+    "url": "https://shop.milpr.com/products/konomi_4th_anniversary_keycap_keyholder",
+    "shop": "official",
+    "place": "ミリプロオフィシャルショップ",
+    "period": {
+      "orderFrom": "2026-12-23T00:00:00",
+      "orderTo": "2027-01-23T23:59:00",
+      "shipFrom": "2027-07-01",
+      "shipTo": "2027-07-28",
+      "rawOrder": "2026年12月23日 〜 2027年1月23日",
+      "rawShip": "2027年7月下旬頃まで"
+    },
+    "status": "onSale",
+    "permanent": false,
+    "tag": null,
+    "tags": [
+      "常設同梱不可",
+      "甘狼このみ"
+    ],
+    "product_type": "生活雑貨・小物",
+    "available": true,
+    "published_at": "2026-12-23T20:26:37+09:00"
+  },
+  {
+    "id": "konomi_4th_anniversary_diecut_cushion",
+    "name": "甘狼このみ 4周年記念グッズ 両面ダイカットクッション",
+    "handle": "konomi_4th_anniversary_diecut_cushion",
+    "memberId": "konomi",
+    "memberLabel": "",
+    "kind": "bodypillow",
+    "category": "周年記念",
+    "price": 3500,
+    "oldPrice": null,
+    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/4_3e567ffa-1c61-4054-a34b-e0c54c665425.png?v=1797921436",
+    "url": "https://shop.milpr.com/products/konomi_4th_anniversary_diecut_cushion",
+    "shop": "official",
+    "place": "ミリプロオフィシャルショップ",
+    "period": {
+      "orderFrom": "2026-12-23T00:00:00",
+      "orderTo": "2027-01-23T23:59:00",
+      "shipFrom": "2027-07-01",
+      "shipTo": "2027-07-28",
+      "rawOrder": "2026年12月23日 〜 2027年1月23日",
+      "rawShip": "2027年7月下旬頃まで"
+    },
+    "status": "onSale",
+    "permanent": false,
+    "tag": null,
+    "tags": [
+      "常設同梱不可",
+      "甘狼このみ"
+    ],
+    "product_type": "生活雑貨・小物",
+    "available": true,
+    "published_at": "2026-12-23T20:26:36+09:00"
+  },
+  {
+    "id": "konomi_4th_anniversary_3layer_acrylicboard",
+    "name": "甘狼このみ 4周年記念グッズ 3層アクリルボード",
+    "handle": "konomi_4th_anniversary_3layer_acrylicboard",
+    "memberId": "konomi",
+    "memberLabel": "",
+    "kind": "stand",
+    "category": "周年記念",
+    "price": 4800,
+    "oldPrice": null,
+    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/4_8d249ea3-0e18-4bb5-892d-45ddbd0e1a6c.png?v=1797921466",
+    "url": "https://shop.milpr.com/products/konomi_4th_anniversary_3layer_acrylicboard",
+    "shop": "official",
+    "place": "ミリプロオフィシャルショップ",
+    "period": {
+      "orderFrom": "2026-12-23T00:00:00",
+      "orderTo": "2027-01-23T23:59:00",
+      "shipFrom": "2027-07-01",
+      "shipTo": "2027-07-28",
+      "rawOrder": "2026年12月23日 〜 2027年1月23日",
+      "rawShip": "2027年7月下旬頃まで"
+    },
+    "status": "onSale",
+    "permanent": false,
+    "tag": null,
+    "tags": [
+      "常設同梱不可",
+      "甘狼このみ"
+    ],
+    "product_type": "アクリルグッズ",
+    "available": true,
+    "published_at": "2026-12-23T20:26:36+09:00"
+  },
+  {
+    "id": "konomi_4th_anniversary_full",
+    "name": "甘狼このみ 4周年記念グッズ フルセット",
+    "handle": "konomi_4th_anniversary_full",
+    "memberId": "konomi",
+    "memberLabel": "",
+    "kind": "fullset",
+    "category": "周年記念",
+    "price": 15000,
+    "oldPrice": 15300,
+    "image": "https://cdn.shopify.com/s/files/1/0741/9215/9010/files/68db4eb0e72685daedb5bf288294f7b5_2040f166-fac4-4fad-a72b-de5039fc1c7d.png?v=1797994117",
+    "url": "https://shop.milpr.com/products/konomi_4th_anniversary_full",
+    "shop": "official",
+    "place": "ミリプロオフィシャルショップ",
+    "period": {
+      "orderFrom": "2026-12-23T00:00:00",
+      "orderTo": "2027-01-23T23:59:00",
+      "shipFrom": "2026-12-23T00:00:00",
+      "shipTo": "2027-01-23T23:59:00",
+      "rawOrder": "2026年12月23日 〜 2027年1月23日",
+      "rawShip": "2026年12月23日 〜 2027年1月23日"
+    },
+    "status": "onSale",
+    "permanent": false,
+    "tag": null,
+    "tags": [
+      "デジタルグッズ",
+      "常設同梱不可",
+      "甘狼このみ"
+    ],
+    "product_type": "フルセット",
+    "available": true,
+    "published_at": "2026-12-23T20:26:35+09:00"
+  },
+  {
     "id": "tsukuri_30_full",
     "name": "眠雲ツクリ 30万人記念グッズ フルセット",
     "handle": "tsukuri_30_full",
@@ -726,8 +1024,9 @@
     },
     "status": "onSale",
     "permanent": false,
-    "tag": null,
+    "tag": "まもなく終了",
     "tags": [
+      "まもなく終了",
       "常設同梱不可",
       "虹深°ぬふ"
     ],
@@ -759,8 +1058,9 @@
     },
     "status": "onSale",
     "permanent": false,
-    "tag": null,
+    "tag": "まもなく終了",
     "tags": [
+      "まもなく終了",
       "常設同梱不可",
       "虹深°ぬふ"
     ],
@@ -792,8 +1092,9 @@
     },
     "status": "onSale",
     "permanent": false,
-    "tag": null,
+    "tag": "まもなく終了",
     "tags": [
+      "まもなく終了",
       "常設同梱不可",
       "虹深°ぬふ"
     ],
@@ -825,8 +1126,9 @@
     },
     "status": "onSale",
     "permanent": false,
-    "tag": null,
+    "tag": "まもなく終了",
     "tags": [
+      "まもなく終了",
       "常設同梱不可",
       "虹深°ぬふ"
     ],
@@ -858,8 +1160,9 @@
     },
     "status": "onSale",
     "permanent": false,
-    "tag": null,
+    "tag": "まもなく終了",
     "tags": [
+      "まもなく終了",
       "常設同梱不可",
       "虹深°ぬふ"
     ],
@@ -891,8 +1194,9 @@
     },
     "status": "onSale",
     "permanent": false,
-    "tag": null,
+    "tag": "まもなく終了",
     "tags": [
+      "まもなく終了",
       "常設同梱不可",
       "虹深°ぬふ"
     ],
@@ -924,8 +1228,9 @@
     },
     "status": "onSale",
     "permanent": false,
-    "tag": null,
+    "tag": "まもなく終了",
     "tags": [
+      "まもなく終了",
       "常設同梱不可",
       "虹深°ぬふ"
     ],
@@ -957,8 +1262,9 @@
     },
     "status": "onSale",
     "permanent": false,
-    "tag": null,
+    "tag": "まもなく終了",
     "tags": [
+      "まもなく終了",
       "デジタルグッズ",
       "虹深°ぬふ"
     ],
@@ -990,8 +1296,9 @@
     },
     "status": "onSale",
     "permanent": false,
-    "tag": null,
+    "tag": "まもなく終了",
     "tags": [
+      "まもなく終了",
       "デジタルグッズ",
       "常設同梱不可",
       "虹深°ぬふ"
