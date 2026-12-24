@@ -1190,11 +1190,6 @@ window.SONGS = {
           "id": "621K-5_WPVA",
           "memberId": "official",
           "publishedAt": "2026-08-21"
-        },
-        {
-          "id": "621K-5_WPVA",
-          "memberId": "tsukuri",
-          "publishedAt": "2026-09-10"
         }
       ],
       "en": {
@@ -1834,7 +1829,7 @@ window.SONGS = {
         {
           "id": "yynYqcLJYPk",
           "memberId": "tsukuri",
-          "publishedAt": "2025-12-24"
+          "publishedAt": "2025-12-26"
         },
         {
           "id": "yynYqcLJYPk",
@@ -2327,11 +2322,6 @@ window.SONGS = {
           "id": "OH0g_7k-7aI",
           "memberId": "raco",
           "publishedAt": "2025-08-10"
-        },
-        {
-          "id": "OH0g_7k-7aI",
-          "memberId": "tsukuri",
-          "publishedAt": "2025-08-02"
         }
       ],
       "en": {
@@ -3307,6 +3297,22 @@ window.SONGS = {
       }
     },
     {
+      "title": "ブラッククリスマス",
+      "key": "ブラッククリスマス＆",
+      "urls": [
+        {
+          "id": "jNeozCn4o_o",
+          "memberId": "akubi",
+          "publishedAt": "2026-12-24"
+        },
+        {
+          "id": "jNeozCn4o_o",
+          "memberId": "raco",
+          "publishedAt": "2026-12-24"
+        }
+      ]
+    },
+    {
       "title": "恋するフォーチュンクッキー",
       "key": "恋するフォチュンクッキ＆あつまる＆ぴこぴこぐらむ＆ほし",
       "urls": [
@@ -3371,34 +3377,6 @@ window.SONGS = {
       ],
       "en": {
         "title": "Bonapeite♡S / Blend A"
-      }
-    },
-    {
-      "title": "ワールズエンドダンスホール / wowaka",
-      "key": "ワルズエンドダンスホルwowaka",
-      "urls": [
-        {
-          "id": "kFdHGjY48Pg",
-          "memberId": "tsukuri",
-          "publishedAt": "2026-11-15"
-        }
-      ],
-      "en": {
-        "title": "World's End Dance Hall / wowaka"
-      }
-    },
-    {
-      "title": "Bad ∞ End ∞ Night／ひとしずく×やま△",
-      "key": "bad∞end∞nightひとしずくやま△",
-      "urls": [
-        {
-          "id": "pyjKpx844Ws",
-          "memberId": "tsukuri",
-          "publishedAt": "2026-11-15"
-        }
-      ],
-      "en": {
-        "title": "Bad ∞ End ∞ Night／Hitoshizuku×Yama△"
       }
     },
     {

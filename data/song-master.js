@@ -1397,6 +1397,15 @@ window.SONG_MASTER = {
         "title": "A faint flower"
       }
     },
+    "ブラッククリスマス＆": {
+      "title": "ブラック・クリスマス",
+      "artist": "エモーションズ",
+      "album": "The Complete Stax / Volt Soul Singles, Vol. 2: 1968-1971",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/16/0f/e6/160fe68c-3c42-d566-6ab4-12b65cf444d7/18CRGIM07980.rgb.jpg/600x600bb.jpg",
+      "en": {
+        "title": "black christmas"
+      }
+    },
     "恋するフォチュンクッキ＆あつまる＆ぴこぴこぐらむ＆ほし": {
       "title": "恋するフォーチュンクッキー",
       "artist": "AKB48",
@@ -1437,24 +1446,6 @@ window.SONG_MASTER = {
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/50/36/4150366d-bfed-4237-3942-36b562d21c6a/198704412271_Cover.jpg/600x600bb.jpg",
       "en": {
         "title": "Bonapeite♡S (Cover)"
-      }
-    },
-    "ワルズエンドダンスホルwowaka": {
-      "title": "ワールズエンド・ダンスホール",
-      "artist": "ヒトリエ",
-      "album": "NOTOK - EP",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/9f/e0/789fe024-7771-1fc9-ed9a-d53e2e6c6a56/4547366718270.jpg/600x600bb.jpg",
-      "en": {
-        "title": "world's end dance hall"
-      }
-    },
-    "bad∞end∞nightひとしずくやま△": {
-      "title": "Bad ∞ End ∞ Night (feat. 初音ミク&鏡音リン&鏡音レン&巡音ルカ&MEIKO&KAITO&がくっぽいど&メグッポイド)",
-      "artist": "ひとしずく & やま△",
-      "album": "After the partY",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/01/d1/76/01d176f0-545d-8af7-7eec-e11c39f326af/KRHS-92448_Afterthepa.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Bad ∞ End ∞ Night (feat. Hatsune Miku & Kagamine Rin & Kagamine Len & Megurine Luka & MEIKO & KAITO & Gakupoid & Megpoid)"
       }
     },
     "tiger-hana": {

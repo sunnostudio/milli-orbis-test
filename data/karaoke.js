@@ -5,7 +5,7 @@ window.KARAOKE = [
     "memberId": "raco",
     "publishedAt": "2026-12-24",
     "title": "【歌枠】メリークリスマスイブ～！48万人耐久🎅🎄【音ノ瀬らこ/ミリプロ】",
-    "duration": 0,
+    "duration": 12928,
     "songs": [],
     "en": {
       "title": "[Song frame] Merry Christmas Eve! 480,000 people endurance 🎅🎄 [Rako Otonose/MilliPro]"
@@ -89,17 +89,6 @@ window.KARAOKE = [
     }
   },
   {
-    "id": "ciwhHsKKd8o",
-    "memberId": "tsukuri",
-    "publishedAt": "2026-12-15",
-    "title": "〖 歌枠 〗お昼休憩一緒にいい？可能な限り歌枠ウィーク〖 眠雲ツクリ / ミリプロ 〗",
-    "duration": 4682,
-    "songs": [],
-    "en": {
-      "title": "[Song Frame] Can I join you on your lunch break? As much as possible song frame week 〖 Negumo Tsukuri / Millipro 〗"
-    }
-  },
-  {
     "id": "q0NJ6eFXIm8",
     "memberId": "tsukuri",
     "publishedAt": "2026-12-15",
@@ -108,6 +97,17 @@ window.KARAOKE = [
     "songs": [],
     "en": {
       "title": "〖 Song frame 〗I want to say goodbye to everyone, as much as possible during the song frame week 〖 Nemugumo Tsukuri / MilliPro〗"
+    }
+  },
+  {
+    "id": "ciwhHsKKd8o",
+    "memberId": "tsukuri",
+    "publishedAt": "2026-12-15",
+    "title": "〖 歌枠 〗お昼休憩一緒にいい？可能な限り歌枠ウィーク〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 4682,
+    "songs": [],
+    "en": {
+      "title": "[Song Frame] Can I join you on your lunch break? As much as possible song frame week 〖 Negumo Tsukuri / Millipro 〗"
     }
   },
   {
