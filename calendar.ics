@@ -6,16 +6,56 @@ METHOD:PUBLISH
 X-WR-CALNAME:Milli Orbis イベントカレンダー
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:milli-orbis-96452d72@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T233700Z
-DTSTART:20261224T100000Z
-DTEND:20261224T120000Z
-SUMMARY:【記念歌枠】プチお披露目あり！心を込めて歌います！【鹿乃まほろ/ミリプロ】#鹿乃まほろ誕生日2026
-URL:https://milli-unishare.pages.dev/#watch=bzOtZWpiXS8
+UID:milli-orbis-fae47eeb@milli-orbis-portal.onrender.com
+DTSTAMP:20261224T143500Z
+DTSTART:20261224T110400Z
+DTEND:20261224T130400Z
+SUMMARY:【VCR STORY┆DAY 10】メリクリイブ🎄ガチャ運はいかに...！【ゆらぎゆら/ミリプロ】
+URL:https://milli-unishare.pages.dev/#watch=Sk2L0lVY4Sw
+END:VEVENT
+BEGIN:VEVENT
+UID:milli-orbis-3da10429@milli-orbis-portal.onrender.com
+DTSTAMP:20261224T143500Z
+DTSTART:20261224T113500Z
+DTEND:20261224T133500Z
+SUMMARY:【歌枠】メリークリスマスイブ～！48万人耐久🎅🎄【音ノ瀬らこ/ミリプロ】
+URL:https://milli-unishare.pages.dev/#watch=sQy-OixJy5Q
+END:VEVENT
+BEGIN:VEVENT
+UID:milli-orbis-66a1a07f@milli-orbis-portal.onrender.com
+DTSTAMP:20261224T143500Z
+DTSTART:20261224T114500Z
+DTEND:20261224T134500Z
+SUMMARY:【 #VCRSTORY🌈Day10 】イブはなにする？CassのMV制作だよなあ！！！【虹深°ぬふ/ミリプロ】
+URL:https://milli-unishare.pages.dev/#watch=t8V15set_9M
+END:VEVENT
+BEGIN:VEVENT
+UID:milli-orbis-baaa24dd@milli-orbis-portal.onrender.com
+DTSTAMP:20261224T143500Z
+DTSTART:20261224T143100Z
+DTEND:20261224T163100Z
+SUMMARY:【 #10 VCRSTORY 】クリスマスイブ！！⟡.· 【 夕霧レイ/ミリプロ 】
+URL:https://milli-unishare.pages.dev/#watch=2miXO3l51Lw
+END:VEVENT
+BEGIN:VEVENT
+UID:milli-orbis-9696809@milli-orbis-portal.onrender.com
+DTSTAMP:20261224T143500Z
+DTSTART:20261224T150000Z
+DTEND:20261224T170000Z
+SUMMARY:【VCR STORY ￤ 7日目】あまりにも久しぶり過ぎる【#あまかみらいぶ】
+URL:https://milli-unishare.pages.dev/#watch=vtbO0ssSb4I
+END:VEVENT
+BEGIN:VEVENT
+UID:milli-orbis-58c82072@milli-orbis-portal.onrender.com
+DTSTAMP:20261224T143500Z
+DTSTART:20261225T100000Z
+DTEND:20261225T120000Z
+SUMMARY:【重大告知アリ】聖なる夜にかわいいサンタが大集合！🎁わくわくクリスマスプレゼント交換会！
+URL:https://milli-unishare.pages.dev/#watch=DVX-Qc1jp-A
 END:VEVENT
 BEGIN:VEVENT
 UID:milli-orbis-35428ca9@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T233700Z
+DTSTAMP:20261224T143500Z
 DTSTART:20261225T110000Z
 DTEND:20261225T130000Z
 SUMMARY:【歌枠】夢がいっぱいだよね┊︎#音ノ乃のの #ののん家
@@ -23,7 +63,7 @@ URL:https://milli-unishare.pages.dev/#watch=HGnJNqgW3X4
 END:VEVENT
 BEGIN:VEVENT
 UID:milli-orbis-5f87bbac@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T233700Z
+DTSTAMP:20261224T143500Z
 DTSTART:20261229T110000Z
 DTEND:20261229T130000Z
 SUMMARY:【📢グッズ情報】誕生日記念グッズが販売中✨
@@ -31,7 +71,7 @@ URL:https://milli-unishare.pages.dev/#watch=V_8Z9GWJRGE
 END:VEVENT
 BEGIN:VEVENT
 UID:milli-orbis-6ff67c75@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T233700Z
+DTSTAMP:20261224T143500Z
 DTSTART:20270111T133000Z
 DTEND:20270111T153000Z
 SUMMARY:【告知】🎄クリスマスコレクション販売中！
@@ -39,7 +79,7 @@ URL:https://milli-unishare.pages.dev/#watch=8F-C9ivtBnE
 END:VEVENT
 BEGIN:VEVENT
 UID:milli-orbis-5e048fd2@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T233700Z
+DTSTAMP:20261224T143500Z
 DTSTART:20270111T143000Z
 DTEND:20270111T163000Z
 SUMMARY:【📢グッズ情報】ミリプロ クリスマスコレクション2026 受注販売受付中🎄
@@ -47,7 +87,7 @@ URL:https://milli-unishare.pages.dev/#watch=1l1YkUzKuXs
 END:VEVENT
 BEGIN:VEVENT
 UID:milli-orbis-3c17c7af@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T233700Z
+DTSTAMP:20261224T143500Z
 DTSTART:20270115T142500Z
 DTEND:20270115T162500Z
 SUMMARY:【📢イラスト技法書発売決定】現在販売中です！✨
@@ -55,7 +95,7 @@ URL:https://milli-unishare.pages.dev/#watch=sNJXQzJShuA
 END:VEVENT
 BEGIN:VEVENT
 UID:milli-orbis-4bc26d6b@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T233700Z
+DTSTAMP:20261224T143500Z
 DTSTART:20270120T145900Z
 DTEND:20270120T165900Z
 SUMMARY:☁眠雲ツクリ 30万人記念グッズ 受注受付中！🔧
@@ -63,7 +103,7 @@ URL:https://milli-unishare.pages.dev/#watch=RjOQyuyucgc
 END:VEVENT
 BEGIN:VEVENT
 UID:milli-orbis-c60e81f3@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T233700Z
+DTSTAMP:20261224T143500Z
 DTSTART:20270228T150000Z
 DTEND:20270228T170000Z
 SUMMARY:【グッズ告知】ミリプロ クリスマスコレクション2026 受注販売受付中🎄
@@ -71,7 +111,7 @@ URL:https://milli-unishare.pages.dev/#watch=fEgXgSBKBWc
 END:VEVENT
 BEGIN:VEVENT
 UID:milli-orbis-a9d393b2@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T233700Z
+DTSTAMP:20261224T143500Z
 DTSTART:20270301T110000Z
 DTEND:20270301T130000Z
 SUMMARY:【雑談】来年の私へ┊︎#音ノ乃のの #ののん家

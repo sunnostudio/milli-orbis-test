@@ -1,6 +1,39 @@
 /* 自動生成: node scripts/fetch-karaoke.js（変更しないでください） */
 window.KARAOKE = [
   {
+    "id": "sQy-OixJy5Q",
+    "memberId": "raco",
+    "publishedAt": "2026-12-24",
+    "title": "【歌枠】メリークリスマスイブ～！48万人耐久🎅🎄【音ノ瀬らこ/ミリプロ】",
+    "duration": 0,
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Merry Christmas Eve! 480,000 people endurance 🎅🎄 [Rako Otonose/MilliPro]"
+    }
+  },
+  {
+    "id": "QNy_nfvNDu8",
+    "memberId": "yura",
+    "publishedAt": "2026-12-24",
+    "title": "【 歌枠 】声出し歌枠♪【 #ゆらのやすらぎ 】",
+    "duration": 7138,
+    "songs": [],
+    "en": {
+      "title": "[Singing frame] Out-loud singing frame♪ [#YuranoYasuragi]"
+    }
+  },
+  {
+    "id": "90XtmmmREOA",
+    "memberId": "liz",
+    "publishedAt": "2026-12-24",
+    "title": "【歌枠】ジングルベル♫ジングルベル♫【雨夜リズ/ミリプロ】",
+    "duration": 7976,
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Jingle Bells♫Jingle Bells♫ [Ameya Liz/MilliPro]"
+    }
+  },
+  {
     "id": "HGnJNqgW3X4",
     "memberId": "nono",
     "publishedAt": "2026-12-23",

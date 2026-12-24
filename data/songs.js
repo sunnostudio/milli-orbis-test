@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-songs.js（変更しないでください） */
 window.SONGS = {
-  "generatedAt": "2026-12-23",
+  "generatedAt": "2026-12-24",
   "official": [
     {
       "id": "Dj9D6ZA2bDo",
@@ -513,6 +513,20 @@ window.SONGS = {
     }
   ],
   "covers": [
+    {
+      "title": "Departures～あなたにおくるアイの歌～（EGOIST） - 鹿乃まほろ cover.",
+      "key": "departures～あなたにおくるアイの～-.",
+      "urls": [
+        {
+          "id": "1LwEa2L0tFU",
+          "memberId": "mahoro",
+          "publishedAt": "2026-12-24"
+        }
+      ],
+      "en": {
+        "title": "Departures ~Ai's Song for You~ (EGOIST) - Mahoro Kano cover."
+      }
+    },
     {
       "title": "初めての恋が終わる時 / ryo(supercell) - 鹿乃まほろ cover.",
       "key": "初めての恋が終わる時ryo-.",
@@ -4643,20 +4657,6 @@ window.SONGS = {
       ],
       "en": {
         "title": "Hello/Hawayu sang"
-      }
-    },
-    {
-      "title": "？？？ - 鹿乃まほろ cover.",
-      "key": "？？？-.",
-      "urls": [
-        {
-          "id": "1LwEa2L0tFU",
-          "memberId": "mahoro",
-          "publishedAt": "2026-12-23"
-        }
-      ],
-      "en": {
-        "title": "? ? ? - Mahoro Kano cover."
       }
     }
   ]

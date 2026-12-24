@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-23T14:35:25.872Z",
+  "updatedAt": "2026-12-23T23:37:37.544Z",
   "streams": [
-    {
-      "id": "9EPCqeIM-_g",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #9 VCRSTORY 】助手席、空いてますよ⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/9EPCqeIM-_g/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-23T10:37:53Z",
-      "status": "live",
-      "en": {
-        "title": "[#9 VCRSTORY] The passenger seat is empty⟡. · [Rei Yugiri/MilliPro]"
-      }
-    },
-    {
-      "id": "oxzGGIoW1GQ",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "title": "【 #VCRSTORY🌈Day9 】依頼もらってた釈迦ソードを納品しにいく予定【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/oxzGGIoW1GQ/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-23T11:01:26Z",
-      "status": "live",
-      "en": {
-        "title": "[#VCRSTORY🌈Day9] I am planning to deliver the Shaka Sword that I received a request from [Niji Fuka ° Nufu/MilliPro]"
-      }
-    },
-    {
-      "id": "h5lNmJ39jaY",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 09】素敵な出会いに感謝。MUSIC STORY...【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/h5lNmJ39jaY/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-23T11:16:31Z",
-      "status": "live",
-      "en": {
-        "title": "[VCR STORY┆DAY 09] Thank you for the wonderful encounter. MUSIC STORY... [Yuragiyura/MilliPro]"
-      }
-    },
     {
       "id": "bzOtZWpiXS8",
       "memberId": "mahoro",
@@ -148,6 +112,58 @@
   ],
   "videos": [
     {
+      "id": "ELOOukpRGqg",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "【記念雑談】お誕生日カウントダウン！最初にお祝いしてくれる？【鹿乃まほろ/ミリプロ】#鹿乃まほろ誕生日2026",
+      "thumb": "https://i.ytimg.com/vi/ELOOukpRGqg/hqdefault.jpg",
+      "publishedAt": "2026-12-23T18:45:16Z",
+      "live": true,
+      "en": {
+        "title": "[Commemorative chat] Birthday countdown! Can you congratulate me first? [Mahoro Kano/MilliPro] #Mahoro Kano Birthday 2026"
+      }
+    },
+    {
+      "id": "h5lNmJ39jaY",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 09】素敵な出会いに感謝。MUSIC STORY...【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/h5lNmJ39jaY/hqdefault.jpg",
+      "publishedAt": "2026-12-23T18:44:43Z",
+      "live": false,
+      "en": {
+        "title": "[VCR STORY┆DAY 09] Thank you for the wonderful encounter. MUSIC STORY... [Yuragiyura/MilliPro]"
+      }
+    },
+    {
+      "id": "oxzGGIoW1GQ",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【 #VCRSTORY🌈Day9 】依頼もらってた釈迦ソードを納品しにいく予定【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/oxzGGIoW1GQ/hqdefault.jpg",
+      "publishedAt": "2026-12-23T18:32:01Z",
+      "live": false,
+      "en": {
+        "title": "[#VCRSTORY🌈Day9] I am planning to deliver the Shaka Sword that I received a request from [Niji Fuka ° Nufu/MilliPro]"
+      }
+    },
+    {
+      "id": "9EPCqeIM-_g",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 #9 VCRSTORY 】助手席、空いてますよ⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/9EPCqeIM-_g/hqdefault.jpg",
+      "publishedAt": "2026-12-23T18:22:58Z",
+      "live": false,
+      "en": {
+        "title": "[#9 VCRSTORY] The passenger seat is empty⟡. · [Rei Yugiri/MilliPro]"
+      }
+    },
+    {
       "id": "4hOMgsvtio8",
       "memberId": "mahoro",
       "member": "鹿乃まほろ",
@@ -158,19 +174,6 @@
       "live": false,
       "en": {
         "title": "[#VCRSTORY] Second half! Ambulance Lettugo ~ [Mahoro Kano/MilliPro]"
-      }
-    },
-    {
-      "id": "ELOOukpRGqg",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【記念雑談】お誕生日カウントダウン！最初にお祝いしてくれる？【鹿乃まほろ/ミリプロ】#鹿乃まほろ誕生日2026",
-      "thumb": "https://i.ytimg.com/vi/ELOOukpRGqg/hqdefault.jpg?v=6b2bc069",
-      "publishedAt": "2026-12-23T12:35:43Z",
-      "live": true,
-      "en": {
-        "title": "[Commemorative chat] Birthday countdown! Can you congratulate me first? [Mahoro Kano/MilliPro] #Mahoro Kano Birthday 2026"
       }
     },
     {
@@ -197,45 +200,6 @@
       "live": false,
       "en": {
         "title": "No matter what I try, it won't work / Konomi Amaro feat. Mofumaru (cover)"
-      }
-    },
-    {
-      "id": "h5lNmJ39jaY",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 09】素敵な出会いに感謝。MUSIC STORY...【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/h5lNmJ39jaY/hqdefault.jpg?v=6b2b16fb",
-      "publishedAt": "2026-12-23T11:16:31Z",
-      "live": false,
-      "en": {
-        "title": "[VCR STORY┆DAY 09] Thank you for the wonderful encounter. MUSIC STORY... [Yuragiyura/MilliPro]"
-      }
-    },
-    {
-      "id": "oxzGGIoW1GQ",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "【 #VCRSTORY🌈Day9 】依頼もらってた釈迦ソードを納品しにいく予定【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/oxzGGIoW1GQ/hqdefault.jpg?v=6b2ba3fe",
-      "publishedAt": "2026-12-23T11:01:26Z",
-      "live": false,
-      "en": {
-        "title": "[#VCRSTORY🌈Day9] I am planning to deliver the Shaka Sword that I received a request from [Niji Fuka ° Nufu/MilliPro]"
-      }
-    },
-    {
-      "id": "9EPCqeIM-_g",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 #9 VCRSTORY 】助手席、空いてますよ⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/9EPCqeIM-_g/hqdefault.jpg?v=6b2b5d87",
-      "publishedAt": "2026-12-23T10:37:53Z",
-      "live": false,
-      "en": {
-        "title": "[#9 VCRSTORY] The passenger seat is empty⟡. · [Rei Yugiri/MilliPro]"
       }
     },
     {
@@ -538,42 +502,5 @@
       }
     }
   ],
-  "live": [
-    {
-      "id": "9EPCqeIM-_g",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #9 VCRSTORY 】助手席、空いてますよ⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/9EPCqeIM-_g/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-23T10:37:53Z",
-      "status": "live",
-      "en": {
-        "title": "[#9 VCRSTORY] The passenger seat is empty⟡. · [Rei Yugiri/MilliPro]"
-      }
-    },
-    {
-      "id": "oxzGGIoW1GQ",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "title": "【 #VCRSTORY🌈Day9 】依頼もらってた釈迦ソードを納品しにいく予定【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/oxzGGIoW1GQ/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-23T11:01:26Z",
-      "status": "live",
-      "en": {
-        "title": "[#VCRSTORY🌈Day9] I am planning to deliver the Shaka Sword that I received a request from [Niji Fuka ° Nufu/MilliPro]"
-      }
-    },
-    {
-      "id": "h5lNmJ39jaY",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 09】素敵な出会いに感謝。MUSIC STORY...【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/h5lNmJ39jaY/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-23T11:16:31Z",
-      "status": "live",
-      "en": {
-        "title": "[VCR STORY┆DAY 09] Thank you for the wonderful encounter. MUSIC STORY... [Yuragiyura/MilliPro]"
-      }
-    }
-  ]
+  "live": []
 }
