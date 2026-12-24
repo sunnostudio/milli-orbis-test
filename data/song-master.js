@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-album-arts.js（変更しないでください） */
 window.SONG_MASTER = {
-  "generatedAt": "2026-12-23",
+  "generatedAt": "2026-12-24",
   "songs": {
     "123": {
       "title": "1・2・3",
@@ -175,9 +175,9 @@ window.SONG_MASTER = {
     },
     "henceforth": {
       "title": "Henceforth",
-      "artist": "Akuya",
-      "album": "Henceforth - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/a1/b0/79a1b01c-4ba8-d8cd-f624-c44dee43b7dc/5063535037946_cover.jpg/600x600bb.jpg"
+      "artist": "Orangestar",
+      "album": "And So Henceforth,",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5c/53/e7/5c53e7bb-43b4-8b85-af49-cb603ceb03df/PCCA_06218_A.jpg/600x600bb.jpg"
     },
     "デビットビット": {
       "title": "デビットビット",
@@ -190,9 +190,9 @@ window.SONG_MASTER = {
     },
     "これから": {
       "title": "これから",
-      "artist": "コレサワ",
-      "album": "コレカラー",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/b2/63/32/b26332ff-3199-e549-efa1-54f6996f9f54/CRCP-40522.jpg/600x600bb.jpg",
+      "artist": "乃木坂46",
+      "album": "ここにはないもの (Special Edition)",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/cb/91/ae/cb91ae8f-24d7-16b6-374f-322a704cc5cb/4547366595635.jpg/600x600bb.jpg",
       "en": {
         "title": "from now"
       }
@@ -226,9 +226,9 @@ window.SONG_MASTER = {
     },
     "サウダジ": {
       "title": "サウダージ",
-      "artist": "101AM",
-      "album": "秋カフェ J-pop with brazillian & jazzy flavour",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/5156814a7faea41cdabad9c20035b55b/500x500-000000-80-0-0.jpg",
+      "artist": "ポルノグラフィティ",
+      "album": "サウダージ - EP",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/78/f2/bb/78f2bb53-bef0-9ab2-6cc2-7a89af8eb2ac/jacket_SRCL04901B00Z_550.jpg/600x600bb.jpg",
       "en": {
         "title": "saudade"
       }
@@ -928,9 +928,9 @@ window.SONG_MASTER = {
     },
     "unravel": {
       "title": "unravel",
-      "artist": "TK from 凛として時雨",
+      "artist": "ヨルシカ",
       "album": "unravel - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fc/56/26/fc562659-e258-c30e-8dea-2381545a7806/jacket_AICL02706B00Z_550.jpg/600x600bb.jpg"
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/39/72/eb39729f-302e-b75e-7116-b2d88c2cfaff/26UM1IM12728.rgb.jpg/600x600bb.jpg"
     },
     "ヤミタイガル-れるりり": {
       "title": "ヤミタイガール",
@@ -2055,13 +2055,10 @@ window.SONG_MASTER = {
       }
     },
     "アイロニいました": {
-      "title": "ツキミソウ",
-      "artist": "Novelbright",
-      "album": "ツキミソウ - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/39/33/1a/39331a3d-a1e5-f1e8-904e-8be6438e13a3/20UM1IM05202.rgb.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Tsukimiso"
-      }
+      "title": "ランデヴー",
+      "artist": "シャイトープ",
+      "album": "誘拐 / ランデヴー - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5c/a6/7e/5ca67e94-826d-b772-853e-2082a213444b/859759591631_cover.jpg/600x600bb.jpg"
     },
     "サディスティックラブいました": {
       "title": "ロマンティックいか焼き",
@@ -2112,12 +2109,12 @@ window.SONG_MASTER = {
       }
     },
     "ハロハワユいました": {
-      "title": "ドーナツホール (COVER)",
-      "artist": "米津玄師",
-      "album": "YANKEE",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9d/1e/4d/9d1e4da0-f56e-5375-a780-7dd04f06479b/00600406441225.rgb.jpg/600x600bb.jpg",
+      "title": "秒針を噛む",
+      "artist": "ずっと真夜中でいいのに。",
+      "album": "秒針を噛む - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/38/2c/03/382c0375-11db-242e-4bf0-4e2e31380d74/00602567952343.rgb.jpg/600x600bb.jpg",
       "en": {
-        "title": "Donut hole (COVER)"
+        "title": "bite the second hand"
       }
     },
     "？？？-.": {
@@ -2613,13 +2610,10 @@ window.SONG_MASTER = {
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/f9/06/5bf9064c-9e3c-005f-22c8-0ad331a55c84/4547366741339.jpg/600x600bb.jpg"
     },
     "godknows...": {
-      "title": "君がくれた夏",
-      "artist": "家入レオ",
-      "album": "5th Anniversary Best",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/83/3d/f3/833df3eb-081b-fa44-79bf-45b4d9aefa7c/VEATP-34005.jpg/600x600bb.jpg",
-      "en": {
-        "title": "The summer you gave me"
-      }
+      "title": "LOOP",
+      "artist": "SIRUP",
+      "album": "SIRUP EP2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d7/0e/54/d70e54e8-fd86-ecc8-7eb7-106bb130120b/4538182763476_cov.jpg/600x600bb.jpg"
     },
     "気まぐれロマンティック": {
       "title": "気まぐれロマンティック",
@@ -3298,9 +3292,9 @@ window.SONG_MASTER = {
     },
     "サマタイムレコド": {
       "title": "サマータイムレコード",
-      "artist": "莉犬",
-      "album": "サマータイムレコード - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/88/8f/3d/888f3d94-27ae-3e80-ab6b-a2110a6b09a9/22UMGIM95865.rgb.jpg/600x600bb.jpg",
+      "artist": "じん",
+      "album": "MEKAKUCITY M’s 2 ~メカクシティアクターズ・ヴォーカル&サウンド コレクション~",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/67/dc/c1/67dcc184-6816-e260-c391-220746774b46/JK_MekakucityMs2_FIX_JK_1.jpg/600x600bb.jpg",
       "en": {
         "title": "summer time record"
       }

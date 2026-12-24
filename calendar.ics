@@ -6,32 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Milli Orbis イベントカレンダー
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:milli-orbis-a870aed6@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T143500Z
-DTSTART:20261223T103700Z
-DTEND:20261223T123700Z
-SUMMARY:【 #9 VCRSTORY 】助手席、空いてますよ⟡.· 【 夕霧レイ/ミリプロ 】
-URL:https://milli-unishare.pages.dev/#watch=9EPCqeIM-_g
-END:VEVENT
-BEGIN:VEVENT
-UID:milli-orbis-85e2754d@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T143500Z
-DTSTART:20261223T110100Z
-DTEND:20261223T130100Z
-SUMMARY:【 #VCRSTORY🌈Day9 】依頼もらってた釈迦ソードを納品しにいく予定【虹深°ぬふ/ミリプロ】
-URL:https://milli-unishare.pages.dev/#watch=oxzGGIoW1GQ
-END:VEVENT
-BEGIN:VEVENT
-UID:milli-orbis-53c11a84@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T143500Z
-DTSTART:20261223T111600Z
-DTEND:20261223T131600Z
-SUMMARY:【VCR STORY┆DAY 09】素敵な出会いに感謝。MUSIC STORY...【ゆらぎゆら/ミリプロ】
-URL:https://milli-unishare.pages.dev/#watch=h5lNmJ39jaY
-END:VEVENT
-BEGIN:VEVENT
 UID:milli-orbis-96452d72@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T143500Z
+DTSTAMP:20261223T233700Z
 DTSTART:20261224T100000Z
 DTEND:20261224T120000Z
 SUMMARY:【記念歌枠】プチお披露目あり！心を込めて歌います！【鹿乃まほろ/ミリプロ】#鹿乃まほろ誕生日2026
@@ -39,7 +15,7 @@ URL:https://milli-unishare.pages.dev/#watch=bzOtZWpiXS8
 END:VEVENT
 BEGIN:VEVENT
 UID:milli-orbis-35428ca9@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T143500Z
+DTSTAMP:20261223T233700Z
 DTSTART:20261225T110000Z
 DTEND:20261225T130000Z
 SUMMARY:【歌枠】夢がいっぱいだよね┊︎#音ノ乃のの #ののん家
@@ -47,7 +23,7 @@ URL:https://milli-unishare.pages.dev/#watch=HGnJNqgW3X4
 END:VEVENT
 BEGIN:VEVENT
 UID:milli-orbis-5f87bbac@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T143500Z
+DTSTAMP:20261223T233700Z
 DTSTART:20261229T110000Z
 DTEND:20261229T130000Z
 SUMMARY:【📢グッズ情報】誕生日記念グッズが販売中✨
@@ -55,7 +31,7 @@ URL:https://milli-unishare.pages.dev/#watch=V_8Z9GWJRGE
 END:VEVENT
 BEGIN:VEVENT
 UID:milli-orbis-6ff67c75@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T143500Z
+DTSTAMP:20261223T233700Z
 DTSTART:20270111T133000Z
 DTEND:20270111T153000Z
 SUMMARY:【告知】🎄クリスマスコレクション販売中！
@@ -63,7 +39,7 @@ URL:https://milli-unishare.pages.dev/#watch=8F-C9ivtBnE
 END:VEVENT
 BEGIN:VEVENT
 UID:milli-orbis-5e048fd2@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T143500Z
+DTSTAMP:20261223T233700Z
 DTSTART:20270111T143000Z
 DTEND:20270111T163000Z
 SUMMARY:【📢グッズ情報】ミリプロ クリスマスコレクション2026 受注販売受付中🎄
@@ -71,7 +47,7 @@ URL:https://milli-unishare.pages.dev/#watch=1l1YkUzKuXs
 END:VEVENT
 BEGIN:VEVENT
 UID:milli-orbis-3c17c7af@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T143500Z
+DTSTAMP:20261223T233700Z
 DTSTART:20270115T142500Z
 DTEND:20270115T162500Z
 SUMMARY:【📢イラスト技法書発売決定】現在販売中です！✨
@@ -79,7 +55,7 @@ URL:https://milli-unishare.pages.dev/#watch=sNJXQzJShuA
 END:VEVENT
 BEGIN:VEVENT
 UID:milli-orbis-4bc26d6b@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T143500Z
+DTSTAMP:20261223T233700Z
 DTSTART:20270120T145900Z
 DTEND:20270120T165900Z
 SUMMARY:☁眠雲ツクリ 30万人記念グッズ 受注受付中！🔧
@@ -87,7 +63,7 @@ URL:https://milli-unishare.pages.dev/#watch=RjOQyuyucgc
 END:VEVENT
 BEGIN:VEVENT
 UID:milli-orbis-c60e81f3@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T143500Z
+DTSTAMP:20261223T233700Z
 DTSTART:20270228T150000Z
 DTEND:20270228T170000Z
 SUMMARY:【グッズ告知】ミリプロ クリスマスコレクション2026 受注販売受付中🎄
@@ -95,7 +71,7 @@ URL:https://milli-unishare.pages.dev/#watch=fEgXgSBKBWc
 END:VEVENT
 BEGIN:VEVENT
 UID:milli-orbis-a9d393b2@milli-orbis-portal.onrender.com
-DTSTAMP:20261223T143500Z
+DTSTAMP:20261223T233700Z
 DTSTART:20270301T110000Z
 DTEND:20270301T130000Z
 SUMMARY:【雑談】来年の私へ┊︎#音ノ乃のの #ののん家
