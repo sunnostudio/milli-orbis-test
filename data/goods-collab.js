@@ -1,5 +1,6 @@
 // MilliDex 外部コラボ・書籍・プライズ用データ（有志スプレッドシート取り込み 2026-09-06）
 // 2026-09-07追記: ベルハウス製ミリプロ描き下ろしグッズ25件（collab-bellhouse-001〜025）を追加。
+// 2026-12-25追記: アニメイト5件・ベルハウス25件は販売期間終了のため status を soldout（過去アーカイブ）へ変更。
 // ベルハウス規約（第9条4・5号、第11条）のため画像はホットリンクせず null＋自作SVGで代用。
 // goods/current.html・archive.html・mine.html で GOODS と結合して使用。data.js（自動更新）は触らない。
 const GOODS_COLLAB = [
@@ -238,7 +239,7 @@ const GOODS_COLLAB = [
       "rawOrder": "※店舗予約 2026年9月2日 12:00 ～2026年9月23日 23:59",
       "rawShip": "※販売期間 2026年11月6日 ～2026年11月29日"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -268,7 +269,7 @@ const GOODS_COLLAB = [
       "rawOrder": "※店舗予約 2026年9月2日 12:00 ～2026年9月23日 23:59",
       "rawShip": "※販売期間 2026年11月6日 ～2026年11月29日"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -298,7 +299,7 @@ const GOODS_COLLAB = [
       "rawOrder": "※店舗予約 2026年9月2日 12:00 ～2026年9月23日 23:59",
       "rawShip": "※販売期間 2026年11月6日 ～2026年11月29日"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -328,7 +329,7 @@ const GOODS_COLLAB = [
       "rawOrder": "※店舗予約 2026年9月2日 12:00 ～2026年9月23日 23:59",
       "rawShip": "※販売期間 2026年11月6日 ～2026年11月29日"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -358,7 +359,7 @@ const GOODS_COLLAB = [
       "rawOrder": "※店舗予約 2026年9月2日 12:00 ～2026年9月23日 23:59",
       "rawShip": "※販売期間 2026年11月6日 ～2026年11月29日"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -5512,7 +5513,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["甘狼このみ", "ベルハウス", "描き下ろし"],
@@ -5542,7 +5543,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["小廻こま", "ベルハウス", "描き下ろし"],
@@ -5572,7 +5573,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["雨夜リズ", "ベルハウス", "描き下ろし"],
@@ -5602,7 +5603,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["眠雲ツクリ", "ベルハウス", "描き下ろし"],
@@ -5632,7 +5633,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["甘狼このみ", "ベルハウス", "描き下ろし"],
@@ -5662,7 +5663,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["小廻こま", "ベルハウス", "描き下ろし"],
@@ -5692,7 +5693,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["雨夜リズ", "ベルハウス", "描き下ろし"],
@@ -5722,7 +5723,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["眠雲ツクリ", "ベルハウス", "描き下ろし"],
@@ -5752,7 +5753,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["甘狼このみ", "ベルハウス", "描き下ろし"],
@@ -5782,7 +5783,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["小廻こま", "ベルハウス", "描き下ろし"],
@@ -5812,7 +5813,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["雨夜リズ", "ベルハウス", "描き下ろし"],
@@ -5842,7 +5843,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["眠雲ツクリ", "ベルハウス", "描き下ろし"],
@@ -5872,7 +5873,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["甘狼このみ", "ベルハウス", "ぎゅぎゅっと"],
@@ -5902,7 +5903,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["小廻こま", "ベルハウス", "ぎゅぎゅっと"],
@@ -5932,7 +5933,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["雨夜リズ", "ベルハウス", "ぎゅぎゅっと"],
@@ -5962,7 +5963,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["眠雲ツクリ", "ベルハウス", "ぎゅぎゅっと"],
@@ -5992,7 +5993,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["甘狼このみ", "ベルハウス", "ぎゅぎゅっと"],
@@ -6022,7 +6023,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["小廻こま", "ベルハウス", "ぎゅぎゅっと"],
@@ -6052,7 +6053,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["雨夜リズ", "ベルハウス", "ぎゅぎゅっと"],
@@ -6082,7 +6083,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["眠雲ツクリ", "ベルハウス", "ぎゅぎゅっと"],
@@ -6112,7 +6113,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["甘狼このみ", "ベルハウス", "ぎゅぎゅっと"],
@@ -6142,7 +6143,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["小廻こま", "ベルハウス", "ぎゅぎゅっと"],
@@ -6172,7 +6173,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["雨夜リズ", "ベルハウス", "ぎゅぎゅっと"],
@@ -6202,7 +6203,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["眠雲ツクリ", "ベルハウス", "ぎゅぎゅっと"],
@@ -6232,7 +6233,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月7日～（予約受付中・終了日要確認）",
       "rawShip": "2026年11月下旬"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": ["ベルハウス", "描き下ろし"],
