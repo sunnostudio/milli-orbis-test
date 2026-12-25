@@ -274,7 +274,7 @@
     var rest=tlGroups.length-show.length;
     timelineEl.innerHTML=show.map(function(gr){
       return '<div class="timeline-item"><div class="timeline-date">'+gr.key+' <span style="font-weight:700;color:var(--muted)">'+gr.items.length+'件</span></div><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin-top:8px">'+gr.items.map(function(g){
-        var m=g.memberId? MEMBERS.find(function(x){return x.id===g.memberId}):null; var color=m?m.color:"#75b1c0"; var label=m?m.name:(g.memberLabel||"全員");
+        var m=MilliGoods.rep(g); var color=m?m.color:"#75b1c0"; var label=MilliGoods.label(g)||g.memberLabel||"全員";
         var mineSt=""; try{mineSt=JSON.parse(localStorage.getItem("milli-goods-mine")||"{}")[g.id]||""}catch(e){}
         var badge=mineSt==="have"?'<span style="position:absolute;bottom:4px;left:4px;background:var(--accent-deep);color:#fff;font-size:.58rem;font-weight:900;padding:1px 6px;border-radius:999px">持ってる</span>': mineSt==="want"?'<span style="position:absolute;bottom:4px;left:4px;background:#f5a623;color:#fff;font-size:.58rem;font-weight:900;padding:1px 6px;border-radius:999px">欲しい</span>':"";
         return '<div class="card" style="--gc:'+color+';position:relative;overflow:hidden"><a href="'+g.url+'" target="_blank" rel="noopener" style="text-decoration:none;color:inherit"><div style="height:110px;position:relative;background:linear-gradient(160deg, color-mix(in srgb, var(--gc) 18%, #fff), #fff);display:flex;align-items:center;justify-content:center;overflow:hidden">'+(g.image?'<img src="'+g.image+'" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" style="width:100%;height:100%;object-fit:cover;display:block" onerror="this.style.display=\'none\'">':'<span style="color:var(--gc)">'+(GOODS_ICON[g.kind]||"?")+'</span>')+badge+tagHtml(g)+'</div><div style="padding:8px"><div style="font-size:.72rem;font-weight:900;color:var(--gc)">'+label+'</div><div style="font-size:.78rem;font-weight:800;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">'+g.name+'</div><div style="font-size:.68rem;color:var(--muted)">'+fmt(g.period&&g.period.orderFrom)+'</div></div></a></div>';
@@ -289,8 +289,9 @@
     var oshi=""; try{ oshi=localStorage.getItem("milli-oshi")||"";}catch(e){}
     var list=all.filter(function(g){
       if(g.status!=="soldout") return false;
-      if(oshiOnly && oshi && g.memberId!==oshi && g.memberId!=="") return false;
-      if(fm && g.memberId!==fm) return false;
+      var mids=MilliGoods.ids(g);
+      if(oshiOnly && oshi && mids.length && !MilliGoods.has(g,oshi)) return false;
+      if(fm && !MilliGoods.has(g,fm)) return false;
       if(fk && g.kind!==fk) return false;
       if(fc && g.category!==fc) return false;
       if(fs && g.shop!==fs) return false;
@@ -310,7 +311,7 @@
     else renderPage();
   }
   function cardHtml(g){
-    var m=g.memberId? MEMBERS.find(function(x){return x.id===g.memberId}):null; var label=m? m.name: (g.memberLabel||"全員"); var color=m? m.color:"#75b1c0";
+    var m=MilliGoods.rep(g); var label=MilliGoods.label(g)||g.memberLabel||"全員"; var color=m? m.color:"#75b1c0";
     var more='<button type="button" class="goods-more" aria-label="メニュー" data-id="'+g.id+'"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></button>';
     var mineSt=""; try{mineSt=JSON.parse(localStorage.getItem("milli-goods-mine")||"{}")[g.id]||""}catch(e){}
     var mineBadge=mineSt==="have" ? '<span style="position:absolute;bottom:6px;left:6px;background:var(--accent-deep);color:#fff;font-size:.62rem;font-weight:900;padding:2px 6px;border-radius:999px;z-index:1">持ってる</span>' : mineSt==="want" ? '<span style="position:absolute;bottom:6px;left:6px;background:#f5a623;color:#fff;font-size:.62rem;font-weight:900;padding:2px 6px;border-radius:999px;z-index:1">欲しい</span>' : "";

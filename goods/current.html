@@ -270,11 +270,11 @@
   }
   function escAttr(s){ return String(s).replace(/&/g,"&amp;").replace(/\"/g,"&quot;").replace(/</g,"&lt;"); }
   function cardHtml(g){
-    var m=g.memberId? MEMBERS.find(function(x){return x.id===g.memberId}):null;
-    var label=m? m.name : (g.memberLabel||"ミリプロ全員");
+    var m=MilliGoods.rep(g);
+    var label=MilliGoods.label(g) || g.memberLabel || "ミリプロ全員";
     var color=m? m.color : "#75b1c0";
     var oshiLocal=""; try{ oshiLocal=localStorage.getItem("milli-oshi")||"";}catch(e){}
-    var isOshi= oshiLocal && g.memberId===oshiLocal;
+    var isOshi= oshiLocal && MilliGoods.has(g, oshiLocal);
     var dl=daysLeft(g.period && g.period.orderTo);
     var cd="";
     if(dl!==null && g.status!=="soldout"){
@@ -301,8 +301,9 @@
     var oshi=""; try{ oshi=localStorage.getItem("milli-oshi")||"";}catch(e){}
     var list=GOODS_ALL.filter(function(g){
       if(g.status==="soldout") return false;
-      if(oOnly && oshi && g.memberId!==oshi && g.memberId!=="") return false;
-      if(fm && g.memberId!==fm) return false;
+      var mids=MilliGoods.ids(g);
+      if(oOnly && oshi && mids.length && !MilliGoods.has(g,oshi)) return false;
+      if(fm && !MilliGoods.has(g,fm)) return false;
       if(fk && g.kind!==fk) return false;
       if(fc && g.category!==fc) return false;
       if(fs && g.shop!==fs) return false;

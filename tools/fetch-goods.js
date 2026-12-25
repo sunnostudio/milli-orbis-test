@@ -4,6 +4,7 @@
  * - pages through ?limit=250&page=N
  * - parses period from body_html (rawOrder/rawShip) via Japanese date regex
  * - guesses memberId/kind/category from tags/title/handle
+ * - derives memberIds (all talents in options/tags) for multi-talent products
  * - merges into data.js by replacing `const GOODS = [...]` block
  */
 const fs = require("fs");
@@ -25,8 +26,16 @@ const MEMBER_MAP = [
   { id: "rei", names: ["夕霧レイ", "レイ"] },
   { id: "mahoro", names: ["鹿乃まほろ", "まほろ"] },
   { id: "aoi", names: ["海琳あおい", "あおい", "mitama aoi"] },
+  { id: "mayoi", names: ["旋風マヨイ", "マヨイ"] },
   { id: "milchan", names: ["ミリちゃん"] },
 ];
+
+const MEMBER_NAME_TO_ID = new Map();
+const MEMBER_ORDER = new Map();
+MEMBER_MAP.forEach((m, i) => {
+  MEMBER_ORDER.set(m.id, i);
+  for (const n of m.names) if (!MEMBER_NAME_TO_ID.has(n)) MEMBER_NAME_TO_ID.set(n, m.id);
+});
 
 function tagsText(p) {
   // Shopify側が tags を文字列でなく配列で返す商品があるため正規化
@@ -54,6 +63,27 @@ function guessMemberId(p) {
     }
   }
   return "";
+}
+
+function tagsList(p) {
+  if (Array.isArray(p.tags)) return p.tags.map(s => String(s || "").trim()).filter(Boolean);
+  return String(p.tags || "").split(",").map(s => s.trim()).filter(Boolean);
+}
+
+/** 商品に関わるタレントを全員抽出（タレント選択肢 + タグ）。表示順は MEMBER_MAP 準拠 */
+function extractMemberIds(p) {
+  const found = new Set();
+  for (const opt of p.options || []) {
+    for (const v of opt.values || []) {
+      const id = MEMBER_NAME_TO_ID.get(String(v || "").trim());
+      if (id) found.add(id);
+    }
+  }
+  for (const t of tagsList(p)) {
+    const id = MEMBER_NAME_TO_ID.get(t);
+    if (id) found.add(id);
+  }
+  return [...found].sort((a, b) => (MEMBER_ORDER.get(a) ?? 999) - (MEMBER_ORDER.get(b) ?? 999));
 }
 
 const KIND_MAP = [
@@ -180,7 +210,10 @@ function toGoods(p) {
   const oldPrice = p.variants && p.variants[0] && p.variants[0].compare_at_price ? Math.round(parseFloat(p.variants[0].compare_at_price)) : null;
   const image = p.images && p.images[0] ? p.images[0].src : "";
   const url = `https://shop.milpr.com/products/${handle}`;
-  const memberId = guessMemberId(p);
+  const memberIds = extractMemberIds(p);
+  const guessedMemberId = guessMemberId(p);
+  const memberId = memberIds[0] || guessedMemberId;
+  if (!memberIds.length && memberId) memberIds.push(memberId);
   const kind = guessKind(p);
   const category = guessCategory(p);
   const period = parsePeriod(p.body_html || "");
@@ -216,6 +249,7 @@ function toGoods(p) {
     name: title,
     handle,
     memberId,
+    memberIds,
     memberLabel: "",
     kind,
     category,
@@ -251,6 +285,7 @@ async function main() {
 
   let js = fs.readFileSync(DATA_JS, "utf-8");
   // 既存の手直し（担当メンバー表示）を維持：既知IDは memberId/memberLabel を引き継ぎ、新規のみ自動判定を使う
+  // 複数タレント商品は memberIds に含まれる代表者だけを引き継ぐ
   try {
     const m = js.match(/const GOODS = \[[\s\S]*?\];/);
     if (m) {
@@ -260,7 +295,9 @@ async function main() {
       for (const g of goods) {
         const p = prevMap[g.id];
         if (p) {
-          if (p.memberId !== undefined) g.memberId = p.memberId;
+          if (p.memberId !== undefined && (!g.memberIds.length || g.memberIds.includes(p.memberId))) {
+            g.memberId = p.memberId;
+          }
           g.memberLabel = p.memberLabel || "";
         }
       }

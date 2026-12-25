@@ -11,10 +11,11 @@ const MEMBER_JA = {
   konomi: "甘狼このみ", nono: "音ノ乃のの", akubi: "あくび・でもんすぺーど",
   koma: "小廻こま", raco: "音ノ瀬らこ", yura: "ゆらぎゆら",
   nuhu: "虹深°ぬふ", tsukuri: "眠雲ツクリ", liz: "雨夜リズ",
-  rei: "夕霧レイ", mahoro: "鹿乃まほろ", milchan: "ミリちゃん", aoi: "海琳あおい",
+  rei: "夕霧レイ", mahoro: "鹿乃まほろ", aoi: "海琳あおい",
+  mayoi: "旋風マヨイ", milchan: "ミリちゃん",
 };
 // 表示順 (サイトの並びに合わせる)
-const MEMBER_ORDER = ["konomi", "nono", "akubi", "koma", "raco", "yura", "nuhu", "tsukuri", "liz", "rei", "mahoro", "aoi", "milchan"];
+const MEMBER_ORDER = ["konomi", "nono", "akubi", "koma", "raco", "yura", "nuhu", "tsukuri", "liz", "rei", "mahoro", "aoi", "mayoi", "milchan"];
 const JA_SET = new Set(Object.values(MEMBER_JA));
 
 function fmtPrice(n) {
@@ -27,6 +28,9 @@ function goodsMembers(g) {
   const found = new Set();
   if (g.memberId && MEMBER_JA[g.memberId]) found.add(MEMBER_JA[g.memberId]);
   if (g.memberLabel && JA_SET.has(g.memberLabel)) found.add(g.memberLabel);
+  for (const id of g.memberIds || []) {
+    if (MEMBER_JA[id]) found.add(MEMBER_JA[id]);
+  }
   for (const t of g.tags || []) {
     const name = String(t).trim();
     if (JA_SET.has(name)) found.add(name);

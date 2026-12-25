@@ -321,8 +321,9 @@
     var list=allGoods().filter(function(g){ return store[g.id]==="have"; });
     // apply same filters as current
     list=list.filter(function(g){
-      if(of && oshi && g.memberId!==oshi && g.memberId!=="") return false;
-      if(fm && g.memberId!==fm) return false;
+      var mids=MilliGoods.ids(g);
+      if(of && oshi && mids.length && !MilliGoods.has(g,oshi)) return false;
+      if(fm && !MilliGoods.has(g,fm)) return false;
       if(fk && g.kind!==fk) return false;
       if(fc && g.category!==fc) return false;
       if(fs && g.shop!==fs) return false;
@@ -355,11 +356,11 @@
     curList=list; curPage=1; renderPage();
   }
   function cardHtmlMine(g){
-    var m=g.memberId? MEMBERS.find(function(x){return x.id===g.memberId}):null;
+    var m=MilliGoods.rep(g);
     var color=m? m.color:"#75b1c0";
     var st=store[g.id]||"";
     var moreBtn='<button type="button" class="goods-more" aria-label="メニュー" data-id="'+g.id+'"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></button>';
-    return '<div class="card mine-card" style="--gc:'+color+';position:relative" data-id="'+g.id+'"><div style="height:120px;border-radius:12px;overflow:hidden;background:linear-gradient(160deg, color-mix(in srgb, var(--gc) 18%, #fff), #fff);display:flex;align-items:center;justify-content:center;position:relative">'+tile(g)+moreBtn+'</div><div style="font-size:.82rem;font-weight:900;margin-top:6px">'+g.name+'</div><div style="font-size:.72rem;color:var(--muted)">'+(m? m.name: g.memberLabel||"全員")+'・'+(g.category||g.kind)+'</div><div class="mine-actions"><button class="mine-btn '+(st==="have"?'on':'')+'" data-id="'+g.id+'" data-v="have">持ってる</button><button class="mine-btn '+(st==="want"?'on':'')+'" data-id="'+g.id+'" data-v="want">欲しい</button><button class="mine-btn" data-id="'+g.id+'" data-v="">クリア</button></div></div>';
+    return '<div class="card mine-card" style="--gc:'+color+';position:relative" data-id="'+g.id+'"><div style="height:120px;border-radius:12px;overflow:hidden;background:linear-gradient(160deg, color-mix(in srgb, var(--gc) 18%, #fff), #fff);display:flex;align-items:center;justify-content:center;position:relative">'+tile(g)+moreBtn+'</div><div style="font-size:.82rem;font-weight:900;margin-top:6px">'+g.name+'</div><div style="font-size:.72rem;color:var(--muted)">'+(MilliGoods.label(g)||g.memberLabel||"全員")+'・'+(g.category||g.kind)+'</div><div class="mine-actions"><button class="mine-btn '+(st==="have"?'on':'')+'" data-id="'+g.id+'" data-v="have">持ってる</button><button class="mine-btn '+(st==="want"?'on':'')+'" data-id="'+g.id+'" data-v="want">欲しい</button><button class="mine-btn" data-id="'+g.id+'" data-v="">クリア</button></div></div>';
   }
   function renderPage(){
     var show=curList.slice(0, curPage*pageSize);

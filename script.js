@@ -1912,6 +1912,60 @@
   }
 
   /* ============ 最新グッズ ============ */
+  var GOODS_MEMBER_NAME_MAP = null;
+  function goodsMemberIds(g) {
+    if (!g) return [];
+    var valid = {};
+    if (typeof MEMBERS !== "undefined") {
+      MEMBERS.forEach(function (m) { if (m && m.id) valid[m.id] = true; });
+    }
+    var ids = [];
+    function add(id) {
+      if (id && valid[id] && ids.indexOf(id) === -1) ids.push(id);
+    }
+    if (Array.isArray(g.memberIds) && g.memberIds.length) {
+      g.memberIds.forEach(add);
+      if (ids.length) return ids;
+    }
+    if (!GOODS_MEMBER_NAME_MAP) {
+      GOODS_MEMBER_NAME_MAP = {};
+      if (typeof MEMBERS !== "undefined") {
+        MEMBERS.forEach(function (m) { if (m && m.name) GOODS_MEMBER_NAME_MAP[m.name] = m.id; });
+      }
+    }
+    if (Array.isArray(g.tags)) {
+      g.tags.forEach(function (t) {
+        var id = GOODS_MEMBER_NAME_MAP[String(t == null ? "" : t).trim()];
+        if (id) add(id);
+      });
+    }
+    if (!ids.length) add(g.memberId);
+    return ids;
+  }
+  function goodsHasMember(g, id) {
+    return !!id && goodsMemberIds(g).indexOf(id) !== -1;
+  }
+  function goodsRepMember(g) {
+    var ids = goodsMemberIds(g);
+    if (!ids.length) return null;
+    var repId = g && g.memberId && ids.indexOf(g.memberId) !== -1 ? g.memberId : ids[0];
+    return getMember(repId) || null;
+  }
+  function goodsMemberLabel(g) {
+    var ids = goodsMemberIds(g);
+    var rep = goodsRepMember(g);
+    if (!rep) return "";
+    var name = mName(rep);
+    var rest = ids.length - 1;
+    if (rest <= 0) return name;
+    var lang = "ja";
+    try { if (typeof milliLang !== "undefined" && milliLang.get) lang = milliLang.get(); } catch (e) {}
+    return lang === "en" ? name + " +" + rest + " others" : name + "他" + rest + "名";
+  }
+  try {
+    window.MilliGoods = { ids: goodsMemberIds, has: goodsHasMember, rep: goodsRepMember, label: goodsMemberLabel };
+  } catch (e) {}
+
   function goodsTile(g) {
     if (g.image) {
       return '<img src="' + esc(g.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:inherit;" onerror="this.onerror=null;this.src=\'data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text x=%2750%27 y=%2755%27 text-anchor=%27middle%27 font-size=%2720%27 fill=%27%2375b1c0%27>?</text></svg>\'">';
@@ -1938,14 +1992,14 @@
     if (oshiFilterOn()) {
       var oshi = getOshi();
       if (oshi) {
-        var filtered = GOODS.filter(function (g) { return isAvailable(g) && g.memberId === oshi; });
+        var filtered = GOODS.filter(function (g) { return isAvailable(g) && goodsHasMember(g, oshi); });
         // 常設の全員向け（TCG等）は常に含める
-        var permanentAll = GOODS.filter(function (g) { return isAvailable(g) && g.permanent && g.memberId === ""; });
+        var permanentAll = GOODS.filter(function (g) { return isAvailable(g) && g.permanent && goodsMemberIds(g).length === 0; });
         permanentAll.forEach(function (p) { if (filtered.indexOf(p) === -1) filtered.push(p); });
         // 該当タレントの常設ウェルカムボイスがあれば含める（上記で既に memberId===oshi で含まれる）
         // それでも空なら常設全員向けのみを表示
         if (filtered.length === 0) {
-          filtered = permanentAll.length ? permanentAll : GOODS.filter(function (g) { return isAvailable(g) && g.memberId === ""; }).slice(0, 2);
+          filtered = permanentAll.length ? permanentAll : GOODS.filter(function (g) { return isAvailable(g) && goodsMemberIds(g).length === 0; }).slice(0, 2);
         }
         list = filtered;
       }
@@ -1953,8 +2007,8 @@
       list = GOODS.filter(isAvailable);
     }
     box.innerHTML = list.map(function (g) {
-      var m = g.memberId ? getMember(g.memberId) : null;
-      var label = m ? mName(m) : (loc(g, "memberLabel") || T("t.allLabel"));
+      var m = goodsRepMember(g);
+      var label = goodsMemberLabel(g) || loc(g, "memberLabel") || T("t.allLabel");
       var color = m ? m.color : "#75b1c0";
       var old = g.oldPrice ? '<s>¥' + g.oldPrice.toLocaleString("ja-JP") + "</s> " : "";
       return '<a class="goods-card card" href="' + g.url + '" target="_blank" rel="noopener" style="--gc:' + color + '">' +
