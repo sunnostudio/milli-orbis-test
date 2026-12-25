@@ -1737,7 +1737,7 @@ const MEMBERS = [
     birthday: "04-21",
     debut: "2026-10-17",
     catch: "みんなへ幸をお届け！マイペースなウミガメVTuber、海琳あおい",
-    fanName: "かめっこ",
+    fanName: "かめたまっこ",
     fanMark: "🐢🌱",
     calls: "あおいちゃん",
     profile: "マイペースなウミガメVTuber。2026年9月12日にミリプロNOVAへの加入を発表、同年10月17日に初配信。身長155cm（あほ毛なし）。特技は打楽器(なんでも)と裏拍をとること。",
@@ -1775,7 +1775,7 @@ const MEMBERS = [
     en: {
       gen: "MilliPro NOVA",
       catch: "Bringing happiness to everyone! Easygoing turtle VTuber, Mitama Aoi",
-      fanName: "Kamekko",
+      fanName: "Kametamakko",
       calls: "Aoi-chan",
       profile: "Easygoing turtle VTuber. Announced joining MilliPro NOVA on Sep 12, 2026, and debuted on Oct 17, 2026. Height: 155cm (without ahoge). Skilled at percussion (anything) and keeping the offbeat.",
       skills: "Percussion (anything), keeping the offbeat",
@@ -2002,7 +2002,12 @@ const COUNTDOWN = [
   { id: "yura-birthday", label: "ゆらぎゆら 誕生日", date: "2026-11-03T00:00:00", note: "ゆらふぃら、お祝いだ！", url: "yura.html", en: { label: "Yuragi Yura's Birthday", note: "Congratulations, Yurafira!" } },
   { id: "nuhu-birthday", label: "虹深°ぬふ 誕生日", date: "2026-11-30T00:00:00", note: "ぷかぬファミリー、お祝いだ！", url: "nuhu.html", en: { label: "Nijipuka Nuhu's Birthday", note: "Congratulations, Pukanu Family!" } },
   { id: "mahoro-birthday", label: "鹿乃まほろ 誕生日", date: "2026-12-24T00:00:00", note: "鹿友、お祝いだ！", url: "mahoro.html", en: { label: "Kano Mahoro's Birthday", note: "Happy Birthday, Shikayu!" } },
-  { id: "aoi-birthday", label: "海琳あおい 誕生日", date: "2027-04-21T00:00:00", note: "かめっこ、お祝いだ！", url: "aoi.html", en: { label: "Mitama Aoi's Birthday", note: "Happy Birthday, Kamekko!" } }
+  { id: "rei-birthday", label: "夕霧レイ 誕生日", date: "2027-01-30T00:00:00", note: "オペレイター、お祝いだ！", url: "rei.html", en: { label: "Yugiri Ray's Birthday", note: "Happy Birthday, Operator!" } },
+  { id: "konomi-birthday", label: "甘狼このみ 誕生日", date: "2027-02-14T00:00:00", note: "このっ子、お祝いだ！", url: "konomi.html", en: { label: "Amakami Konomi's Birthday", note: "Happy Birthday, Kono-kko!" } },
+  { id: "liz-birthday", label: "雨夜リズ 誕生日", date: "2027-03-19T00:00:00", note: "リズナイト、お祝いだ！", url: "liz.html", en: { label: "Amayo Liz's Birthday", note: "Happy Birthday, Lizknights!" } },
+  { id: "raco-birthday", label: "音ノ瀬らこ 誕生日", date: "2027-04-08T00:00:00", note: "らっ子、お祝いだ！", url: "raco.html", en: { label: "Otonose Raco's Birthday", note: "Happy Birthday, Rakko!" } },
+  { id: "aoi-birthday", label: "海琳あおい 誕生日", date: "2027-04-21T00:00:00", note: "かめたまっこ、お祝いだ！", url: "aoi.html", en: { label: "Mitama Aoi's Birthday", note: "Happy Birthday, Kametamakko!" } },
+  { id: "nono-birthday", label: "音ノ乃のの 誕生日", date: "2027-05-04T00:00:00", note: "ののの隊、お祝いだ！", url: "nono.html", en: { label: "Nono Nono's Birthday", note: "Happy Birthday, Nonono-tai (Nono's Squad)!" } }
 ];
 
 const NEWS = [
@@ -2390,16 +2395,16 @@ const NEWS = [
     date: "2026-10-18",
     tag: "サイト更新",
     title: "海琳あおい オリジナルカーソル配布開始！",
-    desc: "海琳あおいのオリジナルカーソル（Win/Mac/Chromebook 全15種）の配布を開始しました。カーソルページからダウンロード、ヘッダーの「カーソル」からサイト内でも即時切り替えできます。かめっこへ贈る15種をお楽しみください！",
+    desc: "海琳あおいのオリジナルカーソル（Win/Mac/Chromebook 全15種）の配布を開始しました。カーソルページからダウンロード、ヘッダーの「カーソル」からサイト内でも即時切り替えできます。かめたまっこへ贈る15種をお楽しみください！",
     image: "dist/announce/x-cursor-aoi-1600x900.png",
     url: "cursors.html",
-    en: { tag: "Site Update", title: "Mitama Aoi's Original Cursors Now Available!", desc: "15-type cursors for Win/Mac/Chromebook are now available. Download from the cursors page, or switch instantly from the header. A gift of 15 cursors for the Kamekko!" }
+    en: { tag: "Site Update", title: "Mitama Aoi's Original Cursors Now Available!", desc: "15-type cursors for Win/Mac/Chromebook are now available. Download from the cursors page, or switch instantly from the header. A gift of 15 cursors for the Kametamakko!" }
   },
   {
     date: "2026-10-17",
     tag: "重大発表",
     title: "海琳あおい 初配信おめでとう！",
-    desc: "2026年10月17日、海琳あおいの初配信が実施されました！プロフィール・語録・人気動画・誕生日などをサイトに反映済み。かめっこのみんなもお祝いを！",
+    desc: "2026年10月17日、海琳あおいの初配信が実施されました！プロフィール・語録・人気動画・誕生日などをサイトに反映済み。かめたまっこのみんなもお祝いを！",
     image: "",
     url: "aoi.html",
     en: { tag: "Major Announcement", title: "Happy Debut to Mitama Aoi!", desc: "Mitama Aoi's debut stream took place on Oct 17, 2026! Her profile, phrases, featured videos and more are now live on the site. 🐢🌱" }
