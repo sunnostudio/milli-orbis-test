@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-songs.js（変更しないでください） */
 window.SONGS = {
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "official": [
     {
       "id": "Dj9D6ZA2bDo",
@@ -640,7 +640,7 @@ window.SONGS = {
       }
     },
     {
-      "title": "ぼうけんのしょがきえました！／夕霧レイ × 小廻こま（cover）",
+      "title": "ぼうけんのしょがきえました！",
       "key": "ぼうけんのしょがきえました！",
       "urls": [
         {
@@ -655,7 +655,7 @@ window.SONGS = {
         }
       ],
       "en": {
-        "title": "My brain is cleared! / Yugiri Rei × Komaikoma (cover)"
+        "title": "My brain is cleared!"
       }
     },
     {
@@ -3307,10 +3307,18 @@ window.SONGS = {
         },
         {
           "id": "jNeozCn4o_o",
+          "memberId": "mahoro",
+          "publishedAt": "2026-12-25"
+        },
+        {
+          "id": "jNeozCn4o_o",
           "memberId": "raco",
           "publishedAt": "2026-12-24"
         }
-      ]
+      ],
+      "en": {
+        "title": "black christmas"
+      }
     },
     {
       "title": "恋するフォーチュンクッキー",
@@ -3387,6 +3395,22 @@ window.SONGS = {
           "id": "8GrmzSxxJkI",
           "memberId": "liz",
           "publishedAt": "2026-06-27"
+        }
+      ]
+    },
+    {
+      "title": "W/X/Y",
+      "key": "wxy",
+      "urls": [
+        {
+          "id": "lYqiPQ6dSrk",
+          "memberId": "mahoro",
+          "publishedAt": "2026-12-25"
+        },
+        {
+          "id": "lYqiPQ6dSrk",
+          "memberId": "rei",
+          "publishedAt": "2026-12-25"
         }
       ]
     },

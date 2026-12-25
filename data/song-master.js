@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-album-arts.js（変更しないでください） */
 window.SONG_MASTER = {
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "songs": {
     "123": {
       "title": "1・2・3",
@@ -63,12 +63,12 @@ window.SONG_MASTER = {
       }
     },
     "ぼうけんのしょがきえました！": {
-      "title": "花占い",
-      "artist": "Vaundy",
-      "album": "花占い - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/18/71/31/1871315a-3e07-b5a1-e19d-2e404ff73c0b/197189907494.jpg/600x600bb.jpg",
+      "title": "ぼうけんのしょがきえました!",
+      "artist": "WONDERFUL★OPPORTUNITY!",
+      "album": "ワン☆オポ!THE BEST OF BEST!!/ワンダフル☆オポチュニティ! LOVES  鏡音リン・鏡音レン",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/73/cd/f8/73cdf81f-e3a5-64cc-fc5c-09323d0e02eb/QWCE_00504_itunes.png/600x600bb.jpg",
       "en": {
-        "title": "flower fortune telling"
+        "title": "My adventure is cleared!"
       }
     },
     "しんでしまうとはなさけない！": {
@@ -175,9 +175,9 @@ window.SONG_MASTER = {
     },
     "henceforth": {
       "title": "Henceforth",
-      "artist": "Orangestar",
-      "album": "And So Henceforth,",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5c/53/e7/5c53e7bb-43b4-8b85-af49-cb603ceb03df/PCCA_06218_A.jpg/600x600bb.jpg"
+      "artist": "Akuya",
+      "album": "Henceforth - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/a1/b0/79a1b01c-4ba8-d8cd-f624-c44dee43b7dc/5063535037946_cover.jpg/600x600bb.jpg"
     },
     "デビットビット": {
       "title": "デビットビット",
@@ -190,9 +190,9 @@ window.SONG_MASTER = {
     },
     "これから": {
       "title": "これから",
-      "artist": "乃木坂46",
-      "album": "ここにはないもの (Special Edition)",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/cb/91/ae/cb91ae8f-24d7-16b6-374f-322a704cc5cb/4547366595635.jpg/600x600bb.jpg",
+      "artist": "コレサワ",
+      "album": "コレカラー",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/b2/63/32/b26332ff-3199-e549-efa1-54f6996f9f54/CRCP-40522.jpg/600x600bb.jpg",
       "en": {
         "title": "from now"
       }
@@ -256,9 +256,9 @@ window.SONG_MASTER = {
     },
     "おもかげ": {
       "title": "おもかげ",
-      "artist": "林原めぐみ",
-      "album": "Northern lights - EP",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/5a/09/cc/mzi.pbyoqgta.jpg/600x600bb.jpg",
+      "artist": "KG",
+      "album": "Brand New Days",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/65/df/c5/65dfc5d3-8437-3329-c876-08f64f764906/825646279241.jpg/600x600bb.jpg",
       "en": {
         "title": "Omokage"
       }
@@ -1297,9 +1297,9 @@ window.SONG_MASTER = {
     },
     "生きる": {
       "title": "生きる",
-      "artist": "LANA",
+      "artist": "水野あつ",
       "album": "生きる - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/96/fe/3c96fedb-f03b-9192-84e3-d50e5d073a65/ANTCD-A0000021531.jpg/600x600bb.jpg",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/00/38/5f/00385f84-4951-99a1-00d2-3296cd654e79/859757176199_cover.jpg/600x600bb.jpg",
       "en": {
         "title": "live"
       }
@@ -1453,6 +1453,12 @@ window.SONG_MASTER = {
       "artist": "HANA",
       "album": "HANA",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/16/2c/5b162ca7-fd06-103b-c8db-344b24fd2a80/4547366806434.jpg/600x600bb.jpg"
+    },
+    "wxy": {
+      "title": "W / X / Y",
+      "artist": "Tani Yuuki",
+      "album": "W / X / Y - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/dc/42/8f/dc428f6e-602f-30a3-15d3-bea5318ad82b/859756910671_cover.jpg/600x600bb.jpg"
     },
     "ドライフラワacoustic.": {
       "title": "ドライフラワー",
@@ -1923,12 +1929,12 @@ window.SONG_MASTER = {
       }
     },
     "君がいる世界へ一花依世界日本語版": {
-      "title": "かくれんぼ",
-      "artist": "優里",
-      "album": "かくれんぼ - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/53/46/be534605-c062-2cea-0e91-137f517a1e42/079175_J.jpg/600x600bb.jpg",
+      "title": "ブルーアンバー",
+      "artist": "back number",
+      "album": "ブルーアンバー - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/b9/bc/d5b9bc67-dc87-e451-1ccb-67f3e8b77aa6/25UMGIM41036.rgb.jpg/600x600bb.jpg",
       "en": {
-        "title": "hide and seek"
+        "title": "blue amber"
       }
     },
     "メルティランドナイトメア": {
@@ -1941,12 +1947,12 @@ window.SONG_MASTER = {
       }
     },
     "ハイタ": {
-      "title": "マリーゴールド",
-      "artist": "あいみょん",
-      "album": "マリーゴールド - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/67/34/90/67349087-0609-2be4-4963-fd4682ae8c46/190295600341.jpg/600x600bb.jpg",
+      "title": "カワキヲアメク",
+      "artist": "Ado",
+      "album": "Adoの歌ってみたアルバム その2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/84/ff/c184ff11-df0f-1b6d-85c2-939443a3ea4b/26UM1IM45525.rgb.jpg/600x600bb.jpg",
       "en": {
-        "title": "marigold"
+        "title": "Kawakiwoameku"
       }
     },
     "打上花火": {
@@ -2001,12 +2007,12 @@ window.SONG_MASTER = {
       }
     },
     "東京レトロいました": {
-      "title": "ベイビー・アイラブユー",
-      "artist": "TEE",
-      "album": "Baby I Love You",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a6/5d/97/a65d97f9-c02a-0702-305c-72e364e84910/00600406136404.rgb.jpg/600x600bb.jpg",
+      "title": "灯火",
+      "artist": "Vaundy",
+      "album": "strobo",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/09/89/00/09890002-b2de-3637-39b2-f6c2d34d0e93/197189854859.jpg/600x600bb.jpg",
       "en": {
-        "title": "baby i love you"
+        "title": "light"
       }
     },
     "繰り返し一粒いました": {
@@ -2122,9 +2128,9 @@ window.SONG_MASTER = {
     },
     "会心の一撃": {
       "title": "会心の一撃",
-      "artist": "yosugala",
+      "artist": "YOASOBI",
       "album": "会心の一撃 - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/bc/ba/0f/bcba0f7e-4a26-a40f-f2c7-3cccd13f495b/PA00103372_0_153211_jacket.jpg/600x600bb.jpg",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7b/74/12/7b741277-744a-e758-7ca5-67fd3adf6566/199806415856.jpg/600x600bb.jpg",
       "en": {
         "title": "critical blow"
       }
@@ -2229,12 +2235,12 @@ window.SONG_MASTER = {
       }
     },
     "ヒバナ": {
-      "title": "モニタリング",
-      "artist": "DECO*27 & 初音ミク",
-      "album": "モニタリング - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/76/6c/39766c80-c1b8-6e9a-edea-3ee7423448d6/4511820-60460.jpg/600x600bb.jpg",
+      "title": "ヒバナ",
+      "artist": "相宮零",
+      "album": "相宮零/胃腸薬/柘榴/橘優/NORISTRY/雪見 presents PALETTE2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/99/cb/f9/99cbf9a8-3581-c5ab-03d0-86ebc23783ed/QWCE_00685.jpg/600x600bb.jpg",
       "en": {
-        "title": "monitoring"
+        "title": "Hibana"
       }
     },
     "栞": {
@@ -2576,8 +2582,8 @@ window.SONG_MASTER = {
     "ジングルベル🔔": {
       "title": "ジングルベル (オルゴール)",
       "artist": "azuqilin",
-      "album": "赤ちゃんと楽しむクリスマス・オルゴール",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/42/06/ad420614-4753-9675-8f40-eef42335e145/4550797542413_cover.jpg/600x600bb.jpg",
+      "album": "こども向けクリスマスオルゴール ベストソング",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/4d/63/914d6351-9cd9-1026-c2d6-dcf9d900b518/4550797542444_cover.jpg/600x600bb.jpg",
       "en": {
         "title": "Jingle Bells (Music Box)"
       }
@@ -3006,10 +3012,10 @@ window.SONG_MASTER = {
       }
     },
     "お披露目2": {
-      "title": "Habit",
-      "artist": "SEKAI NO OWARI",
-      "album": "Habit - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b9/5c/4b/b95c4bc5-723e-5220-9aea-a32600cebad6/22UMGIM36577.rgb.jpg/600x600bb.jpg"
+      "title": "Butter",
+      "artist": "BTS",
+      "album": "Butter - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d6/fe/92/d6fe9214-3d65-cecf-2290-5e52d5f36279/21UMGIM63543.rgb.jpg/600x600bb.jpg"
     },
     "お披露目3": {
       "title": "高嶺の花子さん",
@@ -3277,9 +3283,9 @@ window.SONG_MASTER = {
     },
     "サマタイムレコド": {
       "title": "サマータイムレコード",
-      "artist": "じん",
-      "album": "MEKAKUCITY M’s 2 ~メカクシティアクターズ・ヴォーカル&サウンド コレクション~",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/67/dc/c1/67dcc184-6816-e260-c391-220746774b46/JK_MekakucityMs2_FIX_JK_1.jpg/600x600bb.jpg",
+      "artist": "莉犬",
+      "album": "サマータイムレコード - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/88/8f/3d/888f3d94-27ae-3e80-ab6b-a2110a6b09a9/22UMGIM95865.rgb.jpg/600x600bb.jpg",
       "en": {
         "title": "summer time record"
       }
