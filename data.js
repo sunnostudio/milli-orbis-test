@@ -50,6 +50,16 @@ const GOODS_ICON = {
 };
 
 const GOODS = [
+  {"id":"nono_1st_cdsingle","name":"[常設販売]音ノ乃のの 1st CD Single「Princess Viral」","handle":"nono_1st_cdsingle","memberId":"nono","memberLabel":"","kind":"clearfile","category":"常設","price":1800,"oldPrice":null,"image":"https://cdn.shopify.com/s/files/1/0741/9215/9010/files/08_CD_e2f8aefd-a249-4a18-8c2a-275ee461c339.png?v=1798126144","url":"https://shop.milpr.com/products/nono_1st_cdsingle","shop":"official","place":"ミリプロオフィシャルショップ","period":{"orderFrom":null,"orderTo":null,"shipFrom":null,"shipTo":null,"rawOrder":null,"rawShip":null},"status":"onSale","permanent":true,"tag":null,"tags":["常設商品","抽選対象商品","音ノ乃のの"],"product_type":"生活雑貨・小物","available":true,"published_at":"2026-12-25T21:18:55+09:00"},
+  {"id":"nono_70_tshirt","name":"音ノ乃のの 『Princess Viral』 Tシャツ","handle":"nono_70_tshirt","memberId":"nono","memberLabel":"","kind":"clearfile","category":"常設","price":4500,"oldPrice":null,"image":"https://cdn.shopify.com/s/files/1/0741/9215/9010/files/01_T_ce38d8d5-3488-4041-a661-0be338d53ecd.png?v=1798126169","url":"https://shop.milpr.com/products/nono_70_tshirt","shop":"official","place":"ミリプロオフィシャルショップ","period":{"orderFrom":"2026-12-25T00:00:00","orderTo":"2027-01-25T23:59:00","shipFrom":"2027-07-01","shipTo":"2027-07-28","rawOrder":"2026年12月25日 〜 2027年1月25日","rawShip":"2027年7月下旬頃まで"},"status":"onSale","permanent":false,"tag":null,"tags":["常設同梱不可","抽選対象商品","音ノ乃のの"],"product_type":"ファッション雑貨・アパレル","available":true,"published_at":"2026-12-25T21:18:54+09:00"},
+  {"id":"nono_70_full","name":"音ノ乃のの 70万人記念グッズ フルセット","handle":"nono_70_full","memberId":"nono","memberLabel":"","kind":"fullset","category":"常設","price":13800,"oldPrice":14100,"image":"https://cdn.shopify.com/s/files/1/0741/9215/9010/files/00_8739709d-0128-4f5d-906e-4885a2b5974f.png?v=1798126117","url":"https://shop.milpr.com/products/nono_70_full","shop":"official","place":"ミリプロオフィシャルショップ","period":{"orderFrom":"2026-12-25T00:00:00","orderTo":"2027-01-25T23:59:00","shipFrom":"2026-12-25T00:00:00","shipTo":"2027-01-25T23:59:00","rawOrder":"2026年12月25日 〜 2027年1月25日","rawShip":"2026年12月25日 〜 2027年1月25日"},"status":"onSale","permanent":false,"tag":null,"tags":["デジタルグッズ","常設同梱不可","抽選対象商品","音ノ乃のの"],"product_type":"フルセット","available":true,"published_at":"2026-12-25T21:18:53+09:00"},
+  {"id":"nono_70_voice","name":"音ノ乃のの 70万人記念グッズ シチュエーションボイス","handle":"nono_70_voice","memberId":"nono","memberLabel":"","kind":"voice","category":"ボイス","price":1000,"oldPrice":null,"image":"https://cdn.shopify.com/s/files/1/0741/9215/9010/files/09_a762cd51-0c8a-4afb-bbe0-71e89217df27.png?v=1798126235","url":"https://shop.milpr.com/products/nono_70_voice","shop":"official","place":"ミリプロオフィシャルショップ","period":{"orderFrom":"2026-12-25T00:00:00","orderTo":"2027-01-25T23:59:00","shipFrom":null,"shipTo":null,"rawOrder":"2026年12月25日 〜 2027年1月25日","rawShip":null},"status":"onSale","permanent":false,"tag":null,"tags":["デジタルグッズ","抽選対象商品","音ノ乃のの"],"product_type":"ボイス","available":true,"published_at":"2026-12-25T21:18:52+09:00"},
+  {"id":"nono_70_diamond_random_kanbadge","name":"音ノ乃のの 70万人記念グッズ ダイヤ型ランダム缶バッジ 全5種","handle":"nono_70_diamond_random_kanbadge","memberId":"nono","memberLabel":"","kind":"badge","category":"常設","price":500,"oldPrice":null,"image":"https://cdn.shopify.com/s/files/1/0741/9215/9010/files/07_07b5f732-9d42-454b-b95b-3e39d2228508.png?v=1798126250","url":"https://shop.milpr.com/products/nono_70_diamond_random_kanbadge","shop":"official","place":"ミリプロオフィシャルショップ","period":{"orderFrom":"2026-12-25T00:00:00","orderTo":"2027-01-25T23:59:00","shipFrom":"2026-12-25T00:00:00","shipTo":"2027-01-25T23:59:00","rawOrder":"2026年12月25日 〜 2027年1月25日","rawShip":"2026年12月25日 〜 2027年1月25日"},"status":"onSale","permanent":false,"tag":null,"tags":["常設同梱不可","抽選対象商品","音ノ乃のの"],"product_type":"バッジ・ピンバッジ","available":true,"published_at":"2026-12-25T21:18:51+09:00"},
+  {"id":"nono_70_random_clearpostcard","name":"音ノ乃のの 70万人記念グッズ ランダムクリアポストカード 全3種","handle":"nono_70_random_clearpostcard","memberId":"nono","memberLabel":"","kind":"card","category":"常設","price":1500,"oldPrice":null,"image":"https://cdn.shopify.com/s/files/1/0741/9215/9010/files/05_73ea605c-d588-4e19-94c3-48aac9f5d425.png?v=1798126283","url":"https://shop.milpr.com/products/nono_70_random_clearpostcard","shop":"official","place":"ミリプロオフィシャルショップ","period":{"orderFrom":"2026-12-25T00:00:00","orderTo":"2027-01-25T23:59:00","shipFrom":"2026-12-25T00:00:00","shipTo":"2027-01-25T23:59:00","rawOrder":"2026年12月25日 〜 2027年1月25日","rawShip":"2026年12月25日 〜 2027年1月25日"},"status":"onSale","permanent":false,"tag":null,"tags":["常設同梱不可","抽選対象商品","音ノ乃のの"],"product_type":"ブロマイド・カード","available":true,"published_at":"2026-12-25T21:18:51+09:00"},
+  {"id":"nono_70_clearfile","name":"音ノ乃のの 70万人記念グッズ クリアファイル","handle":"nono_70_clearfile","memberId":"nono","memberLabel":"","kind":"clearfile","category":"常設","price":800,"oldPrice":null,"image":"https://cdn.shopify.com/s/files/1/0741/9215/9010/files/03_acfabbcb-0465-4880-ac77-bb6ef42b31a9.png?v=1798126370","url":"https://shop.milpr.com/products/nono_70_clearfile","shop":"official","place":"ミリプロオフィシャルショップ","period":{"orderFrom":"2026-12-25T00:00:00","orderTo":"2027-01-25T23:59:00","shipFrom":"2027-07-01","shipTo":"2027-07-28","rawOrder":"2026年12月25日 〜 2027年1月25日","rawShip":"2027年7月下旬頃まで"},"status":"onSale","permanent":false,"tag":null,"tags":["常設同梱不可","抽選対象商品","音ノ乃のの"],"product_type":"生活雑貨・小物","available":true,"published_at":"2026-12-25T21:18:50+09:00"},
+  {"id":"nono_70_acrylicstand","name":"音ノ乃のの 70万人記念グッズ アクリルスタンド","handle":"nono_70_acrylicstand","memberId":"nono","memberLabel":"","kind":"stand","category":"常設","price":1800,"oldPrice":null,"image":"https://cdn.shopify.com/s/files/1/0741/9215/9010/files/02_86e4e1c9-34cc-4e95-ab2c-49066916125a.png?v=1798126303","url":"https://shop.milpr.com/products/nono_70_acrylicstand","shop":"official","place":"ミリプロオフィシャルショップ","period":{"orderFrom":"2026-12-25T00:00:00","orderTo":"2027-01-25T23:59:00","shipFrom":"2027-07-01","shipTo":"2027-07-28","rawOrder":"2026年12月25日 〜 2027年1月25日","rawShip":"2027年7月下旬頃まで"},"status":"onSale","permanent":false,"tag":null,"tags":["常設同梱不可","抽選対象商品","音ノ乃のの"],"product_type":"アクリルグッズ","available":true,"published_at":"2026-12-25T21:18:49+09:00"},
+  {"id":"nono_70_metal_pickkey","name":"音ノ乃のの 70万人記念グッズ メタルピックキーホルダー","handle":"nono_70_metal_pickkey","memberId":"nono","memberLabel":"","kind":"keyholder","category":"常設","price":2200,"oldPrice":null,"image":"https://cdn.shopify.com/s/files/1/0741/9215/9010/files/06_d2e55c82-fd69-4283-b8c5-793e54cd8850.png?v=1798194965","url":"https://shop.milpr.com/products/nono_70_metal_pickkey","shop":"official","place":"ミリプロオフィシャルショップ","period":{"orderFrom":"2026-12-25T00:00:00","orderTo":"2027-01-25T23:59:00","shipFrom":"2027-07-01","shipTo":"2027-07-28","rawOrder":"2026年12月25日 〜 2027年1月25日","rawShip":"2027年7月下旬頃まで"},"status":"onSale","permanent":false,"tag":null,"tags":["常設同梱不可","抽選対象商品","音ノ乃のの"],"product_type":"生活雑貨・小物","available":true,"published_at":"2026-12-25T21:18:48+09:00"},
+  {"id":"nono_70_rubberstrap","name":"音ノ乃のの 70万人記念グッズ ラバーストラップ","handle":"nono_70_rubberstrap","memberId":"nono","memberLabel":"","kind":"clearfile","category":"常設","price":1800,"oldPrice":null,"image":"https://cdn.shopify.com/s/files/1/0741/9215/9010/files/04_3141aa4b-eb34-41c8-9eb0-c9391a2879d3.png?v=1798126329","url":"https://shop.milpr.com/products/nono_70_rubberstrap","shop":"official","place":"ミリプロオフィシャルショップ","period":{"orderFrom":"2026-12-25T00:00:00","orderTo":"2027-01-25T23:59:00","shipFrom":"2027-07-01","shipTo":"2027-07-28","rawOrder":"2026年12月25日 〜 2027年1月25日","rawShip":"2027年7月下旬頃まで"},"status":"onSale","permanent":false,"tag":null,"tags":["常設同梱不可","抽選対象商品","音ノ乃のの"],"product_type":"生活雑貨・小物","available":true,"published_at":"2026-12-25T21:18:47+09:00"},
   {"id":"mahoro_birthday2026_2layer_acrylicpanel","name":"鹿乃まほろ 誕生日記念グッズ 2026 二層アクリルボード","handle":"mahoro_birthday2026_2layer_acrylicpanel","memberId":"mahoro","memberLabel":"","kind":"stand","category":"誕生日記念","price":4500,"oldPrice":null,"image":"https://cdn.shopify.com/s/files/1/0741/9215/9010/files/mahoro_birthday2026_2layer_acrylicpanel_touka_e695d7f4-2388-4073-a930-c0e41ba3907e.png?v=1798019363","url":"https://shop.milpr.com/products/mahoro_birthday2026_2layer_acrylicpanel","shop":"official","place":"ミリプロオフィシャルショップ","period":{"orderFrom":"2026-12-24T00:00:00","orderTo":"2027-01-24T23:59:00","shipFrom":"2027-07-01","shipTo":"2027-07-28","rawOrder":"2026年12月24日 〜 2027年1月24日","rawShip":"2027年7月下旬頃まで"},"status":"onSale","permanent":false,"tag":null,"tags":["常設同梱不可","鹿乃まほろ"],"product_type":"アクリルグッズ","available":true,"published_at":"2026-12-24T19:45:29+09:00"},
   {"id":"mahoro_birthday2026_membercard","name":"鹿乃まほろ 誕生日記念グッズ 2026 鹿友会員証","handle":"mahoro_birthday2026_membercard","memberId":"mahoro","memberLabel":"","kind":"card","category":"誕生日記念","price":1200,"oldPrice":null,"image":"https://cdn.shopify.com/s/files/1/0741/9215/9010/files/mahoro_birthday2026_membercard_touka_d526304f-87e3-4ef4-8dd0-d38a1228ccd5.png?v=1798019358","url":"https://shop.milpr.com/products/mahoro_birthday2026_membercard","shop":"official","place":"ミリプロオフィシャルショップ","period":{"orderFrom":"2026-12-24T00:00:00","orderTo":"2027-01-24T23:59:00","shipFrom":"2027-07-01","shipTo":"2027-07-28","rawOrder":"2026年12月24日 〜 2027年1月24日 ＜発送時期＞ 2027年7月下旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、 別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】","rawShip":"2027年7月下旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、 別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】"},"status":"onSale","permanent":false,"tag":null,"tags":["常設同梱不可","鹿乃まほろ"],"product_type":"ブロマイド・カード","available":true,"published_at":"2026-12-24T19:45:28+09:00"},
   {"id":"mahoro_birthday2026_glitter_acrylickey","name":"鹿乃まほろ 誕生日記念グッズ 2026 グリッターオイル入りスノードーム風キーホルダー","handle":"mahoro_birthday2026_glitter_acrylickey","memberId":"mahoro","memberLabel":"","kind":"stand","category":"誕生日記念","price":2400,"oldPrice":null,"image":"https://cdn.shopify.com/s/files/1/0741/9215/9010/files/mahoro_birthday2026_glitter_acrylickey_touka_e9c44a23-a2c8-4283-af05-8255b198f0a2.png?v=1798019352","url":"https://shop.milpr.com/products/mahoro_birthday2026_glitter_acrylickey","shop":"official","place":"ミリプロオフィシャルショップ","period":{"orderFrom":"2026-12-24T00:00:00","orderTo":"2027-01-24T23:59:00","shipFrom":"2027-07-01","shipTo":"2027-07-28","rawOrder":"2026年12月24日 〜 2027年1月24日","rawShip":"2027年7月下旬頃まで"},"status":"onSale","permanent":false,"tag":null,"tags":["常設同梱不可","鹿乃まほろ"],"product_type":"アクリルグッズ","available":true,"published_at":"2026-12-24T19:45:27+09:00"},
@@ -1997,6 +2007,96 @@ const COUNTDOWN = [
 
 const NEWS = [
   {
+    date: "2026-12-25",
+    tag: "イベント",
+    title: "音ノ乃のの「オンライン1on1トークイベント」開催決定！",
+    desc: "音ノ乃ののとスマートフォンで話せるオンライン1on1トークイベントが2027年3月21日(日)11:00～19:00に開催決定。1枠90秒・Talkport使用で、70万人記念グッズを総額10,000円以上購入した方が対象の先行抽選（3,000円）と、どなたでも1回応募できる一般抽選（4,000円）があります。",
+    image: "https://storage.googleapis.com/studio-design-asset-files/projects/6kq9B6lgap/s-1920x1080_v-frms_webp_de6f6fc6-dc17-4246-a9c3-9ff888c9a05f.png",
+    url: "https://milpr.com/news/1on1_nono",
+    source: "milipro",
+    en: { tag: "Event", title: "Nono Nono's Online 1-on-1 Talk Event Announced!", desc: "Nono Nono will hold an online 1-on-1 talk event on March 21, 2027, from 11:00 to 19:00 JST via Talkport, with 90-second slots. Advance lottery tickets (¥3,000) are open to those who spend ¥10,000 or more on the 700,000-subscriber commemorative goods, while anyone can enter the general lottery (¥4,000) once." }
+  },
+  {
+    date: "2026-12-25",
+    tag: "音楽",
+    title: "音ノ乃のの 1st CD Single『Princess Viral』リリース！",
+    desc: "音ノ乃ののの1st CD Single『Princess Viral』がMillion RECORDSより2026年12月25日に発売。表題曲「Princess Viral」と「pale night」、なみぐるによるRemix、各Instrumentalを含む全5曲を収録し、価格は1,800円（税込）。12月26日0時から各種音楽配信サービスでも配信開始です。",
+    image: "https://storage.googleapis.com/studio-design-asset-files/projects/6kq9B6lgap/s-1920x1080_v-frms_webp_4ddd7ad9-737b-4c20-a574-ab3da66a1cc6.png",
+    url: "https://milpr.com/news/oPoQpfk9",
+    source: "milipro",
+    en: { tag: "Music", title: "Nono Nono's 1st CD Single \"Princess Viral\" Released!", desc: "Released Dec 25, 2026 via Million RECORDS, Nono Nono's first CD single features five tracks: \"Princess Viral,\" \"pale night,\" a namigroove remix, and instrumentals, for ¥1,800. Streaming and downloads begin Dec 26 at midnight JST." }
+  },
+  {
+    date: "2026-12-25",
+    tag: "グッズ",
+    title: "音ノ乃のの 70万人記念グッズ 受注開始！",
+    desc: "YouTubeチャンネル登録者数70万人達成を記念した全8アイテムが受注開始。Tシャツ、アクリルスタンド、ラバーストラップ、クリアファイル、ランダム缶バッジ、ランダムクリアポストカード、メタルピックキーホルダー、シチュエーションボイスが登場し、フルセット購入者にはフレークステッカーをプレゼント。受注期間は2026年12月25日～2027年1月25日、発送は2027年7月下旬頃まで。CD購入者から抽選で100名に直筆サイン入りジャケットが当たるキャンペーンも開催中です。",
+    image: "https://storage.googleapis.com/studio-design-asset-files/projects/6kq9B6lgap/s-1920x1080_v-frms_webp_2921e72e-0072-47dd-8b4d-32ff76904bec.png",
+    url: "https://milpr.com/news/nono_70",
+    source: "milipro",
+    en: { tag: "Goods", title: "Nono Nono 700,000-Subscriber Commemorative Goods Now on Pre-order!", desc: "Eight commemorative items are available to pre-order, including a T-shirt, acrylic stand, rubber strap, clear file, random badges and postcards, metal pick keyholder, and scenario voice. Full-set buyers receive a flake sticker. Orders run Dec 25, 2026 to Jan 25, 2027, with shipping by late July 2027. A campaign also gives 100 CD buyers a chance to win a jacket signed by Nono." }
+  },
+  {
+    date: "2026-12-24",
+    tag: "グッズ",
+    title: "鹿乃まほろ 誕生日記念グッズ 2026 受注開始！",
+    desc: "鹿乃まほろの誕生日を記念した全8アイテムが受注開始。鹿友会員証、二層アクリルボード、グリッターオイル入りスノードーム風キーホルダー、傘マーカー、アクリルスタンド、シチュエーションボイス、ランダム缶バッジ、ランダムクリアポストカードが登場。受注期間は2026年12月24日～2027年1月24日、発送は2027年7月下旬頃まで。フルセット購入者にはミリプロTCGプロモーションカード「鹿乃まほろ」をプレゼントします。",
+    image: "https://storage.googleapis.com/studio-design-asset-files/projects/6kq9B6lgap/s-1920x1080_v-frms_webp_72b46130-9fff-41fe-84ec-62e671fa9637.png",
+    url: "https://milpr.com/news/mahoro_birthday2026",
+    source: "milipro",
+    en: { tag: "Goods", title: "Kano Mahoro Birthday Goods 2026 Now on Pre-order!", desc: "Eight birthday items are available to pre-order, including a Shikayu membership card, two-layer acrylic board, glitter snow-globe-style keyholder, umbrella marker, acrylic stand, scenario voice, random badges, and clear postcards. Pre-orders run Dec 24, 2026 to Jan 24, 2027, with shipping by late July 2027. Full-set buyers receive a MilliPro TCG promo card of Mahoro." }
+  },
+  {
+    date: "2026-12-23",
+    tag: "グッズ",
+    title: "甘狼このみ 4周年記念グッズ 受注開始！",
+    desc: "甘狼このみの活動4周年を記念した全8アイテムが受注開始。3層アクリルボード、両面ダイカットクッション、アクリルスタンド、シチュエーションボイス、ヘアクリップ、2連キーキャップキーホルダー、ランダム缶バッジ、ランダムイラストカードが登場。受注期間は2026年12月23日～2027年1月23日、発送は2027年7月下旬頃まで。フルセット購入者にはステッカーをプレゼントします。",
+    image: "https://storage.googleapis.com/studio-design-asset-files/projects/6kq9B6lgap/s-1920x1080_v-frms_webp_2d04aa21-4e1e-421f-a620-057345493b49.png",
+    url: "https://milpr.com/news/konomi_4th_anniversary",
+    source: "milipro",
+    en: { tag: "Goods", title: "Amakami Konomi 4th Anniversary Goods Now on Pre-order!", desc: "Eight items celebrating Konomi's fourth anniversary are available to pre-order, including a three-layer acrylic board, double-sided die-cut cushion, acrylic stand, scenario voice, hair clip, double keycap keyholder, random badges, and illustration cards. Orders run Dec 23, 2026 to Jan 23, 2027, with shipping by late July 2027. Full-set buyers receive a sticker." }
+  },
+  {
+    date: "2026-12-22",
+    tag: "音楽",
+    title: "眠雲ツクリ 1stシングル「雲上の花」リリース決定！",
+    desc: "眠雲ツクリの1stシングル「雲上の花」をMillion RECORDSよりリリース。黒うさぎが作詞・作曲・編曲・MVアニメーションを担当し、12月22日21時にMV公開、12月23日0時より各種音楽配信サービスで配信開始です。公式Xでは100回以上聴いた方から抽選で30名にCD紙ジャケットが当たるキャンペーンを2027年1月5日まで開催中です。",
+    image: "https://storage.googleapis.com/studio-design-asset-files/projects/6kq9B6lgap/s-2200x1237_v-frms_webp_6b6dd222-e041-4017-825f-59e529976bd4.png",
+    url: "https://milpr.com/news/The-Flower-Above-the-Clouds",
+    source: "milipro",
+    en: { tag: "Music", title: "Nemukumo Tsukuri's 1st Single \"The Flower Above the Clouds\" Announced!", desc: "Nemukumo Tsukuri's first single \"The Flower Above the Clouds\" is released via Million RECORDS, with lyrics, music, arrangement, and MV animation by Kuro Usagi. The MV premiered Dec 22 at 9 PM JST and streaming begins Dec 23 at midnight. On official X, 30 fans who listen 100 times or more can win a paper CD jacket through Jan 5, 2027." }
+  },
+  {
+    date: "2026-12-20",
+    tag: "記念",
+    title: "眠雲ツクリYouTubeチャンネル登録者数が30万人を突破しました！",
+    desc: "2026年12月20日、眠雲ツクリのYouTubeチャンネル登録者数が30万人を突破しました。本人からファンへのメッセージも公開されています。",
+    image: "https://storage.googleapis.com/studio-design-asset-files/projects/6kq9B6lgap/s-1920x1080_v-frms_webp_b9f1c179-943b-4580-99fa-00f207f07c5a.png",
+    url: "https://milpr.com/news/tsukuri30",
+    source: "milipro",
+    en: { tag: "Milestone", title: "Nemukumo Tsukuri's YouTube Channel Reaches 300,000 Subscribers!", desc: "Nemukumo Tsukuri's YouTube channel surpassed 300,000 subscribers on Dec 20, 2026. Her message to fans is also available on the official site." }
+  },
+  {
+    date: "2026-12-20",
+    tag: "グッズ",
+    title: "眠雲ツクリ 30万人記念グッズ 受注開始！",
+    desc: "YouTubeチャンネル登録者数30万人達成を記念した全7アイテムが受注開始。ジオラマアクリルスタンド、NFCタグキーホルダー、レコード風コースター、シャッフル睡眠法ボイス、ブックマーカー、ピックキーホルダー、ランダム缶バッジが登場。受注期間は2026年12月20日～2027年1月20日、発送は2027年7月中旬頃まで。フルセット購入者にはミリプロTCGプロモーションカード「眠雲ツクリ」をプレゼントします。",
+    image: "https://storage.googleapis.com/studio-design-asset-files/projects/6kq9B6lgap/s-1920x1080_v-frms_webp_bb2e5eb5-d379-4b19-b08b-f5c3f93d1d19.png",
+    url: "https://milpr.com/news/tsukuri_30",
+    source: "milipro",
+    en: { tag: "Goods", title: "Nemukumo Tsukuri 300,000-Subscriber Commemorative Goods Now on Pre-order!", desc: "Seven items celebrating Tsukuri's 300,000 YouTube subscribers are available to pre-order, including a diorama acrylic stand, NFC tag keyholder, record-style coaster, shuffle sleep voice, bookmarker, pick keyholder, and random badges. Orders run Dec 20, 2026 to Jan 20, 2027, with shipping by mid-July 2027. Full-set buyers receive a MilliPro TCG promo card of Tsukuri." }
+  },
+  {
+    date: "2026-12-20",
+    tag: "記念",
+    title: "海琳あおいのチャンネル登録者数が20万人を突破しました！",
+    desc: "2026年12月20日、海琳あおいのYouTubeチャンネル登録者数が20万人を突破しました。本人からファンへの感謝のコメントも公開されています。",
+    image: "https://storage.googleapis.com/studio-design-asset-files/projects/6kq9B6lgap/s-3840x2160_v-frms_webp_fe089037-2650-4356-99f8-434028259348.png",
+    url: "https://milpr.com/news/aoi_20",
+    source: "milipro",
+    en: { tag: "Milestone", title: "Mitama Aoi's YouTube Channel Reaches 200,000 Subscribers!", desc: "Mitama Aoi's YouTube channel surpassed 200,000 subscribers on Dec 20, 2026. A thank-you message from Aoi to fans is also available." }
+  },
+  {
     date: "2026-12-19",
     tag: "Milli Unishare",
     title: "Milli Unishare、UI/UX大幅刷新の全体構想を発表",
@@ -2035,6 +2135,16 @@ const NEWS = [
     url: "news/press/milli-unishare-newyear/",
     source: "milliorbis",
     en: { tag: "New Year", title: "Milli Unishare to Launch New Year Countdown “Akeome! Milli Live” on December 26", desc: "Ring in the new year with a favorite song's chorus and a talent's New Year stream. The New Year playlist and site decorations also arrive on December 26." }
+  },
+  {
+    date: "2026-12-11",
+    tag: "グッズ",
+    title: "ミリプロ クリスマスコレクション 2026 受注開始！",
+    desc: "ミリプロ クリスマスコレクション 2026の受注がスタート。ホログラムアクリルスタンド、グリッターオイル入り星型キーホルダー、マグカップ、コルクコースター、デスクマット、ランダムチェキ風カード、ホログラムランダム缶バッジ、クリアファイル、所属タレント全12名のシチュエーションボイスが登場。タレントセット購入者にはミリプロTCGプロモーションカードをプレゼント。受注期間は2026年12月11日～2027年1月11日、発送は2027年7月中旬頃までです。",
+    image: "https://storage.googleapis.com/studio-design-asset-files/projects/6kq9B6lgap/s-1921x1080_v-frms_webp_6c6af990-6ecb-432e-bb0a-3b3cc6fb238f.png",
+    url: "https://milpr.com/news/christmas2026",
+    source: "milipro",
+    en: { tag: "Goods", title: "MilliPro Christmas Collection 2026 Now on Pre-order!", desc: "The MilliPro Christmas Collection 2026 is open for pre-order, featuring hologram acrylic stands, glitter-oil star keyholders, mugs, cork coasters, desk mats, random photo-style cards, hologram random badges, clear files, and scenario voices from all 12 talents. Talent-set buyers receive a MilliPro TCG promo card. Orders run Dec 11, 2026 to Jan 11, 2027, with shipping by mid-July 2027." }
   },
   {
     date: "2026-12-03",
