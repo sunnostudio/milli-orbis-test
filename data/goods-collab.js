@@ -1,6 +1,7 @@
 // MilliDex 外部コラボ・書籍・プライズ用データ（有志スプレッドシート取り込み 2026-09-06）
 // 2026-09-07追記: ベルハウス製ミリプロ描き下ろしグッズ25件（collab-bellhouse-001〜025）を追加。
 // 2026-12-25追記: アニメイト5件・ベルハウス25件は販売期間終了のため status を soldout（過去アーカイブ）へ変更。
+// 2026-12-25追記: eeo・クレーン・OLYMPIA・イオン・虹深°ぬふイラスト本も過去アーカイブ（soldout）へ一括変更。
 // ベルハウス規約（第9条4・5号、第11条）のため画像はホットリンクせず null＋自作SVGで代用。
 // goods/current.html・archive.html・mine.html で GOODS と結合して使用。data.js（自動更新）は触らない。
 const GOODS_COLLAB = [
@@ -117,7 +118,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年10月5日～",
       "rawShip": "各サイトを確認"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -149,7 +150,7 @@ const GOODS_COLLAB = [
       "rawOrder": "2026年9月18日～",
       "rawShip": "-"
     },
-    "status": "upcoming",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -389,7 +390,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了",
       "rawShip": "発送手続き数日後"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -421,7 +422,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了",
       "rawShip": "発送手続き数日後"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -485,7 +486,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了",
       "rawShip": "発送手続き数日後"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -517,7 +518,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了",
       "rawShip": "発送手続き数日後"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -549,7 +550,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了",
       "rawShip": "発送手続き数日後"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -581,7 +582,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常1〜7営業日以内"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -805,7 +806,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -835,7 +836,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -865,7 +866,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -895,7 +896,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -925,7 +926,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -957,7 +958,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -989,7 +990,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -1021,7 +1022,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -1053,7 +1054,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -1085,7 +1086,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -1115,7 +1116,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -1145,7 +1146,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -1175,7 +1176,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -1205,7 +1206,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -1235,7 +1236,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -1265,7 +1266,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -1295,7 +1296,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -1325,7 +1326,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -1355,7 +1356,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -1385,7 +1386,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -1417,7 +1418,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -1449,7 +1450,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -1481,7 +1482,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -1513,7 +1514,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -1545,7 +1546,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -1577,7 +1578,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -1609,7 +1610,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -1865,7 +1866,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -1897,7 +1898,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -1927,7 +1928,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -1959,7 +1960,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -1991,7 +1992,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2023,7 +2024,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2055,7 +2056,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2087,7 +2088,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2119,7 +2120,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2151,7 +2152,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2183,7 +2184,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -2243,7 +2244,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -2273,7 +2274,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -2303,7 +2304,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -2333,7 +2334,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -2363,7 +2364,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2395,7 +2396,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2427,7 +2428,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2459,7 +2460,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2491,7 +2492,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2523,7 +2524,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2555,7 +2556,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2587,7 +2588,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2619,7 +2620,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2651,7 +2652,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2683,7 +2684,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2715,7 +2716,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2747,7 +2748,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2779,7 +2780,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2811,7 +2812,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2843,7 +2844,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2875,7 +2876,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2907,7 +2908,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2939,7 +2940,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -2971,7 +2972,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -3003,7 +3004,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -3035,7 +3036,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -3067,7 +3068,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -3099,7 +3100,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -3131,7 +3132,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -3353,7 +3354,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -3417,7 +3418,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -3447,7 +3448,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -3477,7 +3478,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -3507,7 +3508,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -3537,7 +3538,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -3567,7 +3568,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -3597,7 +3598,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -3627,7 +3628,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -3657,7 +3658,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -3687,7 +3688,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -3717,7 +3718,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -3747,7 +3748,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -3777,7 +3778,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -3807,7 +3808,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -3839,7 +3840,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -3871,7 +3872,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -3903,7 +3904,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -3935,7 +3936,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -3967,7 +3968,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -3997,7 +3998,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -4027,7 +4028,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -4057,7 +4058,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -4087,7 +4088,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -4147,7 +4148,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -4177,7 +4178,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -4207,7 +4208,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -4237,7 +4238,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -4267,7 +4268,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -4299,7 +4300,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -4331,7 +4332,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -4363,7 +4364,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -4395,7 +4396,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -4427,7 +4428,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -4457,7 +4458,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -4489,7 +4490,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -4521,7 +4522,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -4585,7 +4586,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -4647,7 +4648,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -4677,7 +4678,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -4707,7 +4708,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -4737,7 +4738,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -4767,7 +4768,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -4797,7 +4798,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -4827,7 +4828,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -4857,7 +4858,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -4887,7 +4888,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -4919,7 +4920,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -4951,7 +4952,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -4983,7 +4984,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -5015,7 +5016,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -5047,7 +5048,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -5079,7 +5080,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -5111,7 +5112,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -5143,7 +5144,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -5175,7 +5176,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -5207,7 +5208,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -5237,7 +5238,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -5267,7 +5268,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [],
@@ -5297,7 +5298,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
@@ -5329,7 +5330,7 @@ const GOODS_COLLAB = [
       "rawOrder": "無くなり次第終了?",
       "rawShip": "通常入金後4～5週間"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
     "tag": null,
     "tags": [
