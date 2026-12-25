@@ -1,38 +1,41 @@
 {
-  "updatedAt": "2026-12-24T23:19:40.983Z",
+  "updatedAt": "2026-12-25T14:28:43.238Z",
   "streams": [
-    {
-      "id": "DVX-Qc1jp-A",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "title": "【重大告知アリ】聖なる夜にかわいいサンタが大集合！🎁わくわくクリスマスプレゼント交換会！",
-      "thumb": "https://i.ytimg.com/vi/DVX-Qc1jp-A/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-25T10:00:00Z",
-      "status": "upcoming",
-      "en": {
-        "title": "[Important Announcement] Cute Santas gather together on the holy night! 🎁Exciting Christmas gift exchange event!"
-      }
-    },
-    {
-      "id": "HGnJNqgW3X4",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "title": "【歌枠】夢がいっぱいだよね┊︎#音ノ乃のの #ののん家",
-      "thumb": "https://i.ytimg.com/vi/HGnJNqgW3X4/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-25T11:00:00Z",
-      "status": "upcoming",
-      "en": {
-        "title": "[Song frame] I have so many dreams┊︎ #Otononono #Nononya"
-      }
-    },
     {
       "id": "U36b4gyhw_g",
       "memberId": "yura",
       "member": "ゆらぎゆら",
       "title": "【VCR STORY┆DAY 11】10億争奪戦！？メカニックでクリパ🎄仕事もする！【ゆらぎゆら/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/U36b4gyhw_g/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-25T11:45:00Z",
-      "status": "upcoming"
+      "scheduledStartTime": "2026-12-25T11:43:58Z",
+      "status": "live",
+      "en": {
+        "title": "[VCR STORY┆DAY 11] Battle for 1 billion! ? I also work as a mechanic at Kripa🎄! [Yuragiyura/Millipro]"
+      }
+    },
+    {
+      "id": "ulPey7oOG30",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "title": "【 #VCRSTORY🌈Day10 】メリーーーーークリスマス！！！！！【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/ulPey7oOG30/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-25T12:29:52Z",
+      "status": "live",
+      "en": {
+        "title": "[#VCRSTORY🌈Day10] Merry Christmas! ! ! ! ! [Rainbow deep °nufu/Millipro]"
+      }
+    },
+    {
+      "id": "vTVjYqTVloc",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 #11 VCRSTORY 】メリクリ！！！！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/vTVjYqTVloc/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-25T13:01:38Z",
+      "status": "live",
+      "en": {
+        "title": "[#11 VCRSTORY] Merikuri! ! ! ! ⟡.· [Rei Yugiri/MilliPro]"
+      }
     },
     {
       "id": "V_8Z9GWJRGE",
@@ -95,6 +98,30 @@
       }
     },
     {
+      "id": "RsIbtUZ-pjM",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "title": "【📢お知らせ】音ノ乃のの 70万人記念グッズの受注を開始しました🎧🤍",
+      "thumb": "https://i.ytimg.com/vi/RsIbtUZ-pjM/hqdefault.jpg",
+      "scheduledStartTime": "2027-01-25T14:59:00Z",
+      "status": "upcoming",
+      "en": {
+        "title": "[📢Notice] We have started accepting orders for Otonono 700,000 people commemorative goods 🎧🤍"
+      }
+    },
+    {
+      "id": "mZGhI61_fHQ",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "title": "【📢お知らせ】音ノ乃のの 1st CD Single「Princess Viral」の販売を開始しました💿",
+      "thumb": "https://i.ytimg.com/vi/mZGhI61_fHQ/hqdefault.jpg",
+      "scheduledStartTime": "2027-01-25T14:59:00Z",
+      "status": "upcoming",
+      "en": {
+        "title": "[📢Notice] Otonono's 1st CD Single \"Princess Viral\" is now on sale💿"
+      }
+    },
+    {
       "id": "fEgXgSBKBWc",
       "memberId": "rei",
       "member": "夕霧レイ",
@@ -121,6 +148,214 @@
   ],
   "videos": [
     {
+      "id": "mZGhI61_fHQ",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "channelTitle": "音ノ乃のの / NononoNono",
+      "title": "【📢お知らせ】音ノ乃のの 1st CD Single「Princess Viral」の販売を開始しました💿",
+      "thumb": "https://i.ytimg.com/vi/mZGhI61_fHQ/hqdefault.jpg?v=6b2e7d96",
+      "publishedAt": "2026-12-25T14:28:38Z",
+      "live": false,
+      "en": {
+        "title": "[📢Notice] Otonono's 1st CD Single \"Princess Viral\" is now on sale💿"
+      }
+    },
+    {
+      "id": "SEB-_zfTnvc",
+      "memberId": "liz",
+      "member": "雨夜リズ",
+      "channelTitle": "雨夜リズ / Amayo Liz",
+      "title": "【サンリオ パーティランド】クリスマスはこまつくりーずでげーむでしょ【眠雲ツクリ/小廻こま/雨夜リズ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/SEB-_zfTnvc/hqdefault.jpg?v=6b2de159",
+      "publishedAt": "2026-12-25T14:23:16Z",
+      "live": false,
+      "en": {
+        "title": "[Sanrio Partyland] Christmas is a top-notch cream game, right? [Nemugumo Tsukuri/Komawari Koma/Ameya Liz/Millipro]"
+      }
+    },
+    {
+      "id": "RsIbtUZ-pjM",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "channelTitle": "音ノ乃のの / NononoNono",
+      "title": "【📢お知らせ】音ノ乃のの 70万人記念グッズの受注を開始しました🎧🤍",
+      "thumb": "https://i.ytimg.com/vi/RsIbtUZ-pjM/hqdefault.jpg?v=6b2e7c50",
+      "publishedAt": "2026-12-25T14:23:10Z",
+      "live": false,
+      "en": {
+        "title": "[📢Notice] We have started accepting orders for Otonono 700,000 people commemorative goods 🎧🤍"
+      }
+    },
+    {
+      "id": "_jdLxcnWbKo",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "【メン限】らこサンタからプレゼントがあります！🎁【音ノ瀬らこ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/_jdLxcnWbKo/hqdefault.jpg",
+      "publishedAt": "2026-12-25T14:22:14Z",
+      "live": false,
+      "en": {
+        "title": "[Men only] Rako Santa has a present for you! 🎁 [Rako Otonose/MilliPro]"
+      }
+    },
+    {
+      "id": "H4Bp7VdDuYA",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
+      "title": "ねぇねぇ、ケーキ作ったから一緒に食べよ？",
+      "thumb": "https://i.ytimg.com/vi/H4Bp7VdDuYA/hqdefault.jpg?v=6b2e53b6",
+      "publishedAt": "2026-12-25T13:06:03Z",
+      "live": false,
+      "en": {
+        "title": "Hey, I made a cake, so let's eat it together."
+      }
+    },
+    {
+      "id": "HGnJNqgW3X4",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "channelTitle": "音ノ乃のの / NononoNono",
+      "title": "【歌枠】夢がいっぱいだよね┊︎#音ノ乃のの #ののん家",
+      "thumb": "https://i.ytimg.com/vi/HGnJNqgW3X4/hqdefault.jpg",
+      "publishedAt": "2026-12-25T13:02:06Z",
+      "live": false,
+      "en": {
+        "title": "[Song frame] I have so many dreams┊︎ #Otononono #Nononya"
+      }
+    },
+    {
+      "id": "vTVjYqTVloc",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 #11 VCRSTORY 】メリクリ！！！！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/vTVjYqTVloc/hqdefault.jpg?v=6b2e52b9",
+      "publishedAt": "2026-12-25T13:01:38Z",
+      "live": false,
+      "en": {
+        "title": "[#11 VCRSTORY] Merikuri! ! ! ! ⟡.· [Rei Yugiri/MilliPro]"
+      }
+    },
+    {
+      "id": "8OTeh_tXfc8",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "【雑談】ブラッククリスマス～！！🎅🖤【音ノ瀬らこ /あくび・でもんすぺーど】",
+      "thumb": "https://i.ytimg.com/vi/8OTeh_tXfc8/hqdefault.jpg",
+      "publishedAt": "2026-12-25T12:37:31Z",
+      "live": true,
+      "en": {
+        "title": "[Chat] Black Christmas! ! 🎅🖤 [Rako Otonose / Yawn/Monster Speed]"
+      }
+    },
+    {
+      "id": "ulPey7oOG30",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【 #VCRSTORY🌈Day10 】メリーーーーークリスマス！！！！！【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/ulPey7oOG30/hqdefault.jpg?v=6b2e5f3a",
+      "publishedAt": "2026-12-25T12:29:52Z",
+      "live": false,
+      "en": {
+        "title": "[#VCRSTORY🌈Day10] Merry Christmas! ! ! ! ! [Rainbow deep °nufu/Millipro]"
+      }
+    },
+    {
+      "id": "jNeozCn4o_o",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "ブラッククリスマス / 音ノ瀬らこ＆あくび・でもんすぺーど (cover)",
+      "thumb": "https://i.ytimg.com/vi/jNeozCn4o_o/hqdefault.jpg",
+      "publishedAt": "2026-12-25T12:00:09Z",
+      "live": false,
+      "en": {
+        "title": "Black Christmas / Rako Otonose & Yawn Monster Speed (cover)"
+      }
+    },
+    {
+      "id": "U36b4gyhw_g",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 11】10億争奪戦！？メカニックでクリパ🎄仕事もする！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/U36b4gyhw_g/hqdefault.jpg?v=6b2d74bd",
+      "publishedAt": "2026-12-25T11:43:58Z",
+      "live": false,
+      "en": {
+        "title": "[VCR STORY┆DAY 11] Battle for 1 billion! ? I also work as a mechanic at Kripa🎄! [Yuragiyura/Millipro]"
+      }
+    },
+    {
+      "id": "lYqiPQ6dSrk",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "W/X/Y / 夕霧レイ(cover)",
+      "thumb": "https://i.ytimg.com/vi/lYqiPQ6dSrk/hqdefault.jpg",
+      "publishedAt": "2026-12-25T11:30:11Z",
+      "live": false,
+      "en": {
+        "title": "W/X/Y / Yugiri Rei (cover)"
+      }
+    },
+    {
+      "id": "DVX-Qc1jp-A",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【重大告知アリ】聖なる夜にかわいいサンタが大集合！🎁わくわくクリスマスプレゼント交換会！",
+      "thumb": "https://i.ytimg.com/vi/DVX-Qc1jp-A/hqdefault.jpg",
+      "publishedAt": "2026-12-25T11:25:15Z",
+      "live": false,
+      "en": {
+        "title": "[Important Announcement] Cute Santas gather together on the holy night! 🎁Exciting Christmas gift exchange event!"
+      }
+    },
+    {
+      "id": "roM7m61xk98",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "『ロミオとシンデレラ』4人で歌ってみた【音ノ瀬らこ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/roM7m61xk98/hqdefault.jpg",
+      "publishedAt": "2026-12-25T09:00:35Z",
+      "live": false,
+      "en": {
+        "title": "“Romeo and Cinderella” 4 people sang together [Rako Otonose/MilliPro]"
+      }
+    },
+    {
+      "id": "RCqhURuhnIk",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラ】掘って逃げ切れ！採掘鬼ごっこ！【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/RCqhURuhnIk/hqdefault.jpg",
+      "publishedAt": "2026-12-25T09:00:23Z",
+      "live": false,
+      "en": {
+        "title": "[Minecraft] Dig and escape! Mining tag game! [#MilliPro]"
+      }
+    },
+    {
+      "id": "IjUVxjmwp9g",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
+      "title": "クリスマスなので・・・ケーキをつくるぞ～～～！！！🍰",
+      "thumb": "https://i.ytimg.com/vi/IjUVxjmwp9g/hqdefault.jpg",
+      "publishedAt": "2026-12-25T07:22:41Z",
+      "live": false,
+      "en": {
+        "title": "Since it's Christmas...I'm going to make a cake! ! ! 🍰"
+      }
+    },
+    {
       "id": "Sk2L0lVY4Sw",
       "memberId": "yura",
       "member": "ゆらぎゆら",
@@ -132,16 +367,6 @@
       "en": {
         "title": "[VCR STORY┆DAY 10] Merikuri Live 🎄 How good is your gacha luck...! [Yuragiyura/Millipro]"
       }
-    },
-    {
-      "id": "U36b4gyhw_g",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 11】10億争奪戦！？メカニックでクリパ🎄仕事もする！【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/U36b4gyhw_g/hqdefault.jpg?v=6b2d74bd",
-      "publishedAt": "2026-12-24T19:35:49Z",
-      "live": false
     },
     {
       "id": "vtbO0ssSb4I",
@@ -190,19 +415,6 @@
       "title": "【歌枠】メリークリスマスイブ～！48万人耐久🎅🎄【音ノ瀬らこ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/sQy-OixJy5Q/hqdefault.jpg",
       "publishedAt": "2026-12-24T15:23:36Z",
-      "live": false,
-      "en": {
-        "title": "[Song frame] Merry Christmas Eve! 480,000 people endurance 🎅🎄 [Rako Otonose/MilliPro]"
-      }
-    },
-    {
-      "id": "LKIOxCMckLQ",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【歌枠】メリークリスマスイブ～！48万人耐久🎅🎄【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/LKIOxCMckLQ/hqdefault.jpg?v=6b2d38d5",
-      "publishedAt": "2026-12-24T15:23:01Z",
       "live": false,
       "en": {
         "title": "[Song frame] Merry Christmas Eve! 480,000 people endurance 🎅🎄 [Rako Otonose/MilliPro]"
@@ -261,19 +473,6 @@
       }
     },
     {
-      "id": "DVX-Qc1jp-A",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【重大告知アリ】聖なる夜にかわいいサンタが大集合！🎁わくわくクリスマスプレゼント交換会！",
-      "thumb": "https://i.ytimg.com/vi/DVX-Qc1jp-A/hqdefault.jpg?v=6b2d053e",
-      "publishedAt": "2026-12-24T11:42:51Z",
-      "live": false,
-      "en": {
-        "title": "[Important Announcement] Cute Santas gather together on the holy night! 🎁Exciting Christmas gift exchange event!"
-      }
-    },
-    {
       "id": "bzOtZWpiXS8",
       "memberId": "mahoro",
       "member": "鹿乃まほろ",
@@ -326,19 +525,6 @@
       }
     },
     {
-      "id": "h-RpA9aPHHc",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【最近shortsの投稿少なくない？】『あいしていたのに』歌ってみた【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/h-RpA9aPHHc/hqdefault.jpg",
-      "publishedAt": "2026-12-24T09:07:32Z",
-      "live": false,
-      "en": {
-        "title": "[Are there not many posts about shorts lately? ] I tried singing “I loved you” [Rako Otonose/MilliPro]"
-      }
-    },
-    {
       "id": "S-Qr44e3r60",
       "memberId": "koma",
       "member": "小廻こま",
@@ -350,160 +536,44 @@
       "en": {
         "title": "[With all my heart] I tried singing Mile Stone! Thank you for the 2nd anniversary since the start of our activities! [Komakoma/MilliPro]"
       }
-    },
-    {
-      "id": "fqipO3ZuQDQ",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "質問を隠したらとんでもない回答が返ってきた！？【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/fqipO3ZuQDQ/hqdefault.jpg",
-      "publishedAt": "2026-12-24T09:00:09Z",
-      "live": false,
-      "en": {
-        "title": "When I hid the question, I got an incredible answer! ? [#MilliPro]"
-      }
-    },
-    {
-      "id": "jNeozCn4o_o",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "ブラッククリスマス / 音ノ瀬らこ＆あくび・でもんすぺーど (cover)",
-      "thumb": "https://i.ytimg.com/vi/jNeozCn4o_o/hqdefault.jpg",
-      "publishedAt": "2026-12-24T02:35:02Z",
-      "live": false
-    },
-    {
-      "id": "ELOOukpRGqg",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【記念雑談】お誕生日カウントダウン！最初にお祝いしてくれる？【鹿乃まほろ/ミリプロ】#鹿乃まほろ誕生日2026",
-      "thumb": "https://i.ytimg.com/vi/ELOOukpRGqg/hqdefault.jpg",
-      "publishedAt": "2026-12-23T18:45:16Z",
-      "live": true,
-      "en": {
-        "title": "[Commemorative chat] Birthday countdown! Can you congratulate me first? [Mahoro Kano/MilliPro] #Mahoro Kano Birthday 2026"
-      }
-    },
-    {
-      "id": "h5lNmJ39jaY",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 09】素敵な出会いに感謝。MUSIC STORY...【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/h5lNmJ39jaY/hqdefault.jpg",
-      "publishedAt": "2026-12-23T18:44:43Z",
-      "live": false,
-      "en": {
-        "title": "[VCR STORY┆DAY 09] Thank you for the wonderful encounter. MUSIC STORY... [Yuragiyura/MilliPro]"
-      }
-    },
-    {
-      "id": "oxzGGIoW1GQ",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "【 #VCRSTORY🌈Day9 】依頼もらってた釈迦ソードを納品しにいく予定【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/oxzGGIoW1GQ/hqdefault.jpg",
-      "publishedAt": "2026-12-23T18:32:01Z",
-      "live": false,
-      "en": {
-        "title": "[#VCRSTORY🌈Day9] I am planning to deliver the Shaka Sword that I received a request from [Niji Fuka ° Nufu/MilliPro]"
-      }
-    },
-    {
-      "id": "9EPCqeIM-_g",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 #9 VCRSTORY 】助手席、空いてますよ⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/9EPCqeIM-_g/hqdefault.jpg",
-      "publishedAt": "2026-12-23T18:22:58Z",
-      "live": false,
-      "en": {
-        "title": "[#9 VCRSTORY] The passenger seat is empty⟡. · [Rei Yugiri/MilliPro]"
-      }
-    },
-    {
-      "id": "4hOMgsvtio8",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【#VCRSTORY】後半戦！救急隊れっつご～【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/4hOMgsvtio8/hqdefault.jpg",
-      "publishedAt": "2026-12-23T14:30:48Z",
-      "live": false,
-      "en": {
-        "title": "[#VCRSTORY] Second half! Ambulance Lettugo ~ [Mahoro Kano/MilliPro]"
-      }
-    },
-    {
-      "id": "tbIRzPOq6fE",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "【#甘狼このみ4周年】お披露目とケーキと雑談と感謝。",
-      "thumb": "https://i.ytimg.com/vi/tbIRzPOq6fE/hqdefault.jpg",
-      "publishedAt": "2026-12-23T12:33:46Z",
-      "live": true,
-      "en": {
-        "title": "[#AmarouKonomi 4th Anniversary] Announcement, cake, chat, and gratitude."
-      }
-    },
-    {
-      "id": "J7Khr590nZk",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "なにやってもうまくいかない / 甘狼このみ feat.もふまる（cover）",
-      "thumb": "https://i.ytimg.com/vi/J7Khr590nZk/hqdefault.jpg",
-      "publishedAt": "2026-12-23T12:30:08Z",
-      "live": false,
-      "en": {
-        "title": "No matter what I try, it won't work / Konomi Amaro feat. Mofumaru (cover)"
-      }
-    },
-    {
-      "id": "UlHJKirs2QQ",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【マイクラリレー2026】極寒の世界で合流できるまで終われません！氷点下の世界が過酷すぎたｗｗｗ",
-      "thumb": "https://i.ytimg.com/vi/UlHJKirs2QQ/hqdefault.jpg",
-      "publishedAt": "2026-12-23T10:37:38Z",
-      "live": false,
-      "en": {
-        "title": "[Minecraft Relay 2026] It won't end until we can meet up in this extremely cold world! The sub-zero world was too harsh lol"
-      }
-    },
-    {
-      "id": "-ED-fYwWpiQ",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "【マイクラ】4周年記念！1223万円稼ぐまで終われない・・・・だと！？！？！？【#あまかみらいぶ】",
-      "thumb": "https://i.ytimg.com/vi/-ED-fYwWpiQ/hqdefault.jpg",
-      "publishedAt": "2026-12-23T09:49:11Z",
-      "live": false,
-      "en": {
-        "title": "[Minecraft] 4th anniversary! It won't end until I earn 12.23 million yen...! ? ! ? ! ? [#Amakamirive]"
-      }
-    },
-    {
-      "id": "HGnJNqgW3X4",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "channelTitle": "音ノ乃のの / NononoNono",
-      "title": "【歌枠】夢がいっぱいだよね┊︎#音ノ乃のの #ののん家",
-      "thumb": "https://i.ytimg.com/vi/HGnJNqgW3X4/hqdefault.jpg?v=6b2b92bc",
-      "publishedAt": "2026-12-23T09:22:02Z",
-      "live": false,
-      "en": {
-        "title": "[Song frame] I have so many dreams┊︎ #Otononono #Nononya"
-      }
     }
   ],
-  "live": []
+  "live": [
+    {
+      "id": "U36b4gyhw_g",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【VCR STORY┆DAY 11】10億争奪戦！？メカニックでクリパ🎄仕事もする！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/U36b4gyhw_g/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-25T11:43:58Z",
+      "status": "live",
+      "en": {
+        "title": "[VCR STORY┆DAY 11] Battle for 1 billion! ? I also work as a mechanic at Kripa🎄! [Yuragiyura/Millipro]"
+      }
+    },
+    {
+      "id": "ulPey7oOG30",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "title": "【 #VCRSTORY🌈Day10 】メリーーーーークリスマス！！！！！【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/ulPey7oOG30/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-25T12:29:52Z",
+      "status": "live",
+      "en": {
+        "title": "[#VCRSTORY🌈Day10] Merry Christmas! ! ! ! ! [Rainbow deep °nufu/Millipro]"
+      }
+    },
+    {
+      "id": "vTVjYqTVloc",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 #11 VCRSTORY 】メリクリ！！！！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/vTVjYqTVloc/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-25T13:01:38Z",
+      "status": "live",
+      "en": {
+        "title": "[#11 VCRSTORY] Merikuri! ! ! ! ⟡.· [Rei Yugiri/MilliPro]"
+      }
+    }
+  ]
 }

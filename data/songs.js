@@ -3307,11 +3307,6 @@ window.SONGS = {
         },
         {
           "id": "jNeozCn4o_o",
-          "memberId": "mahoro",
-          "publishedAt": "2026-12-25"
-        },
-        {
-          "id": "jNeozCn4o_o",
           "memberId": "raco",
           "publishedAt": "2026-12-24"
         }
@@ -3395,22 +3390,6 @@ window.SONGS = {
           "id": "8GrmzSxxJkI",
           "memberId": "liz",
           "publishedAt": "2026-06-27"
-        }
-      ]
-    },
-    {
-      "title": "W/X/Y",
-      "key": "wxy",
-      "urls": [
-        {
-          "id": "lYqiPQ6dSrk",
-          "memberId": "mahoro",
-          "publishedAt": "2026-12-25"
-        },
-        {
-          "id": "lYqiPQ6dSrk",
-          "memberId": "rei",
-          "publishedAt": "2026-12-25"
         }
       ]
     },

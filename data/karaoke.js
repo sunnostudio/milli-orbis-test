@@ -38,7 +38,7 @@ window.KARAOKE = [
     "memberId": "nono",
     "publishedAt": "2026-12-23",
     "title": "【歌枠】夢がいっぱいだよね┊︎#音ノ乃のの #ののん家",
-    "duration": 5486,
+    "duration": 5485,
     "songs": [],
     "en": {
       "title": "[Song frame] I have so many dreams┊︎ #Otononono #Nononya"

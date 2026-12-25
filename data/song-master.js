@@ -175,9 +175,9 @@ window.SONG_MASTER = {
     },
     "henceforth": {
       "title": "Henceforth",
-      "artist": "Akuya",
-      "album": "Henceforth - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/a1/b0/79a1b01c-4ba8-d8cd-f624-c44dee43b7dc/5063535037946_cover.jpg/600x600bb.jpg"
+      "artist": "Orangestar",
+      "album": "And So Henceforth,",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5c/53/e7/5c53e7bb-43b4-8b85-af49-cb603ceb03df/PCCA_06218_A.jpg/600x600bb.jpg"
     },
     "デビットビット": {
       "title": "デビットビット",
@@ -244,9 +244,9 @@ window.SONG_MASTER = {
     },
     "surges＆": {
       "title": "Surges",
-      "artist": "m",
+      "artist": "Orangestar",
       "album": "Surges - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/8d/1b/d38d1baf-7312-ee15-f952-8fc668c7a9a3/4562424562909.jpg/600x600bb.jpg"
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f8/93/65/f8936589-9412-28c5-bba5-5de355fe34b7/859757272648_cover.jpg/600x600bb.jpg"
     },
     "helpme,erinnnnnn!!": {
       "title": "Help me, ERINNNNNN!!",
@@ -495,12 +495,12 @@ window.SONG_MASTER = {
       }
     },
     "フィナレ。": {
-      "title": "フィナーレ。",
-      "artist": "eill",
-      "album": "プレロマンス / フィナーレ。 - EP",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5d/c4/3b/5dc43ba7-a92b-af19-6cda-64d366e9407c/PCSP_04381_A.jpg/600x600bb.jpg",
+      "title": "フィナーレ",
+      "artist": "トビー・フォックス",
+      "album": "UNDERTALE サウンドトラック",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/78/32/dd7832db-4ba8-a363-2838-c14e94b8c986/811576030076.png/600x600bb.jpg",
       "en": {
-        "title": "Finale."
+        "title": "finale"
       }
     },
     "おやすみ泣き声、さよなら姫": {
@@ -643,9 +643,9 @@ window.SONG_MASTER = {
     },
     "小悪魔だってかまわない！": {
       "title": "小悪魔だってかまわない!",
-      "artist": "めいちゃん",
+      "artist": "高嶺のなでしこ",
       "album": "小悪魔だってかまわない! - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/97/3f/42/973f4260-c205-030f-7861-fef0a4340a23/21UMGIM34839.rgb.jpg/600x600bb.jpg",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/45/e5/a145e5c0-602e-658d-e83f-ae7108b55d8d/4571640926181_cover.jpg/600x600bb.jpg",
       "en": {
         "title": "I don't care if you're a little devil!"
       }
@@ -1029,10 +1029,10 @@ window.SONG_MASTER = {
       }
     },
     "stay": {
-      "title": "Stay",
-      "artist": "Zedd & アレッシア・カーラ",
-      "album": "Stay - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/08/90/e50890a8-205e-a810-dcda-44b614f99f5f/00602557442878.rgb.jpg/600x600bb.jpg"
+      "title": "STAY",
+      "artist": "ザ・キッド・ラロイ & ジャスティン・ビーバー",
+      "album": "Hits 2025 - As Mais Tocadas",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/63/56/0663567d-acdb-e1bc-acf6-95b823b09974/196872724431.jpg/600x600bb.jpg"
     },
     "粛聖!!ロリ神レクイエム☆": {
       "title": "粛聖!! ロリ神レクイエム☆",
@@ -1454,19 +1454,13 @@ window.SONG_MASTER = {
       "album": "HANA",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/16/2c/5b162ca7-fd06-103b-c8db-344b24fd2a80/4547366806434.jpg/600x600bb.jpg"
     },
-    "wxy": {
-      "title": "W / X / Y",
-      "artist": "Tani Yuuki",
-      "album": "W / X / Y - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/dc/42/8f/dc428f6e-602f-30a3-15d3-bea5318ad82b/859756910671_cover.jpg/600x600bb.jpg"
-    },
     "ドライフラワacoustic.": {
-      "title": "ドライフラワー",
-      "artist": "Uru",
-      "album": "ファーストラヴ",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4a/d7/ff/4ad7ff26-851c-2a36-6a56-7cb51fb0c004/4547366496147.jpg/600x600bb.jpg",
+      "title": "オーケストラ - From THE FIRST TAKE",
+      "artist": "アイナ・ジ・エンド",
+      "album": "オーケストラ - From THE FIRST TAKE - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/73/fa/69/73fa6945-c13b-e32e-b41d-0730d48a6943/ANTCD-A0000003752.jpg/600x600bb.jpg",
       "en": {
-        "title": "dried flowers"
+        "title": "Orchestra - From THE FIRST TAKE"
       }
     },
     "雨き声残響acoustic.": {
@@ -2235,12 +2229,12 @@ window.SONG_MASTER = {
       }
     },
     "ヒバナ": {
-      "title": "ヒバナ",
-      "artist": "相宮零",
-      "album": "相宮零/胃腸薬/柘榴/橘優/NORISTRY/雪見 presents PALETTE2",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/99/cb/f9/99cbf9a8-3581-c5ab-03d0-86ebc23783ed/QWCE_00685.jpg/600x600bb.jpg",
+      "title": "モニタリング",
+      "artist": "DECO*27 & 初音ミク",
+      "album": "モニタリング - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/76/6c/39766c80-c1b8-6e9a-edea-3ee7423448d6/4511820-60460.jpg/600x600bb.jpg",
       "en": {
-        "title": "Hibana"
+        "title": "monitoring"
       }
     },
     "栞": {
@@ -3012,10 +3006,10 @@ window.SONG_MASTER = {
       }
     },
     "お披露目2": {
-      "title": "Butter",
-      "artist": "BTS",
-      "album": "Butter - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d6/fe/92/d6fe9214-3d65-cecf-2290-5e52d5f36279/21UMGIM63543.rgb.jpg/600x600bb.jpg"
+      "title": "Habit",
+      "artist": "SEKAI NO OWARI",
+      "album": "Habit - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b9/5c/4b/b95c4bc5-723e-5220-9aea-a32600cebad6/22UMGIM36577.rgb.jpg/600x600bb.jpg"
     },
     "お披露目3": {
       "title": "高嶺の花子さん",
