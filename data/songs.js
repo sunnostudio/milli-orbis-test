@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-songs.js（変更しないでください） */
 window.SONGS = {
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-26",
   "official": [
     {
       "id": "Dj9D6ZA2bDo",
@@ -513,6 +513,25 @@ window.SONGS = {
     }
   ],
   "covers": [
+    {
+      "title": "ブラッククリスマス",
+      "key": "ブラッククリスマス＆",
+      "urls": [
+        {
+          "id": "jNeozCn4o_o",
+          "memberId": "akubi",
+          "publishedAt": "2026-12-26"
+        },
+        {
+          "id": "jNeozCn4o_o",
+          "memberId": "raco",
+          "publishedAt": "2026-12-26"
+        }
+      ],
+      "en": {
+        "title": "black christmas"
+      }
+    },
     {
       "title": "Departures～あなたにおくるアイの歌～（EGOIST） - 鹿乃まほろ cover.",
       "key": "departures～あなたにおくるアイの～-.",
@@ -3294,25 +3313,6 @@ window.SONGS = {
       ],
       "en": {
         "title": "A faint flower"
-      }
-    },
-    {
-      "title": "ブラッククリスマス",
-      "key": "ブラッククリスマス＆",
-      "urls": [
-        {
-          "id": "jNeozCn4o_o",
-          "memberId": "akubi",
-          "publishedAt": "2026-12-24"
-        },
-        {
-          "id": "jNeozCn4o_o",
-          "memberId": "raco",
-          "publishedAt": "2026-12-24"
-        }
-      ],
-      "en": {
-        "title": "black christmas"
       }
     },
     {

@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-25T23:15:44.828Z",
+  "updatedAt": "2026-12-26T13:55:31.129Z",
   "streams": [
+    {
+      "id": "Eh8sPh5o0p0",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【VCR STORY┆DAY 12】今日もメカニックに身を捧げる🔧【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/Eh8sPh5o0p0/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-26T09:00:29Z",
+      "status": "live"
+    },
+    {
+      "id": "v5JLLk4JIoo",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 #12 VCRSTORY 】貨物リベンジ！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/v5JLLk4JIoo/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-26T10:34:59Z",
+      "status": "live"
+    },
+    {
+      "id": "Fh9Fo6zzI-A",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "title": "〖 Midnight Yakiniku | 深夜焼肉 〗深夜、という味付け〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/Fh9Fo6zzI-A/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-26T13:03:21Z",
+      "status": "live"
+    },
     {
       "id": "V_8Z9GWJRGE",
       "memberId": "nuhu",
@@ -120,6 +147,99 @@
     }
   ],
   "videos": [
+    {
+      "id": "Fh9Fo6zzI-A",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 Midnight Yakiniku | 深夜焼肉 〗深夜、という味付け〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/Fh9Fo6zzI-A/hqdefault.jpg?v=6b2fb1f0",
+      "publishedAt": "2026-12-26T13:03:21Z",
+      "live": false
+    },
+    {
+      "id": "v5JLLk4JIoo",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 #12 VCRSTORY 】貨物リベンジ！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/v5JLLk4JIoo/hqdefault.jpg?v=6b2f8bdf",
+      "publishedAt": "2026-12-26T10:34:59Z",
+      "live": false
+    },
+    {
+      "id": "5PnL-WWJSzc",
+      "memberId": "pukaama",
+      "member": "ぷかあまぱーく",
+      "channelTitle": "ぷかあまぱーく",
+      "title": "【絆検証】ビジネスパートナーじゃないよね…？お互いの好きなところ5個当ててみた！",
+      "thumb": "https://i.ytimg.com/vi/5PnL-WWJSzc/hqdefault.jpg",
+      "publishedAt": "2026-12-26T10:00:09Z",
+      "live": false
+    },
+    {
+      "id": "xFp66H9qJ08",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【ミリプロメンバーで】縛 歌ってみた【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/xFp66H9qJ08/hqdefault.jpg",
+      "publishedAt": "2026-12-26T09:01:11Z",
+      "live": false
+    },
+    {
+      "id": "q3uTHG8Ud_o",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "がなりが入ってるボカロ曲メドレー歌ってみた【音ノ瀬らこ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/q3uTHG8Ud_o/hqdefault.jpg",
+      "publishedAt": "2026-12-26T09:00:38Z",
+      "live": false
+    },
+    {
+      "id": "Eh8sPh5o0p0",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 12】今日もメカニックに身を捧げる🔧【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/Eh8sPh5o0p0/hqdefault.jpg?v=6b2f58e8",
+      "publishedAt": "2026-12-26T09:00:29Z",
+      "live": false
+    },
+    {
+      "id": "X_jmc0trjQ4",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【アニメ】だるまさんが転んだ #ミリプロ #anime",
+      "thumb": "https://i.ytimg.com/vi/X_jmc0trjQ4/hqdefault.jpg",
+      "publishedAt": "2026-12-26T09:00:19Z",
+      "live": false
+    },
+    {
+      "id": "M38GpE8BboA",
+      "memberId": "mayoi",
+      "member": "旋風マヨイ",
+      "channelTitle": "旋風マヨイ / TsumujiMayoi",
+      "title": "【どの曲かわかる？】ボカロクイズに挑戦してみた【旋風マヨイ/ミリプロ】#歌ってみた",
+      "thumb": "https://i.ytimg.com/vi/M38GpE8BboA/hqdefault.jpg",
+      "publishedAt": "2026-12-26T09:00:02Z",
+      "live": false
+    },
+    {
+      "id": "UlHJKirs2QQ",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラリレー2026】極寒の世界で合流できるまで終われません！氷点下の世界が過酷すぎたｗｗｗ",
+      "thumb": "https://i.ytimg.com/vi/UlHJKirs2QQ/hqdefault.jpg",
+      "publishedAt": "2026-12-26T08:00:06Z",
+      "live": false,
+      "en": {
+        "title": "[Minecraft Relay 2026] It won't end until we can meet up in this extremely cold world! The sub-zero world was too harsh lol"
+      }
+    },
     {
       "id": "U36b4gyhw_g",
       "memberId": "yura",
@@ -386,124 +506,35 @@
       "en": {
         "title": "[#10 VCRSTORY] Christmas Eve! ! ⟡.· [Rei Yugiri/MilliPro]"
       }
-    },
-    {
-      "id": "sQy-OixJy5Q",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【歌枠】メリークリスマスイブ～！48万人耐久🎅🎄【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/sQy-OixJy5Q/hqdefault.jpg",
-      "publishedAt": "2026-12-24T15:23:36Z",
-      "live": false,
-      "en": {
-        "title": "[Song frame] Merry Christmas Eve! 480,000 people endurance 🎅🎄 [Rako Otonose/MilliPro]"
-      }
-    },
-    {
-      "id": "90XtmmmREOA",
-      "memberId": "liz",
-      "member": "雨夜リズ",
-      "channelTitle": "雨夜リズ / Amayo Liz",
-      "title": "【歌枠】ジングルベル♫ジングルベル♫【雨夜リズ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/90XtmmmREOA/hqdefault.jpg",
-      "publishedAt": "2026-12-24T14:22:25Z",
-      "live": false,
-      "en": {
-        "title": "[Song frame] Jingle Bells♫Jingle Bells♫ [Ameya Liz/MilliPro]"
-      }
-    },
-    {
-      "id": "PyiAGwuErvY",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "YouTube見てるってことは、今日予定ないんだ。ふーん。",
-      "thumb": "https://i.ytimg.com/vi/PyiAGwuErvY/hqdefault.jpg",
-      "publishedAt": "2026-12-24T13:02:18Z",
-      "live": false,
-      "en": {
-        "title": "Watching YouTube means I don't have any plans today. Hmm."
-      }
-    },
-    {
-      "id": "EyPl_LT-08c",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【歌枠】メリ～クリスマスイブ～🎄✨リクOK！！【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/EyPl_LT-08c/hqdefault.jpg",
-      "publishedAt": "2026-12-24T12:40:28Z",
-      "live": false,
-      "en": {
-        "title": "[Song frame] Meri~Christmas Eve~🎄✨Request OK! ! [Aoi Kairin/MilliPro]"
-      }
-    },
-    {
-      "id": "nG6wfpRVPLg",
-      "memberId": "koma",
-      "member": "小廻こま",
-      "channelTitle": "小廻こま / Komawari Koma",
-      "title": "おこちゃま戦争／小廻こま × P丸様。（cover）",
-      "thumb": "https://i.ytimg.com/vi/nG6wfpRVPLg/hqdefault.jpg",
-      "publishedAt": "2026-12-24T12:00:10Z",
-      "live": false,
-      "en": {
-        "title": "Okochama War/Komakoma x Pmaru-sama. (cover)"
-      }
-    },
-    {
-      "id": "bzOtZWpiXS8",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【記念歌枠】プチお披露目あり！心を込めて歌います！【鹿乃まほろ/ミリプロ】#鹿乃まほろ誕生日2026",
-      "thumb": "https://i.ytimg.com/vi/bzOtZWpiXS8/hqdefault.jpg",
-      "publishedAt": "2026-12-24T11:07:53Z",
-      "live": false,
-      "en": {
-        "title": "[Commemorative song frame] There will be a small performance! I'll sing with all my heart! [Mahoro Kano/MilliPro] #Mahoro Kano Birthday 2026"
-      }
-    },
-    {
-      "id": "1LwEa2L0tFU",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "Departures～あなたにおくるアイの歌～（EGOIST） - 鹿乃まほろ cover.",
-      "thumb": "https://i.ytimg.com/vi/1LwEa2L0tFU/hqdefault.jpg",
-      "publishedAt": "2026-12-24T11:00:07Z",
-      "live": false,
-      "en": {
-        "title": "Departures ~Ai's Song for You~ (EGOIST) - Mahoro Kano cover."
-      }
-    },
-    {
-      "id": "QNy_nfvNDu8",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 歌枠 】声出し歌枠♪【 #ゆらのやすらぎ 】",
-      "thumb": "https://i.ytimg.com/vi/QNy_nfvNDu8/hqdefault.jpg",
-      "publishedAt": "2026-12-24T10:17:20Z",
-      "live": false,
-      "en": {
-        "title": "[Singing frame] Out-loud singing frame♪ [#YuranoYasuragi]"
-      }
-    },
-    {
-      "id": "SfvQ80LPmNo",
-      "memberId": "pukaama",
-      "member": "ぷかあまぱーく",
-      "channelTitle": "ぷかあまぱーく",
-      "title": "3分交代で描いたら奇跡の作品が完成した！？",
-      "thumb": "https://i.ytimg.com/vi/SfvQ80LPmNo/hqdefault.jpg",
-      "publishedAt": "2026-12-24T10:00:07Z",
-      "live": false,
-      "en": {
-        "title": "After drawing for 3 minutes in shifts, a miraculous work was completed! ?"
-      }
     }
   ],
-  "live": []
+  "live": [
+    {
+      "id": "Eh8sPh5o0p0",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【VCR STORY┆DAY 12】今日もメカニックに身を捧げる🔧【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/Eh8sPh5o0p0/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-26T09:00:29Z",
+      "status": "live"
+    },
+    {
+      "id": "v5JLLk4JIoo",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 #12 VCRSTORY 】貨物リベンジ！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/v5JLLk4JIoo/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-26T10:34:59Z",
+      "status": "live"
+    },
+    {
+      "id": "Fh9Fo6zzI-A",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "title": "〖 Midnight Yakiniku | 深夜焼肉 〗深夜、という味付け〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/Fh9Fo6zzI-A/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-26T13:03:21Z",
+      "status": "live"
+    }
+  ]
 }
