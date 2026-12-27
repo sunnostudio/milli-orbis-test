@@ -1,41 +1,14 @@
 {
-  "updatedAt": "2026-12-27T14:09:52.100Z",
+  "updatedAt": "2026-12-27T22:44:42.597Z",
   "streams": [
     {
-      "id": "6-PEDjXDAbw",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #13 VCRSTORY 】行くぞ！キッザニア！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/6-PEDjXDAbw/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-27T09:16:50Z",
-      "status": "live",
-      "en": {
-        "title": "[#13 VCRSTORY] Let's go! Kidzania! ⟡.· [Rei Yugiri/MilliPro]"
-      }
-    },
-    {
-      "id": "YVnJK4EtmIM",
+      "id": "ONScJoUONn4",
       "memberId": "yura",
       "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 13】やすらぎメカニック！ヘリ出張行けるといいな♪【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/YVnJK4EtmIM/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-27T10:19:18Z",
-      "status": "live",
-      "en": {
-        "title": "[VCR STORY┆DAY 13] Peaceful Mechanic! I hope I can go on a helicopter business trip ♪ [Yuragi Yura/MilliPro]"
-      }
-    },
-    {
-      "id": "CRc271Yj44I",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "title": "【雑談】今年最後の日曜日らしい～早すぎない( ˙▿˙ )？【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/CRc271Yj44I/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-27T12:59:55Z",
-      "status": "live",
-      "en": {
-        "title": "[Chat] It seems like it's the last Sunday of the year ~ isn't it too early ( ˙▿˙ )? [Mahoro Kano/MilliPro]"
-      }
+      "title": "【VCR STORY┆DAY 14】とりあえず枠立て！時間変更あるかも！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/ONScJoUONn4/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-28T09:00:00Z",
+      "status": "upcoming"
     },
     {
       "id": "V_8Z9GWJRGE",
@@ -172,17 +145,14 @@
   ],
   "videos": [
     {
-      "id": "CRc271Yj44I",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【雑談】今年最後の日曜日らしい～早すぎない( ˙▿˙ )？【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/CRc271Yj44I/hqdefault.jpg?v=6b30f7c3",
-      "publishedAt": "2026-12-27T12:59:55Z",
-      "live": true,
-      "en": {
-        "title": "[Chat] It seems like it's the last Sunday of the year ~ isn't it too early ( ˙▿˙ )? [Mahoro Kano/MilliPro]"
-      }
+      "id": "ONScJoUONn4",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 14】とりあえず枠立て！時間変更あるかも！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/ONScJoUONn4/hqdefault.jpg?v=6b316a44",
+      "publishedAt": "2026-12-27T19:42:58Z",
+      "live": false
     },
     {
       "id": "YVnJK4EtmIM",
@@ -190,8 +160,8 @@
       "member": "ゆらぎゆら",
       "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
       "title": "【VCR STORY┆DAY 13】やすらぎメカニック！ヘリ出張行けるといいな♪【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/YVnJK4EtmIM/hqdefault.jpg?v=6b30be4f",
-      "publishedAt": "2026-12-27T10:19:18Z",
+      "thumb": "https://i.ytimg.com/vi/YVnJK4EtmIM/hqdefault.jpg",
+      "publishedAt": "2026-12-27T19:36:10Z",
       "live": false,
       "en": {
         "title": "[VCR STORY┆DAY 13] Peaceful Mechanic! I hope I can go on a helicopter business trip ♪ [Yuragi Yura/MilliPro]"
@@ -203,11 +173,24 @@
       "member": "夕霧レイ",
       "channelTitle": "夕霧レイ / YugiriRay",
       "title": "【 #13 VCRSTORY 】行くぞ！キッザニア！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/6-PEDjXDAbw/hqdefault.jpg?v=6b30d527",
-      "publishedAt": "2026-12-27T09:16:50Z",
+      "thumb": "https://i.ytimg.com/vi/6-PEDjXDAbw/hqdefault.jpg",
+      "publishedAt": "2026-12-27T18:36:38Z",
       "live": false,
       "en": {
         "title": "[#13 VCRSTORY] Let's go! Kidzania! ⟡.· [Rei Yugiri/MilliPro]"
+      }
+    },
+    {
+      "id": "CRc271Yj44I",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "【雑談】今年最後の日曜日らしい～早すぎない( ˙▿˙ )？【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/CRc271Yj44I/hqdefault.jpg",
+      "publishedAt": "2026-12-27T14:31:02Z",
+      "live": true,
+      "en": {
+        "title": "[Chat] It seems like it's the last Sunday of the year ~ isn't it too early ( ˙▿˙ )? [Mahoro Kano/MilliPro]"
       }
     },
     {
@@ -547,57 +530,7 @@
       "en": {
         "title": "[Important Announcement] Cute Santas gather together on the holy night! 🎁Exciting Christmas gift exchange event!"
       }
-    },
-    {
-      "id": "roM7m61xk98",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "『ロミオとシンデレラ』4人で歌ってみた【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/roM7m61xk98/hqdefault.jpg",
-      "publishedAt": "2026-12-25T09:00:35Z",
-      "live": false,
-      "en": {
-        "title": "“Romeo and Cinderella” 4 people sang together [Rako Otonose/MilliPro]"
-      }
     }
   ],
-  "live": [
-    {
-      "id": "6-PEDjXDAbw",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #13 VCRSTORY 】行くぞ！キッザニア！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/6-PEDjXDAbw/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-27T09:16:50Z",
-      "status": "live",
-      "en": {
-        "title": "[#13 VCRSTORY] Let's go! Kidzania! ⟡.· [Rei Yugiri/MilliPro]"
-      }
-    },
-    {
-      "id": "YVnJK4EtmIM",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 13】やすらぎメカニック！ヘリ出張行けるといいな♪【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/YVnJK4EtmIM/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-27T10:19:18Z",
-      "status": "live",
-      "en": {
-        "title": "[VCR STORY┆DAY 13] Peaceful Mechanic! I hope I can go on a helicopter business trip ♪ [Yuragi Yura/MilliPro]"
-      }
-    },
-    {
-      "id": "CRc271Yj44I",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "title": "【雑談】今年最後の日曜日らしい～早すぎない( ˙▿˙ )？【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/CRc271Yj44I/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-27T12:59:55Z",
-      "status": "live",
-      "en": {
-        "title": "[Chat] It seems like it's the last Sunday of the year ~ isn't it too early ( ˙▿˙ )? [Mahoro Kano/MilliPro]"
-      }
-    }
-  ]
+  "live": []
 }
