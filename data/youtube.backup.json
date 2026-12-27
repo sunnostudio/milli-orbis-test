@@ -1,33 +1,6 @@
 {
-  "updatedAt": "2026-12-26T13:55:31.129Z",
+  "updatedAt": "2026-12-26T22:35:09.907Z",
   "streams": [
-    {
-      "id": "Eh8sPh5o0p0",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 12】今日もメカニックに身を捧げる🔧【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/Eh8sPh5o0p0/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-26T09:00:29Z",
-      "status": "live"
-    },
-    {
-      "id": "v5JLLk4JIoo",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #12 VCRSTORY 】貨物リベンジ！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/v5JLLk4JIoo/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-26T10:34:59Z",
-      "status": "live"
-    },
-    {
-      "id": "Fh9Fo6zzI-A",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "title": "〖 Midnight Yakiniku | 深夜焼肉 〗深夜、という味付け〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/Fh9Fo6zzI-A/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-26T13:03:21Z",
-      "status": "live"
-    },
     {
       "id": "V_8Z9GWJRGE",
       "memberId": "nuhu",
@@ -89,18 +62,6 @@
       }
     },
     {
-      "id": "mZGhI61_fHQ",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "title": "【📢お知らせ】音ノ乃のの 1st CD Single「Princess Viral」の販売を開始しました💿",
-      "thumb": "https://i.ytimg.com/vi/mZGhI61_fHQ/hqdefault.jpg",
-      "scheduledStartTime": "2027-01-25T14:59:00Z",
-      "status": "upcoming",
-      "en": {
-        "title": "[📢Notice] Otonono's 1st CD Single \"Princess Viral\" is now on sale💿"
-      }
-    },
-    {
       "id": "RsIbtUZ-pjM",
       "memberId": "nono",
       "member": "音ノ乃のの",
@@ -110,6 +71,18 @@
       "status": "upcoming",
       "en": {
         "title": "[📢Notice] We have started accepting orders for Otonono 700,000 people commemorative goods 🎧🤍"
+      }
+    },
+    {
+      "id": "mZGhI61_fHQ",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "title": "【📢お知らせ】音ノ乃のの 1st CD Single「Princess Viral」の販売を開始しました💿",
+      "thumb": "https://i.ytimg.com/vi/mZGhI61_fHQ/hqdefault.jpg",
+      "scheduledStartTime": "2027-01-25T14:59:00Z",
+      "status": "upcoming",
+      "en": {
+        "title": "[📢Notice] Otonono's 1st CD Single \"Princess Viral\" is now on sale💿"
       }
     },
     {
@@ -148,13 +121,23 @@
   ],
   "videos": [
     {
-      "id": "Fh9Fo6zzI-A",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "〖 Midnight Yakiniku | 深夜焼肉 〗深夜、という味付け〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/Fh9Fo6zzI-A/hqdefault.jpg?v=6b2fb1f0",
-      "publishedAt": "2026-12-26T13:03:21Z",
+      "id": "dA8VOCwtOWI",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "channelTitle": "音ノ乃のの / NononoNono",
+      "title": "おはよ〜",
+      "thumb": "https://i.ytimg.com/vi/dA8VOCwtOWI/hqdefault.jpg",
+      "publishedAt": "2026-12-26T22:11:35Z",
+      "live": false
+    },
+    {
+      "id": "Eh8sPh5o0p0",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 12】今日もメカニックに身を捧げる🔧【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/Eh8sPh5o0p0/hqdefault.jpg",
+      "publishedAt": "2026-12-26T20:36:00Z",
       "live": false
     },
     {
@@ -163,8 +146,18 @@
       "member": "夕霧レイ",
       "channelTitle": "夕霧レイ / YugiriRay",
       "title": "【 #12 VCRSTORY 】貨物リベンジ！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/v5JLLk4JIoo/hqdefault.jpg?v=6b2f8bdf",
-      "publishedAt": "2026-12-26T10:34:59Z",
+      "thumb": "https://i.ytimg.com/vi/v5JLLk4JIoo/hqdefault.jpg",
+      "publishedAt": "2026-12-26T18:23:34Z",
+      "live": false
+    },
+    {
+      "id": "Fh9Fo6zzI-A",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 Midnight Yakiniku | 深夜焼肉 〗深夜、という味付け〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/Fh9Fo6zzI-A/hqdefault.jpg",
+      "publishedAt": "2026-12-26T15:20:38Z",
       "live": false
     },
     {
@@ -195,16 +188,6 @@
       "title": "がなりが入ってるボカロ曲メドレー歌ってみた【音ノ瀬らこ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/q3uTHG8Ud_o/hqdefault.jpg",
       "publishedAt": "2026-12-26T09:00:38Z",
-      "live": false
-    },
-    {
-      "id": "Eh8sPh5o0p0",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 12】今日もメカニックに身を捧げる🔧【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/Eh8sPh5o0p0/hqdefault.jpg?v=6b2f58e8",
-      "publishedAt": "2026-12-26T09:00:29Z",
       "live": false
     },
     {
@@ -493,48 +476,7 @@
       "en": {
         "title": "[#VCRSTORY🌈Day10] What will Eve do? Cass's MV production! ! ! [Rainbow deep °nufu/Millipro]"
       }
-    },
-    {
-      "id": "2miXO3l51Lw",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 #10 VCRSTORY 】クリスマスイブ！！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/2miXO3l51Lw/hqdefault.jpg",
-      "publishedAt": "2026-12-24T18:20:47Z",
-      "live": false,
-      "en": {
-        "title": "[#10 VCRSTORY] Christmas Eve! ! ⟡.· [Rei Yugiri/MilliPro]"
-      }
     }
   ],
-  "live": [
-    {
-      "id": "Eh8sPh5o0p0",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 12】今日もメカニックに身を捧げる🔧【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/Eh8sPh5o0p0/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-26T09:00:29Z",
-      "status": "live"
-    },
-    {
-      "id": "v5JLLk4JIoo",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #12 VCRSTORY 】貨物リベンジ！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/v5JLLk4JIoo/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-26T10:34:59Z",
-      "status": "live"
-    },
-    {
-      "id": "Fh9Fo6zzI-A",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "title": "〖 Midnight Yakiniku | 深夜焼肉 〗深夜、という味付け〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/Fh9Fo6zzI-A/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-26T13:03:21Z",
-      "status": "live"
-    }
-  ]
+  "live": []
 }
