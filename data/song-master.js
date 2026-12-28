@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-album-arts.js（変更しないでください） */
 window.SONG_MASTER = {
-  "generatedAt": "2026-12-27",
+  "generatedAt": "2026-12-28",
   "songs": {
     "123": {
       "title": "1・2・3",
@@ -366,12 +366,12 @@ window.SONG_MASTER = {
       }
     },
     "夏色えがおで1,2,jump!": {
-      "title": "夏色えがおで1,2,Jump! (ELI Mix)",
-      "artist": "絢瀬絵里(CV.南條愛乃)",
-      "album": "ラブライブ! Solo Live! Collection from μ's 絢瀬絵里 Beloved Ellie",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/5e/a2/1f5ea270-b3ea-bd99-7561-5da49cca4994/4540774200603.png/600x600bb.jpg",
+      "title": "夏色えがおで1,2,Jump!",
+      "artist": "μ's",
+      "album": "μ's Complete BEST BOX Chapter.01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/42/d5/c642d5f1-c39c-fa71-9e82-0687bb89c8bb/4540774907212.png/600x600bb.jpg",
       "en": {
-        "title": "Natsuiro Egaode 1,2,Jump! (ELI Mix)"
+        "title": "Summer color picture 1,2,Jump!"
       }
     },
     "カゲロウデイズfeat.": {
@@ -837,12 +837,12 @@ window.SONG_MASTER = {
       }
     },
     "男の子の目的は何？": {
-      "title": "ツバメ (feat. ミドリーズ)",
-      "artist": "YOASOBI",
-      "album": "ツバメ (feat. ミドリーズ) - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5a/66/8d/5a668da4-c94d-b208-19cd-8bc649f725e2/196292629439.jpg/600x600bb.jpg",
+      "title": "メロリ",
+      "artist": "Hey! Say! JUMP",
+      "album": "S say",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/ca/56/a8ca56fa-2106-4056-1ffa-dc4a0fa0af2e/4517331098560.jpg/600x600bb.jpg",
       "en": {
-        "title": "Swallow (feat. Midleys)"
+        "title": "Melori"
       }
     },
     "1000年生きてる": {
@@ -1454,6 +1454,12 @@ window.SONG_MASTER = {
       "album": "HANA",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/16/2c/5b162ca7-fd06-103b-c8db-344b24fd2a80/4547366806434.jpg/600x600bb.jpg"
     },
+    "daybreakfrontlineacoustic.": {
+      "title": "馬と鹿 (I Love BGM Lab Piano Cover)",
+      "artist": "I LOVE BGM LAB",
+      "album": "白い息の青春ソング J-POPピアノ — 冬の思い出に寄り添う",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/ea/9a/ddea9af4-6453-247c-0b6e-793b6eee7e95/4550797594931_cover.png/600x600bb.jpg"
+    },
     "ドライフラワacoustic.": {
       "title": "ドライフラワー",
       "artist": "Uru",
@@ -1500,13 +1506,10 @@ window.SONG_MASTER = {
       }
     },
     "p.h..": {
-      "title": "ジャンピングジョーカーフラッシュ",
+      "title": "I see...",
       "artist": "乃木坂46",
-      "album": "好きというのはロックだぜ! (Special Edition)",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d4/d5/2f/d4d52ff0-2a39-6b16-0639-273d48d2fc8d/4547366579956.jpg/600x600bb.jpg",
-      "en": {
-        "title": "jumping joker flash"
-      }
+      "album": "しあわせの保護色 (Special Edition)",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f1/84/07/f184071d-4f81-2d40-bc92-25e74441136a/jacket_SRXX03442B00Z_550.jpg/600x600bb.jpg"
     },
     "心拍数#0822acoustic.": {
       "title": "心拍数#0822 (feat. 初音ミク)",
@@ -1800,13 +1803,10 @@ window.SONG_MASTER = {
       }
     },
     "sakuraいきものがかりacousticarrange": {
-      "title": "Es (feat. 初音ミク)",
-      "artist": "PALZ",
-      "album": "Es (feat. 初音ミク) - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/b0/32/d7b0320a-2222-d541-d57c-a5b16ea87705/4550757724903_cover.png/600x600bb.jpg",
-      "en": {
-        "title": "Es (feat. Hatsune Miku)"
-      }
+      "title": "Give me a brains",
+      "artist": "RAXISS",
+      "album": "俺の城 - EP",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/fb/75/aefb756e-7db7-80fa-9a0d-e161bdc4505d/bigup14157593.jpg/600x600bb.jpg"
     },
     "どりみんチュチュdreaminchuchu.": {
       "title": "どりーみんチュチュ",
@@ -1838,8 +1838,8 @@ window.SONG_MASTER = {
     "花に亡霊-ヨルシカ": {
       "title": "花に亡霊",
       "artist": "ヨルシカ",
-      "album": "盗作",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/40/24/d0402416-addd-18e9-dd7f-4f93743e51b4/20UMGIM49946.rgb.jpg/600x600bb.jpg",
+      "album": "花に亡霊 - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f4/d9/17/f4d917db-8c8c-1823-e9c3-3704d7e61881/20UMGIM22068.rgb.jpg/600x600bb.jpg",
       "en": {
         "title": "ghost in the flower"
       }
@@ -2277,13 +2277,10 @@ window.SONG_MASTER = {
       }
     },
     "cパト": {
-      "title": "Cパートだよ☆",
-      "artist": "桶狭間ありさ",
-      "album": "TVアニメ「ばっどがーる」オリジナル・サウンドトラック",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/d0/13/3bd01359-018c-f6b4-f4b4-7c42eaa4a59e/NOPA-7920.jpg/600x600bb.jpg",
-      "en": {
-        "title": "It's part C☆"
-      }
+      "title": "Zoo",
+      "artist": "シャキーラ",
+      "album": "ズートピア2 (オリジナル・サウンドトラック)",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/81/de/be81deb3-7c91-bdcc-1092-61bf7a56fe0a/25UM1IM51403.rgb.jpg/600x600bb.jpg"
     },
     "忘れじの言の葉": {
       "title": "忘れじの言の葉 (feat. 安次嶺希和子) [2022]",
@@ -3000,10 +2997,10 @@ window.SONG_MASTER = {
       }
     },
     "お披露目2": {
-      "title": "お披露目会",
-      "artist": "柳川和樹",
-      "album": "アニメ ライザのアトリエ ～常闇の女王と秘密の隠れ家～ オリジナル・サウンドトラック",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4d/a2/57/4da2571d-b775-2703-7280-5a22aef1eb72/4534530147400.jpg/600x600bb.jpg"
+      "title": "Habit",
+      "artist": "SEKAI NO OWARI",
+      "album": "Habit - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b9/5c/4b/b95c4bc5-723e-5220-9aea-a32600cebad6/22UMGIM36577.rgb.jpg/600x600bb.jpg"
     },
     "お披露目3": {
       "title": "高嶺の花子さん",
@@ -3271,9 +3268,9 @@ window.SONG_MASTER = {
     },
     "サマタイムレコド": {
       "title": "サマータイムレコード",
-      "artist": "じん",
-      "album": "MEKAKUCITY M’s 2 ~メカクシティアクターズ・ヴォーカル&サウンド コレクション~",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/67/dc/c1/67dcc184-6816-e260-c391-220746774b46/JK_MekakucityMs2_FIX_JK_1.jpg/600x600bb.jpg",
+      "artist": "莉犬",
+      "album": "サマータイムレコード - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/88/8f/3d/888f3d94-27ae-3e80-ab6b-a2110a6b09a9/22UMGIM95865.rgb.jpg/600x600bb.jpg",
       "en": {
         "title": "summer time record"
       }

@@ -1,14 +1,23 @@
 {
-  "updatedAt": "2026-12-27T22:44:42.597Z",
+  "updatedAt": "2026-12-28T17:26:48.889Z",
   "streams": [
     {
       "id": "ONScJoUONn4",
       "memberId": "yura",
       "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 14】とりあえず枠立て！時間変更あるかも！【ゆらぎゆら/ミリプロ】",
+      "title": "【VCR STORY┆DAY 14】今日も仕事！🔧【ゆらぎゆら/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/ONScJoUONn4/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-28T09:00:00Z",
-      "status": "upcoming"
+      "scheduledStartTime": "2026-12-28T09:13:33Z",
+      "status": "live"
+    },
+    {
+      "id": "tQR_JlaOwPk",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 #14 VCRSTORY 】サーバールーム！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/tQR_JlaOwPk/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-28T10:57:16Z",
+      "status": "live"
     },
     {
       "id": "V_8Z9GWJRGE",
@@ -21,6 +30,15 @@
       "en": {
         "title": "[📢Goods Information] Birthday commemorative goods are now on sale✨"
       }
+    },
+    {
+      "id": "CA93d9qnHEw",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "title": "【#VCRSTORY】みんなをどんどん癒します！【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/CA93d9qnHEw/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-29T12:00:00Z",
+      "status": "upcoming"
     },
     {
       "id": "8F-C9ivtBnE",
@@ -83,18 +101,6 @@
       }
     },
     {
-      "id": "mZGhI61_fHQ",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "title": "【📢お知らせ】音ノ乃のの 1st CD Single「Princess Viral」の販売を開始しました💿",
-      "thumb": "https://i.ytimg.com/vi/mZGhI61_fHQ/hqdefault.jpg",
-      "scheduledStartTime": "2027-01-25T14:59:00Z",
-      "status": "upcoming",
-      "en": {
-        "title": "[📢Notice] Otonono's 1st CD Single \"Princess Viral\" is now on sale💿"
-      }
-    },
-    {
       "id": "RsIbtUZ-pjM",
       "memberId": "nono",
       "member": "音ノ乃のの",
@@ -104,6 +110,18 @@
       "status": "upcoming",
       "en": {
         "title": "[📢Notice] We have started accepting orders for Otonono 700,000 people commemorative goods 🎧🤍"
+      }
+    },
+    {
+      "id": "mZGhI61_fHQ",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "title": "【📢お知らせ】音ノ乃のの 1st CD Single「Princess Viral」の販売を開始しました💿",
+      "thumb": "https://i.ytimg.com/vi/mZGhI61_fHQ/hqdefault.jpg",
+      "scheduledStartTime": "2027-01-25T14:59:00Z",
+      "status": "upcoming",
+      "en": {
+        "title": "[📢Notice] Otonono's 1st CD Single \"Princess Viral\" is now on sale💿"
       }
     },
     {
@@ -145,13 +163,53 @@
   ],
   "videos": [
     {
+      "id": "CA93d9qnHEw",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "【#VCRSTORY】みんなをどんどん癒します！【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/CA93d9qnHEw/hqdefault.jpg?v=6b328861",
+      "publishedAt": "2026-12-28T16:03:43Z",
+      "live": false
+    },
+    {
+      "id": "fJEnMlVvjZc",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 Midnight Rest Stop | 深夜ドライブイン 〗年末だしドライブいかね❓〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/fJEnMlVvjZc/hqdefault.jpg",
+      "publishedAt": "2026-12-28T14:54:47Z",
+      "live": true
+    },
+    {
+      "id": "tQR_JlaOwPk",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 #14 VCRSTORY 】サーバールーム！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/tQR_JlaOwPk/hqdefault.jpg?v=6b324002",
+      "publishedAt": "2026-12-28T10:57:16Z",
+      "live": false
+    },
+    {
       "id": "ONScJoUONn4",
       "memberId": "yura",
       "member": "ゆらぎゆら",
       "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 14】とりあえず枠立て！時間変更あるかも！【ゆらぎゆら/ミリプロ】",
+      "title": "【VCR STORY┆DAY 14】今日も仕事！🔧【ゆらぎゆら/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/ONScJoUONn4/hqdefault.jpg?v=6b316a44",
-      "publishedAt": "2026-12-27T19:42:58Z",
+      "publishedAt": "2026-12-28T09:13:33Z",
+      "live": false
+    },
+    {
+      "id": "UqepjoXzFsM",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラ】見た色を信じたら即アウト！？【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/UqepjoXzFsM/hqdefault.jpg",
+      "publishedAt": "2026-12-28T09:00:00Z",
       "live": false
     },
     {
@@ -478,59 +536,26 @@
       "en": {
         "title": "[Song frame] I have so many dreams┊︎ #Otononono #Nononya"
       }
-    },
-    {
-      "id": "8OTeh_tXfc8",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【雑談】ブラッククリスマス～！！🎅🖤【音ノ瀬らこ /あくび・でもんすぺーど】",
-      "thumb": "https://i.ytimg.com/vi/8OTeh_tXfc8/hqdefault.jpg",
-      "publishedAt": "2026-12-25T12:37:31Z",
-      "live": true,
-      "en": {
-        "title": "[Chat] Black Christmas! ! 🎅🖤 [Rako Otonose / Yawn/Monster Speed]"
-      }
-    },
-    {
-      "id": "jNeozCn4o_o",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "ブラッククリスマス / 音ノ瀬らこ＆あくび・でもんすぺーど (cover)",
-      "thumb": "https://i.ytimg.com/vi/jNeozCn4o_o/hqdefault.jpg",
-      "publishedAt": "2026-12-25T12:00:09Z",
-      "live": false,
-      "en": {
-        "title": "Black Christmas / Rako Otonose & Yawn Monster Speed (cover)"
-      }
-    },
-    {
-      "id": "lYqiPQ6dSrk",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "W/X/Y / 夕霧レイ(cover)",
-      "thumb": "https://i.ytimg.com/vi/lYqiPQ6dSrk/hqdefault.jpg",
-      "publishedAt": "2026-12-25T11:30:11Z",
-      "live": false,
-      "en": {
-        "title": "W/X/Y / Yugiri Rei (cover)"
-      }
-    },
-    {
-      "id": "DVX-Qc1jp-A",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【重大告知アリ】聖なる夜にかわいいサンタが大集合！🎁わくわくクリスマスプレゼント交換会！",
-      "thumb": "https://i.ytimg.com/vi/DVX-Qc1jp-A/hqdefault.jpg",
-      "publishedAt": "2026-12-25T11:25:15Z",
-      "live": false,
-      "en": {
-        "title": "[Important Announcement] Cute Santas gather together on the holy night! 🎁Exciting Christmas gift exchange event!"
-      }
     }
   ],
-  "live": []
+  "live": [
+    {
+      "id": "ONScJoUONn4",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【VCR STORY┆DAY 14】今日も仕事！🔧【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/ONScJoUONn4/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-28T09:13:33Z",
+      "status": "live"
+    },
+    {
+      "id": "tQR_JlaOwPk",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 #14 VCRSTORY 】サーバールーム！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/tQR_JlaOwPk/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-28T10:57:16Z",
+      "status": "live"
+    }
+  ]
 }
