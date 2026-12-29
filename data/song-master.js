@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-album-arts.js（変更しないでください） */
 window.SONG_MASTER = {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "songs": {
     "123": {
       "title": "1・2・3",
@@ -184,9 +184,9 @@ window.SONG_MASTER = {
     },
     "henceforth": {
       "title": "Henceforth",
-      "artist": "Akuya",
-      "album": "Henceforth - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/a1/b0/79a1b01c-4ba8-d8cd-f624-c44dee43b7dc/5063535037946_cover.jpg/600x600bb.jpg"
+      "artist": "Orangestar",
+      "album": "And So Henceforth,",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5c/53/e7/5c53e7bb-43b4-8b85-af49-cb603ceb03df/PCCA_06218_A.jpg/600x600bb.jpg"
     },
     "デビットビット": {
       "title": "デビットビット",
@@ -253,9 +253,9 @@ window.SONG_MASTER = {
     },
     "surges＆": {
       "title": "Surges",
-      "artist": "m",
+      "artist": "Orangestar",
       "album": "Surges - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/8d/1b/d38d1baf-7312-ee15-f952-8fc668c7a9a3/4562424562909.jpg/600x600bb.jpg"
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f8/93/65/f8936589-9412-28c5-bba5-5de355fe34b7/859757272648_cover.jpg/600x600bb.jpg"
     },
     "helpme,erinnnnnn!!": {
       "title": "Help me, ERINNNNNN!!",
@@ -504,12 +504,12 @@ window.SONG_MASTER = {
       }
     },
     "フィナレ。": {
-      "title": "フィナーレ。",
-      "artist": "eill",
-      "album": "プレロマンス / フィナーレ。 - EP",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5d/c4/3b/5dc43ba7-a92b-af19-6cda-64d366e9407c/PCSP_04381_A.jpg/600x600bb.jpg",
+      "title": "フィナーレ",
+      "artist": "トビー・フォックス",
+      "album": "UNDERTALE サウンドトラック",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/78/32/dd7832db-4ba8-a363-2838-c14e94b8c986/811576030076.png/600x600bb.jpg",
       "en": {
-        "title": "Finale."
+        "title": "finale"
       }
     },
     "おやすみ泣き声、さよなら姫": {
@@ -610,9 +610,9 @@ window.SONG_MASTER = {
     },
     "ワルドイズマイン": {
       "title": "ワールドイズマイン",
-      "artist": "アーリャ(CV:上坂すみれ)",
-      "album": "ワールドイズマイン",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/72/97/1572970f-84e2-7a99-90e2-9246c809d5d5/JK_ZMCZ-17445.jpg/600x600bb.jpg",
+      "artist": "ハンブレッダーズ",
+      "album": "ワールドイズマイン - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/af/91/ec/af91ec23-eb50-a61e-4e1c-204bfe448971/4517331072164.jpg/600x600bb.jpg",
       "en": {
         "title": "world is mine"
       }
@@ -1287,12 +1287,12 @@ window.SONG_MASTER = {
       }
     },
     "マシャルマキシマイザ": {
-      "title": "マーシャル・マキシマイザー",
-      "artist": "吉乃",
-      "album": "PALETTE5",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a1/92/22/a1922258-5ccd-edba-3fdb-67721181c362/PCSP_03942.jpg/600x600bb.jpg",
+      "title": "マーシャル・マキシマイザー (feat. 可不)",
+      "artist": "柊マグネタイト",
+      "album": "KAF+YOU KAFU COMPILATION ALBUM シンメトリー",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6a/25/39/6a2539f1-882e-9822-3876-14ec354ca6e6/ANTCD-46511.jpg/600x600bb.jpg",
       "en": {
-        "title": "marshall maximizer"
+        "title": "Marshall Maximizer (feat. Kafu)"
       }
     },
     "きゅうくらりん": {
@@ -1470,12 +1470,12 @@ window.SONG_MASTER = {
       }
     },
     "雨き声残響acoustic.": {
-      "title": "セトリ (feat. Gang Boy)",
-      "artist": "フジハラタク",
-      "album": "hello good day",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/3f/1b/a83f1bab-df6f-9f27-ba86-ab089d7b1fd6/bigup13914353.jpg/600x600bb.jpg",
+      "title": "六月は雨上がりの街を書く",
+      "artist": "ヨルシカ",
+      "album": "だから僕は音楽を辞めた",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/64/ab/ba/64abba45-d080-0e8a-c24b-313e597c63cb/PA00076158_0_91679_jacket.jpg/600x600bb.jpg",
       "en": {
-        "title": "Setori (feat. Gang Boy)"
+        "title": "In June, I write about the city after the rain."
       }
     },
     "春を告げるacoustic.": {
@@ -1677,7 +1677,7 @@ window.SONG_MASTER = {
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9d/1e/4d/9d1e4da0-f56e-5375-a780-7dd04f06479b/00600406441225.rgb.jpg/600x600bb.jpg"
     },
     "trustonme-themeofe.t.e": {
-      "title": "Trust On Me -Theme of E.T.E- (feat. MARiA)",
+      "title": "Trust On Me -Theme of E.T.E- (feat. MARiA) [Instrumental]",
       "artist": "小室哲哉",
       "album": "Trust On Me -Theme of E.T.E- (feat. MARiA) - Single",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d6/db/f6/d6dbf678-2d9d-0d39-22a9-f2e60809f800/PCSP_04640_A.jpg/600x600bb.jpg"
@@ -1759,9 +1759,9 @@ window.SONG_MASTER = {
     },
     "キュトなカノジョ": {
       "title": "キュートなカノジョ",
-      "artist": "春猿火",
-      "album": "CREAM PUFF LIVE 2",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0d/24/18/0d241844-7ee4-5192-cd81-ca07eae4607a/ANTCD-46565.jpg/600x600bb.jpg",
+      "artist": "IZUMI",
+      "album": "PALETTE5",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a1/92/22/a1922258-5ccd-edba-3fdb-67721181c362/PCSP_03942.jpg/600x600bb.jpg",
       "en": {
         "title": "cute girlfriend"
       }
@@ -1838,8 +1838,8 @@ window.SONG_MASTER = {
     "花に亡霊-ヨルシカ": {
       "title": "花に亡霊",
       "artist": "ヨルシカ",
-      "album": "花に亡霊 - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f4/d9/17/f4d917db-8c8c-1823-e9c3-3704d7e61881/20UMGIM22068.rgb.jpg/600x600bb.jpg",
+      "album": "盗作",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/40/24/d0402416-addd-18e9-dd7f-4f93743e51b4/20UMGIM49946.rgb.jpg/600x600bb.jpg",
       "en": {
         "title": "ghost in the flower"
       }
@@ -2277,10 +2277,10 @@ window.SONG_MASTER = {
       }
     },
     "cパト": {
-      "title": "Zoo",
-      "artist": "シャキーラ",
-      "album": "ズートピア2 (オリジナル・サウンドトラック)",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/81/de/be81deb3-7c91-bdcc-1092-61bf7a56fe0a/25UM1IM51403.rgb.jpg/600x600bb.jpg"
+      "title": "Jolene",
+      "artist": "ドリー・パートン",
+      "album": "Jolene",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0b/f8/1e/0bf81e88-de6e-aba3-9fd4-e7407bfbcc31/886445438048.jpg/600x600bb.jpg"
     },
     "忘れじの言の葉": {
       "title": "忘れじの言の葉 (feat. 安次嶺希和子) [2022]",
@@ -2565,12 +2565,12 @@ window.SONG_MASTER = {
       }
     },
     "ジングルベル🔔": {
-      "title": "ジングルベル (オルゴール)",
-      "artist": "azuqilin",
-      "album": "こども向けクリスマスオルゴール ベストソング",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/4d/63/914d6351-9cd9-1026-c2d6-dcf9d900b518/4550797542444_cover.jpg/600x600bb.jpg",
+      "title": "ジングル・ベル",
+      "artist": "フランク・シナトラ",
+      "album": "Ultimate Christmas",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b4/0f/e0/b40fe0d6-c3c1-682e-e86a-ad65f6d9f071/17UM1IM07246.rgb.jpg/600x600bb.jpg",
       "en": {
-        "title": "Jingle Bells (Music Box)"
+        "title": "jingle bells"
       }
     },
     "たばこ": {
@@ -2997,19 +2997,19 @@ window.SONG_MASTER = {
       }
     },
     "お披露目2": {
-      "title": "Habit",
-      "artist": "SEKAI NO OWARI",
-      "album": "Habit - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b9/5c/4b/b95c4bc5-723e-5220-9aea-a32600cebad6/22UMGIM36577.rgb.jpg/600x600bb.jpg"
+      "title": "マリーゴールド",
+      "artist": "あいみょん",
+      "album": "瞬間的シックスセンス",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3c/3b/f6/3c3bf6e8-1947-347e-f6f0-c857ca4c026f/190295490089.jpg/600x600bb.jpg",
+      "en": {
+        "title": "marigold"
+      }
     },
     "お披露目3": {
-      "title": "高嶺の花子さん",
-      "artist": "back number",
-      "album": "アンコール",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f6/4c/e7/f64ce745-cb2a-c64c-2a18-6089665897ac/00602577303777.rgb.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Hanako from Takamine"
-      }
+      "title": "PLAY THAT feat. 登坂広臣,Crystal Kay,CRAZYBOY",
+      "artist": "PKCZ(R)",
+      "album": "PLAY THAT feat. 登坂広臣,Crystal Kay,CRAZYBOY - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f2/57/3a/f2573a22-4f06-2e0d-5c0d-eeea0f7e1a96/ANTCD-22188.jpg/600x600bb.jpg"
     },
     "クリエイタ様ご紹介": {
       "title": "とくべチュ、して",

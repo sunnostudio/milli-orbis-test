@@ -1,22 +1,13 @@
 {
-  "updatedAt": "2026-12-28T17:26:48.889Z",
+  "updatedAt": "2026-12-29T02:07:56.823Z",
   "streams": [
     {
-      "id": "ONScJoUONn4",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 14】今日も仕事！🔧【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/ONScJoUONn4/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-28T09:13:33Z",
-      "status": "live"
-    },
-    {
-      "id": "tQR_JlaOwPk",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #14 VCRSTORY 】サーバールーム！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/tQR_JlaOwPk/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-28T10:57:16Z",
+      "id": "XekcapVYGUU",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "title": "【鼻声雑談】体調回復！カッスMVを仕上げる【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/XekcapVYGUU/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-29T00:49:31Z",
       "status": "live"
     },
     {
@@ -101,18 +92,6 @@
       }
     },
     {
-      "id": "RsIbtUZ-pjM",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "title": "【📢お知らせ】音ノ乃のの 70万人記念グッズの受注を開始しました🎧🤍",
-      "thumb": "https://i.ytimg.com/vi/RsIbtUZ-pjM/hqdefault.jpg",
-      "scheduledStartTime": "2027-01-25T14:59:00Z",
-      "status": "upcoming",
-      "en": {
-        "title": "[📢Notice] We have started accepting orders for Otonono 700,000 people commemorative goods 🎧🤍"
-      }
-    },
-    {
       "id": "mZGhI61_fHQ",
       "memberId": "nono",
       "member": "音ノ乃のの",
@@ -122,6 +101,18 @@
       "status": "upcoming",
       "en": {
         "title": "[📢Notice] Otonono's 1st CD Single \"Princess Viral\" is now on sale💿"
+      }
+    },
+    {
+      "id": "RsIbtUZ-pjM",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "title": "【📢お知らせ】音ノ乃のの 70万人記念グッズの受注を開始しました🎧🤍",
+      "thumb": "https://i.ytimg.com/vi/RsIbtUZ-pjM/hqdefault.jpg",
+      "scheduledStartTime": "2027-01-25T14:59:00Z",
+      "status": "upcoming",
+      "en": {
+        "title": "[📢Notice] We have started accepting orders for Otonono 700,000 people commemorative goods 🎧🤍"
       }
     },
     {
@@ -163,6 +154,36 @@
   ],
   "videos": [
     {
+      "id": "XekcapVYGUU",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【鼻声雑談】体調回復！カッスMVを仕上げる【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/XekcapVYGUU/hqdefault.jpg?v=6b330263",
+      "publishedAt": "2026-12-29T00:49:31Z",
+      "live": true
+    },
+    {
+      "id": "ONScJoUONn4",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 14】今日も仕事！🔧【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/ONScJoUONn4/hqdefault.jpg",
+      "publishedAt": "2026-12-28T18:37:18Z",
+      "live": false
+    },
+    {
+      "id": "tQR_JlaOwPk",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 #14 VCRSTORY 】サーバールーム！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/tQR_JlaOwPk/hqdefault.jpg",
+      "publishedAt": "2026-12-28T18:18:26Z",
+      "live": false
+    },
+    {
       "id": "CA93d9qnHEw",
       "memberId": "mahoro",
       "member": "鹿乃まほろ",
@@ -181,26 +202,6 @@
       "thumb": "https://i.ytimg.com/vi/fJEnMlVvjZc/hqdefault.jpg",
       "publishedAt": "2026-12-28T14:54:47Z",
       "live": true
-    },
-    {
-      "id": "tQR_JlaOwPk",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 #14 VCRSTORY 】サーバールーム！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/tQR_JlaOwPk/hqdefault.jpg?v=6b324002",
-      "publishedAt": "2026-12-28T10:57:16Z",
-      "live": false
-    },
-    {
-      "id": "ONScJoUONn4",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 14】今日も仕事！🔧【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/ONScJoUONn4/hqdefault.jpg?v=6b316a44",
-      "publishedAt": "2026-12-28T09:13:33Z",
-      "live": false
     },
     {
       "id": "UqepjoXzFsM",
@@ -523,38 +524,16 @@
       "en": {
         "title": "[Men only] Rako Santa has a present for you! 🎁 [Rako Otonose/MilliPro]"
       }
-    },
-    {
-      "id": "HGnJNqgW3X4",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "channelTitle": "音ノ乃のの / NononoNono",
-      "title": "【歌枠】夢がいっぱいだよね┊︎#音ノ乃のの #ののん家",
-      "thumb": "https://i.ytimg.com/vi/HGnJNqgW3X4/hqdefault.jpg",
-      "publishedAt": "2026-12-25T13:02:06Z",
-      "live": false,
-      "en": {
-        "title": "[Song frame] I have so many dreams┊︎ #Otononono #Nononya"
-      }
     }
   ],
   "live": [
     {
-      "id": "ONScJoUONn4",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 14】今日も仕事！🔧【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/ONScJoUONn4/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-28T09:13:33Z",
-      "status": "live"
-    },
-    {
-      "id": "tQR_JlaOwPk",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #14 VCRSTORY 】サーバールーム！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/tQR_JlaOwPk/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-28T10:57:16Z",
+      "id": "XekcapVYGUU",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "title": "【鼻声雑談】体調回復！カッスMVを仕上げる【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/XekcapVYGUU/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-29T00:49:31Z",
       "status": "live"
     }
   ]
