@@ -120,6 +120,16 @@
        }
      }
    },
+   "push": {
+     "subs": {
+       "$playerId": {
+         "$subId": {
+           ".write": true,
+           ".validate": "newData.hasChildren(['endpoint','keys','updatedAt']) && newData.child('endpoint').isString() && newData.child('updatedAt').isNumber()"
+         }
+       }
+     }
+   },
    "cursorStats": {
      "$key": {
        ".write": true,
