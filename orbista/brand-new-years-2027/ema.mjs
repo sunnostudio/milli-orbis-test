@@ -27,19 +27,13 @@ import {
   isEmaBlocked
 } from "./ema-filter.mjs";
 import { initEmaGallery } from "./ema-gallery.mjs";
+import {
+  createEmaGalleryDialog,
+  loadEmaFonts
+} from "./ema-gallery-dialog.mjs";
 
 const WISH_MAX = 40;
 const NAME_MAX = 12;
-
-const EMA_FONT_LOADS = [
-  '400 32px "Shippori Mincho"',
-  '500 32px "Shippori Mincho"',
-  '600 32px "Shippori Mincho"',
-  '700 32px "Shippori Mincho"',
-  '400 16px "Noto Sans JP"',
-  '500 16px "Noto Sans JP"',
-  '600 16px "Noto Sans JP"'
-];
 
 const canvas = document.querySelector("#emaCanvas");
 const form = document.querySelector("#emaForm");
@@ -57,12 +51,6 @@ const actionsHintText = document.querySelector("#emaActionsHintText");
 const zoomOpenButton = document.querySelector("#emaZoomOpen");
 const zoomDialog = document.querySelector("#emaZoomDialog");
 const zoomImage = document.querySelector("#emaZoomImage");
-const galleryDialog = document.querySelector("#emaGalleryDialog");
-const galleryDialogImage = document.querySelector("#emaGalleryDialogImage");
-const galleryDialogCaption = document.querySelector("#emaGalleryDialogCaption");
-const galleryDialogStatus = document.querySelector("#emaGalleryDialogStatus");
-const galleryDialogSave = document.querySelector("#emaGalleryDialogSave");
-const galleryCanvas = document.createElement("canvas");
 const iosDevice = isIOSDevice();
 
 const state = {
@@ -80,23 +68,6 @@ let renderQueued = false;
 let fontLoadTimer = 0;
 let statusTimer = 0;
 let galleryControls = null;
-let galleryView = null;
-let galleryOpenToken = 0;
-
-function loadEmaFonts(text = "") {
-  if (!document.fonts || typeof document.fonts.load !== "function") {
-    return Promise.resolve();
-  }
-
-  const sample = String(text || "ミリ神社奉納願い事ニックネーム0123456789BRAND NEW YEARS 2027");
-  const loads = EMA_FONT_LOADS.map((font) => document.fonts.load(font, sample));
-  const timeout = new Promise((resolve) => window.setTimeout(resolve, 4000));
-
-  return Promise.race([
-    Promise.allSettled(loads).then(() => document.fonts.ready),
-    timeout
-  ]).catch(() => {});
-}
 
 function requestFontLoad(text) {
   window.clearTimeout(fontLoadTimer);
@@ -181,118 +152,6 @@ function setStatus(message) {
       statusBox.textContent = "";
     }, 8000);
   }
-}
-
-function setGalleryDialogStatus(message = "") {
-  if (galleryDialogStatus) galleryDialogStatus.textContent = message;
-}
-
-function releaseGalleryView() {
-  if (galleryView?.url) URL.revokeObjectURL(galleryView.url);
-  galleryView = null;
-  galleryOpenToken += 1;
-  if (galleryDialogImage) {
-    galleryDialogImage.removeAttribute("src");
-    delete galleryDialogImage.dataset.url;
-  }
-  if (galleryDialogCaption) galleryDialogCaption.textContent = "";
-  if (galleryDialogSave) galleryDialogSave.disabled = true;
-  setGalleryDialogStatus();
-}
-
-function closeGalleryDialog() {
-  if (!galleryDialog) return;
-  if (typeof galleryDialog.close === "function") {
-    galleryDialog.close();
-  } else {
-    galleryDialog.removeAttribute("open");
-  }
-}
-
-async function openGalleryEntry(entry) {
-  if (!galleryDialog || !galleryDialogImage || !entry) return;
-
-  const token = ++galleryOpenToken;
-  if (galleryView?.url) URL.revokeObjectURL(galleryView.url);
-  galleryView = null;
-  if (galleryDialogSave) galleryDialogSave.disabled = true;
-  setGalleryDialogStatus("絵馬を準備しています…");
-
-  try {
-    await loadEmaFonts(`${entry.wish}${entry.nickname}`);
-    if (!state.logo) state.logo = await loadEmaLogo();
-    if (token !== galleryOpenToken) return;
-
-    const dateLabel = formatEmaDate(new Date(entry.createdAt));
-    renderEma(galleryCanvas, {
-      wish: entry.wish,
-      nickname: entry.nickname,
-      talentId: entry.talentId,
-      date: dateLabel,
-      logo: state.logo,
-      blocked: false
-    });
-    const blob = await canvasToPngBlob(galleryCanvas);
-    if (token !== galleryOpenToken) return;
-
-    const url = URL.createObjectURL(blob);
-    const idText = `No. ${entry.id.slice(-6)}`;
-    const namePart = entry.nickname ? `、ニックネーム「${entry.nickname}」` : "";
-    galleryDialogImage.src = url;
-    galleryDialogImage.dataset.url = url;
-    galleryDialogImage.alt = `願い事「${entry.wish}」${namePart}の絵馬`;
-    if (galleryDialogCaption) {
-      galleryDialogCaption.textContent = `${idText} — ${entry.nickname || "名無し"}`;
-    }
-    galleryView = {
-      entry,
-      blob,
-      url,
-      filename: emaFilename(`${dateLabel}-${entry.id.slice(-6)}`)
-    };
-    if (galleryDialogSave) galleryDialogSave.disabled = false;
-    setGalleryDialogStatus();
-
-    if (typeof galleryDialog.showModal === "function") {
-      if (!galleryDialog.open) galleryDialog.showModal();
-    } else {
-      galleryDialog.setAttribute("open", "");
-    }
-  } catch (error) {
-    if (token !== galleryOpenToken) return;
-    console.warn("みんなの絵馬を表示できませんでした。", error);
-    setStatus("みんなの絵馬を表示できませんでした。時間をおいて、もう一度お試しください。");
-    setGalleryDialogStatus("絵馬を表示できませんでした。時間をおいて、もう一度お試しください。");
-  }
-}
-
-function saveGalleryImage() {
-  if (!galleryView?.blob) return;
-  const view = galleryView;
-  galleryDialogSave.disabled = true;
-  setGalleryDialogStatus("画像を準備しています…");
-
-  deliverEmaImage(view.blob, view.filename, {
-    title: "ミリ神社の絵馬",
-    text: "ミリ神社の絵馬"
-  }).then((result) => {
-    if (result === "shared") {
-      setGalleryDialogStatus("共有が完了しました。写真アプリへ保存できます。");
-    } else if (result === "cancelled") {
-      setGalleryDialogStatus("共有をキャンセルしました。");
-    } else if (result === "unsupported") {
-      setGalleryDialogStatus("このブラウザーでは共有シートを開けません。Safariでお試しください。");
-    } else if (result === "downloaded") {
-      setGalleryDialogStatus("画像をダウンロードしました。");
-    } else {
-      setGalleryDialogStatus("画像を保存できませんでした。もう一度お試しください。");
-    }
-  }).catch((error) => {
-    console.error(error);
-    setGalleryDialogStatus("画像を保存できませんでした。もう一度お試しください。");
-  }).finally(() => {
-    if (galleryView === view && galleryDialogSave) galleryDialogSave.disabled = false;
-  });
 }
 
 function openZoom() {
@@ -583,13 +442,6 @@ zoomDialog?.addEventListener("close", () => {
   zoomImage?.removeAttribute("src");
 });
 
-galleryDialog?.addEventListener("click", (event) => {
-  if (event.target === galleryDialog) closeGalleryDialog();
-});
-
-galleryDialog?.addEventListener("close", releaseGalleryView);
-galleryDialogSave?.addEventListener("click", saveGalleryImage);
-
 if (document.fonts?.addEventListener) {
   document.fonts.addEventListener("loadingdone", scheduleRender);
 }
@@ -603,9 +455,18 @@ wishInput.addEventListener("keydown", (event) => {
 
 render();
 
+const galleryEntryDialog = createEmaGalleryDialog({
+  dialog: document.querySelector("#emaGalleryDialog"),
+  image: document.querySelector("#emaGalleryDialogImage"),
+  caption: document.querySelector("#emaGalleryDialogCaption"),
+  status: document.querySelector("#emaGalleryDialogStatus"),
+  saveButton: document.querySelector("#emaGalleryDialogSave"),
+  onError: (message) => setStatus(message)
+});
+
 galleryControls = initEmaGallery({
   getDraft,
-  onOpenEntry: openGalleryEntry
+  onOpenEntry: (entry) => galleryEntryDialog.openEntry(entry)
 });
 
 loadEmaFonts().then(() => scheduleRender());

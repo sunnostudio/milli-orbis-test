@@ -25,6 +25,8 @@
   <meta name="twitter:image:alt" content="昼のミリ神社とBrand New Years 2027のロゴ">
   <link rel="canonical" href="https://milli-orbis-portal.pages.dev/orbista/brand-new-years-2027/">
   <link rel="icon" href="../../images/icon/Milli%20Orbis.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="image" type="image/avif" media="(max-aspect-ratio: 1/1)"
         href="assets/shrine/shrine-day-portrait-720.avif"
         imagesrcset="assets/shrine/shrine-day-portrait-540.avif 540w, assets/shrine/shrine-day-portrait-720.avif 720w, assets/shrine/shrine-day-portrait-1080.avif 1080w"
@@ -131,6 +133,26 @@
         <p class="ema-invite__note"><span>願い事は40文字まで</span><span>画像は端末内で生成</span><span>みんなの絵馬に飾れる</span></p>
       </div>
     </section>
+
+    <section class="home-gallery" id="ema-gallery" aria-labelledby="ema-gallery-title">
+      <div class="home-gallery__panel">
+        <div class="home-gallery__head">
+          <p class="section-kicker">MINNA NO EMA</p>
+          <h2 id="ema-gallery-title">みんなの絵馬</h2>
+          <p class="home-gallery__lead">
+            ミリ神社に飾られた、みんなの願い。<br>
+            最新の絵馬から、スクロールで続きもご覧いただけます。
+          </p>
+        </div>
+        <ul class="home-gallery__grid" id="homeGalleryGrid" aria-label="みんなの絵馬の一覧"></ul>
+        <p class="home-gallery__status" id="homeGalleryStatus" role="status" aria-live="polite"></p>
+        <div class="home-gallery__sentinel" id="homeGallerySentinel" aria-hidden="true"></div>
+        <button class="home-gallery__retry" id="homeGalleryRetry" type="button" hidden>再読み込み</button>
+        <p class="home-gallery__note">
+          掲載中の絵馬に問題がある場合は、各絵馬の「通報・削除依頼」からご連絡ください。運営の判断で予告なく削除することがあります。
+        </p>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -147,6 +169,24 @@
     <a class="footer-back" href="../index.html">ORBISTA トップへ戻る</a>
     <small>© 2027 Milli Orbis（非公式ファンサイト）</small>
   </footer>
+  <dialog class="ema-zoom" id="emaGalleryDialog" aria-labelledby="emaGalleryDialogTitle">
+    <div class="ema-zoom__inner">
+      <h2 class="sr-only" id="emaGalleryDialogTitle">みんなの絵馬を拡大表示</h2>
+      <img class="ema-zoom__image" id="emaGalleryDialogImage" alt="" width="1200" height="1080" decoding="async">
+      <p class="ema-zoom__caption" id="emaGalleryDialogCaption"></p>
+      <div class="ema-zoom__actions">
+        <button class="ema-zoom__save" id="emaGalleryDialogSave" type="button" disabled>
+          <span aria-hidden="true">↓</span>
+          <span>画像を保存</span>
+        </button>
+        <form method="dialog">
+          <button class="ema-zoom__close" type="submit">閉じる</button>
+        </form>
+      </div>
+      <p class="ema-zoom__status" id="emaGalleryDialogStatus" role="status" aria-live="polite"></p>
+    </div>
+  </dialog>
   <script src="shrine-hero.js" defer></script>
+  <script type="module" src="home-gallery.mjs"></script>
 </body>
 </html>

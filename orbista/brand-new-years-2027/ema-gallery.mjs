@@ -167,6 +167,8 @@ function buildReportUrl(entry) {
 
 function buildCard(entry, onOpenEntry) {
   const talent = entry.talentId ? getEmaTalent(entry.talentId) : null;
+  const dateText = formatEmaDate(new Date(entry.createdAt));
+  const nameText = `— ${entry.nickname || "名無し"}`;
 
   const item = document.createElement("li");
   item.className = "ema-card";
@@ -174,8 +176,7 @@ function buildCard(entry, onOpenEntry) {
   const openButton = document.createElement("button");
   openButton.type = "button";
   openButton.className = "ema-card__open";
-  const namePart = entry.nickname ? `、ニックネーム「${entry.nickname}」` : "";
-  openButton.setAttribute("aria-label", `願い事「${entry.wish}」${namePart}の絵馬を拡大して見る`);
+  openButton.setAttribute("aria-label", `${dateText} ${entry.wish} ${nameText} の絵馬を拡大して見る`);
   openButton.addEventListener("click", () => {
     if (typeof onOpenEntry === "function") onOpenEntry(entry);
   });
@@ -194,7 +195,7 @@ function buildCard(entry, onOpenEntry) {
 
   const date = document.createElement("span");
   date.className = "ema-card__date";
-  date.textContent = formatEmaDate(new Date(entry.createdAt));
+  date.textContent = dateText;
 
   top.append(crest, date);
 
@@ -204,7 +205,7 @@ function buildCard(entry, onOpenEntry) {
 
   const name = document.createElement("span");
   name.className = "ema-card__name";
-  name.textContent = entry.nickname ? `— ${entry.nickname}` : "— 名無し";
+  name.textContent = nameText;
 
   plaque.append(top, wish, name);
   openButton.append(plaque);
@@ -500,5 +501,272 @@ export function initEmaGallery({ getDraft, onOpenEntry } = {}) {
   return {
     syncPublishButton,
     refreshGallery: requestGalleryLoad
+  };
+}
+
+/*
+ * 本編ページ向け「みんなの絵馬」フィード
+ * 最新の数枚を表示し、スクロールに応じて過去の絵馬を追加読み込みする。
+ * カード生成・データ検証・NGフィルターは絵馬ページの一覧と共通。
+ */
+const FEED_INITIAL_SIZE = 6;
+const FEED_PAGE_SIZE = 12;
+const FEED_AUTO_LOAD_MARGIN = 400;
+
+export function initEmaGalleryFeed({
+  root,
+  grid,
+  status,
+  retry,
+  sentinel,
+  initialSize = FEED_INITIAL_SIZE,
+  pageSize = FEED_PAGE_SIZE,
+  onOpenEntry
+} = {}) {
+  if (!grid) return null;
+
+  const INITIAL = Math.max(1, initialSize);
+  const PAGE = Math.max(1, pageSize);
+  // endAt は境界の1件（すでに表示済み）も含むため、1件多く取得する。
+  const PAGE_LIMIT = PAGE + 1;
+  const supportsObserver = "IntersectionObserver" in window;
+
+  const seen = new Set();
+  let boundary = null;
+  let hasMore = true;
+  let loading = false;
+  let loaded = false;
+  let paused = false;
+  let count = 0;
+  let started = false;
+  let actionMode = null;
+  let startObserver = null;
+  let sentinelObserver = null;
+
+  function setStatus(message = "", tone = "") {
+    if (!status) return;
+    status.textContent = message;
+    if (tone) status.dataset.tone = tone;
+    else delete status.dataset.tone;
+  }
+
+  function setAction(mode = null) {
+    actionMode = mode;
+    if (!retry) return;
+    retry.hidden = !mode;
+    if (mode === "more") retry.textContent = "もっと見る";
+    else if (mode) retry.textContent = "再読み込み";
+  }
+
+  function parseSnapshot(snapshot) {
+    const raw = [];
+    snapshot.forEach((child) => {
+      raw.push({ id: child.key, value: child.val() });
+    });
+
+    const entries = [];
+    for (const item of raw) {
+      const entry = normalizeEntry(item.id, item.value);
+      if (entry) entries.push(entry);
+    }
+
+    let nextBoundary = null;
+    if (raw.length) {
+      const oldest = raw[0];
+      const createdAt = oldest.value?.createdAt;
+      if (typeof createdAt === "number" && Number.isFinite(createdAt)) {
+        nextBoundary = { createdAt, id: oldest.id };
+      }
+    }
+
+    return { entries, rawCount: raw.length, nextBoundary };
+  }
+
+  function appendCards(entries) {
+    if (!entries.length) return;
+    const fragment = document.createDocumentFragment();
+    for (const entry of entries) {
+      fragment.append(buildCard(entry, onOpenEntry));
+    }
+    grid.append(fragment);
+  }
+
+  function stopSentinelObserver() {
+    if (!sentinelObserver) return;
+    sentinelObserver.disconnect();
+    sentinelObserver = null;
+  }
+
+  function requestMore() {
+    if (!loaded || loading || paused || !hasMore) return;
+    loadMore();
+  }
+
+  function setupSentinelObserver() {
+    if (!supportsObserver || !sentinel || sentinelObserver) return;
+    sentinelObserver = new IntersectionObserver((entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) requestMore();
+    }, { rootMargin: `${FEED_AUTO_LOAD_MARGIN}px 0px` });
+    sentinelObserver.observe(sentinel);
+  }
+
+  function maybeAutoLoad() {
+    if (!supportsObserver || !sentinel || !loaded || loading || paused || !hasMore) return;
+    const rect = sentinel.getBoundingClientRect();
+    if (rect.top <= window.innerHeight + FEED_AUTO_LOAD_MARGIN) requestMore();
+  }
+
+  async function loadInitial() {
+    if (loading) return;
+    loading = true;
+    paused = false;
+    setAction(null);
+    stopSentinelObserver();
+    setStatus("みんなの絵馬を読み込んでいます…", "loading");
+
+    try {
+      const db = await ensureDb();
+      const snapshot = await db.ref(DB_PATH)
+        .orderByChild("createdAt")
+        .limitToLast(INITIAL)
+        .once("value");
+      const parsed = parseSnapshot(snapshot);
+
+      seen.clear();
+      grid.replaceChildren();
+      const fresh = [];
+      for (let i = parsed.entries.length - 1; i >= 0; i -= 1) {
+        const entry = parsed.entries[i];
+        if (seen.has(entry.id)) continue;
+        seen.add(entry.id);
+        fresh.push(entry);
+      }
+      appendCards(fresh);
+
+      count = fresh.length;
+      boundary = parsed.nextBoundary;
+      hasMore = parsed.rawCount >= INITIAL && Boolean(boundary);
+      loaded = true;
+
+      if (count === 0) {
+        setStatus("まだ絵馬がありません。最初の一枚を飾ってみましょう。", "empty");
+        hasMore = false;
+        setAction(null);
+      } else if (hasMore) {
+        setStatus();
+        if (supportsObserver) setupSentinelObserver();
+        else setAction("more");
+      } else {
+        setStatus("すべての絵馬を表示しました。", "end");
+        setAction(null);
+      }
+    } catch (error) {
+      console.warn("みんなの絵馬の読み込みに失敗しました。", error);
+      loaded = false;
+      setStatus("みんなの絵馬を読み込めませんでした。時間をおいて再読み込みしてください。", "error");
+      setAction("retry-initial");
+    } finally {
+      loading = false;
+      if (loaded && hasMore && !paused) {
+        if (!supportsObserver) setAction("more");
+        else window.requestAnimationFrame(maybeAutoLoad);
+      }
+    }
+  }
+
+  async function loadMore() {
+    if (loading || !loaded || !hasMore || !boundary) return;
+    loading = true;
+    paused = false;
+    setAction(null);
+    setStatus("さらに読み込んでいます…", "loading");
+
+    try {
+      const db = await ensureDb();
+      const snapshot = await db.ref(DB_PATH)
+        .orderByChild("createdAt")
+        .endAt(boundary.createdAt, boundary.id)
+        .limitToLast(PAGE_LIMIT)
+        .once("value");
+      const parsed = parseSnapshot(snapshot);
+
+      const fresh = [];
+      for (let i = parsed.entries.length - 1; i >= 0; i -= 1) {
+        const entry = parsed.entries[i];
+        if (seen.has(entry.id)) continue;
+        seen.add(entry.id);
+        fresh.push(entry);
+      }
+      appendCards(fresh);
+
+      count += fresh.length;
+      if (parsed.nextBoundary) boundary = parsed.nextBoundary;
+      hasMore = parsed.rawCount >= PAGE_LIMIT && fresh.length > 0;
+
+      if (hasMore) {
+        setStatus();
+        if (!supportsObserver) setAction("more");
+      } else {
+        stopSentinelObserver();
+        setAction(null);
+        if (count === 0) {
+          setStatus("まだ絵馬がありません。最初の一枚を飾ってみましょう。", "empty");
+        } else {
+          setStatus("すべての絵馬を表示しました。", "end");
+        }
+      }
+    } catch (error) {
+      console.warn("みんなの絵馬の続きを読み込めませんでした。", error);
+      paused = true;
+      setStatus("続きを読み込めませんでした。時間をおいて再読み込みしてください。", "error");
+      setAction("retry-more");
+    } finally {
+      loading = false;
+      if (hasMore && !paused) {
+        if (!supportsObserver) setAction("more");
+        else window.requestAnimationFrame(maybeAutoLoad);
+      }
+    }
+  }
+
+  retry?.addEventListener("click", () => {
+    if (loading) return;
+    if (actionMode === "more") {
+      setAction(null);
+      requestMore();
+    } else if (actionMode === "retry-initial") {
+      loadInitial();
+    } else if (actionMode === "retry-more") {
+      paused = false;
+      setAction(null);
+      loadMore();
+    }
+  });
+
+  function start() {
+    if (started) return;
+    started = true;
+    if (startObserver) {
+      startObserver.disconnect();
+      startObserver = null;
+    }
+    loadInitial();
+  }
+
+  if (root && supportsObserver) {
+    startObserver = new IntersectionObserver((entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) start();
+    }, { rootMargin: `${FEED_AUTO_LOAD_MARGIN}px 0px` });
+    startObserver.observe(root);
+  } else {
+    start();
+  }
+
+  return {
+    setStatus,
+    refresh() {
+      if (loading) return;
+      loadInitial();
+    }
   };
 }

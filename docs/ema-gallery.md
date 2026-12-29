@@ -1,6 +1,6 @@
 # ミリ神社 絵馬「みんなの絵馬」掲示機能
 
-作成日: 2026-12-21 / 実装: `orbista/brand-new-years-2027/ema.html`・`ema.mjs`・`ema-gallery.mjs`・`ema-filter.mjs`
+作成日: 2026-12-21 / 実装: `orbista/brand-new-years-2027/ema.html`・`ema.mjs`・`ema-gallery.mjs`・`ema-gallery-dialog.mjs`・`home-gallery.mjs`・`ema-filter.mjs`
 
 ## 1. 概要
 
@@ -60,11 +60,15 @@
   - 同一端末から30秒間隔・1日3枚まで（LocalStorage 判定）
   - 同じ内容（願い事・ニックネーム・飾り）の重複掲示を抑止
   - 1日の上限・連続投稿の判定はブラウザー保存のため、完全な不正防止ではない。荒らしが続く場合は Firebase Authentication の必須化やコンソールでの削除で対応する。
-- 一覧:
+- 一覧（絵馬ページ）:
   - セクションが画面付近に来たら `IntersectionObserver` で遅延読み込み。
   - `orderByChild("createdAt").limitToLast(12)` で取得し、「もっと見る」で12件ずつ最大48件まで表示。新規投稿はリアルタイムで反映。
   - 読み込み失敗時は「再読み込み」ボタンを表示。
-- カードを開くと `ema-art.mjs` で再生成した絵馬をダイアログ表示し、「画像を保存」でPNG保存（iPhone/iPadは共有シート）できる。
+- 一覧（お正月本編 `index.html`）:
+  - 本編にも読み取り専用の「みんなの絵馬」セクションを設置。最新6件を初期表示し、セクションのセンチネルが画面付近に来たら12件ずつ古い絵馬を追加読み込みする無限スクロール（`initEmaGalleryFeed`）。件数上限は設けず、最古まで読み込むと「すべての絵馬を表示しました。」を表示する。
+  - 読み込みは `IntersectionObserver` でセクションが画面付近に来てから開始。`orderByChild("createdAt")` と `endAt(createdAt, key)` + `limitToLast` のカーソル方式で取得する。読み込み時点のスナップショットのため、新規投稿は再読み込みで反映される。
+  - カード生成・データ検証・NGフィルター・通報リンクは絵馬ページの一覧と共通。読み込み失敗時は「再読み込み」ボタンを表示。
+- カードを開くと `ema-art.mjs` で再生成した絵馬をダイアログ表示し、「画像を保存」でPNG保存（iPhone/iPadは共有シート）できる（`ema-gallery-dialog.mjs` を絵馬ページ・本編で共用）。
 - 通報・削除依頼:
   - 各カードの「通報・削除依頼」から `/contact.html?entry=service&target=orbis&kind=remove&body=...#contactPageRoot` を開く。
   - `scripts/contact.js` の `renderPageForm()` が `kind` と `body` のクエリパラメータを初期値として反映する（`contact.html` のスクリプトバージョンを `?v=20261221` に更新）。
