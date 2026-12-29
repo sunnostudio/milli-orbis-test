@@ -132,12 +132,12 @@ window.SONG_MASTER = {
       }
     },
     "ブルアンビエンス＆": {
-      "title": "ブルーアンビエンス (feat. asmi)",
-      "artist": "Mrs. GREEN APPLE",
-      "album": "Unity - EP",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/45/11/66/45116621-c965-642d-43ef-b8cf33711bde/22UMGIM58754.rgb.jpg/600x600bb.jpg",
+      "title": "ブルーアンビエンス",
+      "artist": "Micah Blue",
+      "album": "ブルーアンビエンス - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/7f/42/2f7f4220-7576-27ab-7e01-b6d6faa013e3/199999791256.png/600x600bb.jpg",
       "en": {
-        "title": "Blue Ambience (feat. asmi)"
+        "title": "blue ambience"
       }
     },
     "letterstome-.": {
@@ -184,9 +184,9 @@ window.SONG_MASTER = {
     },
     "henceforth": {
       "title": "Henceforth",
-      "artist": "Orangestar",
-      "album": "And So Henceforth,",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5c/53/e7/5c53e7bb-43b4-8b85-af49-cb603ceb03df/PCCA_06218_A.jpg/600x600bb.jpg"
+      "artist": "Akuya",
+      "album": "Henceforth - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/a1/b0/79a1b01c-4ba8-d8cd-f624-c44dee43b7dc/5063535037946_cover.jpg/600x600bb.jpg"
     },
     "デビットビット": {
       "title": "デビットビット",
@@ -441,12 +441,12 @@ window.SONG_MASTER = {
       }
     },
     "点描の唄mrs.greenapple": {
-      "title": "点描の唄 (feat. 井上苑子)",
-      "artist": "Mrs. GREEN APPLE",
-      "album": "青と夏 - EP",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/34/27/08/3427087f-2d39-4847-9b19-052dd3589014/18UMGIM36633.rgb.jpg/600x600bb.jpg",
+      "title": "点描の唄",
+      "artist": "石崎ひゅーい",
+      "album": "night milk",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/77/9c/8e779cb1-6db7-e22b-5eda-aa827cb48e38/4547366719338.jpg/600x600bb.jpg",
       "en": {
-        "title": "Pointillist Song (feat. Sonoko Inoue)"
+        "title": "Pointillist song"
       }
     },
     "シスラブ＆": {
@@ -837,12 +837,12 @@ window.SONG_MASTER = {
       }
     },
     "男の子の目的は何？": {
-      "title": "メロリ",
-      "artist": "Hey! Say! JUMP",
-      "album": "S say",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/ca/56/a8ca56fa-2106-4056-1ffa-dc4a0fa0af2e/4517331098560.jpg/600x600bb.jpg",
+      "title": "うっせぇわ",
+      "artist": "Ado",
+      "album": "うっせぇわ - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cb/82/41/cb8241a3-5324-bbaa-8da2-33c5b29b1c7d/20UMGIM76771.rgb.jpg/600x600bb.jpg",
       "en": {
-        "title": "Melori"
+        "title": "I'm so tired"
       }
     },
     "1000年生きてる": {
@@ -937,9 +937,9 @@ window.SONG_MASTER = {
     },
     "unravel": {
       "title": "unravel",
-      "artist": "ヨルシカ",
+      "artist": "TK from 凛として時雨",
       "album": "unravel - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/39/72/eb39729f-302e-b75e-7116-b2d88c2cfaff/26UM1IM12728.rgb.jpg/600x600bb.jpg"
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fc/56/26/fc562659-e258-c30e-8dea-2381545a7806/jacket_AICL02706B00Z_550.jpg/600x600bb.jpg"
     },
     "ヤミタイガル-れるりり": {
       "title": "ヤミタイガール",
@@ -1391,21 +1391,6 @@ window.SONG_MASTER = {
       "album": "slash - Single",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/e5/75/38e57594-3fb3-b71c-55fd-6aa2e7ce6d7e/4547366615692.jpg/600x600bb.jpg"
     },
-    "legendofmermaid": {
-      "title": "Legend of Mermaid",
-      "artist": "中田あすみ、寺門仁美、浅野まゆみ",
-      "album": "太陽の楽園~Promised Land~ (ぴちぴちピッチオープニングテーマ) - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f4/5b/35/f45b355a-c066-dcfd-b08c-c8645cf1939d/PCCG_00608.jpg/600x600bb.jpg"
-    },
-    "かすかなはな": {
-      "title": "かすかなはな",
-      "artist": "Rainych",
-      "album": "かすかなはな - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/68/f6/5b68f64c-c7d5-e95d-18ac-c13915e44fe7/199999632047.png/600x600bb.jpg",
-      "en": {
-        "title": "A faint flower"
-      }
-    },
     "恋するフォチュンクッキ＆あつまる＆ぴこぴこぐらむ＆ほし": {
       "title": "恋するフォーチュンクッキー",
       "artist": "AKB48",
@@ -1677,7 +1662,7 @@ window.SONG_MASTER = {
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9d/1e/4d/9d1e4da0-f56e-5375-a780-7dd04f06479b/00600406441225.rgb.jpg/600x600bb.jpg"
     },
     "trustonme-themeofe.t.e": {
-      "title": "Trust On Me -Theme of E.T.E- (feat. MARiA) [Instrumental]",
+      "title": "Trust On Me -Theme of E.T.E- (feat. MARiA)",
       "artist": "小室哲哉",
       "album": "Trust On Me -Theme of E.T.E- (feat. MARiA) - Single",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d6/db/f6/d6dbf678-2d9d-0d39-22a9-f2e60809f800/PCSP_04640_A.jpg/600x600bb.jpg"
@@ -1759,9 +1744,9 @@ window.SONG_MASTER = {
     },
     "キュトなカノジョ": {
       "title": "キュートなカノジョ",
-      "artist": "IZUMI",
-      "album": "PALETTE5",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a1/92/22/a1922258-5ccd-edba-3fdb-67721181c362/PCSP_03942.jpg/600x600bb.jpg",
+      "artist": "春猿火",
+      "album": "CREAM PUFF LIVE 2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0d/24/18/0d241844-7ee4-5192-cd81-ca07eae4607a/ANTCD-46565.jpg/600x600bb.jpg",
       "en": {
         "title": "cute girlfriend"
       }
@@ -1838,8 +1823,8 @@ window.SONG_MASTER = {
     "花に亡霊-ヨルシカ": {
       "title": "花に亡霊",
       "artist": "ヨルシカ",
-      "album": "盗作",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/40/24/d0402416-addd-18e9-dd7f-4f93743e51b4/20UMGIM49946.rgb.jpg/600x600bb.jpg",
+      "album": "花に亡霊 - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f4/d9/17/f4d917db-8c8c-1823-e9c3-3704d7e61881/20UMGIM22068.rgb.jpg/600x600bb.jpg",
       "en": {
         "title": "ghost in the flower"
       }
@@ -1917,12 +1902,12 @@ window.SONG_MASTER = {
       }
     },
     "君がいる世界へ一花依世界日本語版": {
-      "title": "かくれんぼ",
-      "artist": "優里",
-      "album": "かくれんぼ - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/53/46/be534605-c062-2cea-0e91-137f517a1e42/079175_J.jpg/600x600bb.jpg",
+      "title": "ブルーアンバー",
+      "artist": "back number",
+      "album": "ブルーアンバー - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/b9/bc/d5b9bc67-dc87-e451-1ccb-67f3e8b77aa6/25UMGIM41036.rgb.jpg/600x600bb.jpg",
       "en": {
-        "title": "hide and seek"
+        "title": "blue amber"
       }
     },
     "メルティランドナイトメア": {
@@ -1971,13 +1956,10 @@ window.SONG_MASTER = {
       }
     },
     "メリュいました": {
-      "title": "突破口",
+      "title": "人として",
       "artist": "SUPER BEAVER",
-      "album": "突破口 / 自慢になりたい - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5e/a6/f1/5ea6f10f-a8b4-d2ac-2a93-13afdb904358/4547366478778.jpg/600x600bb.jpg",
-      "en": {
-        "title": "breakthrough"
-      }
+      "album": "27",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/2d/4a/7a/2d4a7a8c-9101-e1f7-9f93-e488f7bbd137/082705_J.jpg/600x600bb.jpg"
     },
     "放課後のプレアデスいました": {
       "title": "Stella-rium",
@@ -2277,10 +2259,13 @@ window.SONG_MASTER = {
       }
     },
     "cパト": {
-      "title": "Jolene",
-      "artist": "ドリー・パートン",
-      "album": "Jolene",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0b/f8/1e/0bf81e88-de6e-aba3-9fd4-e7407bfbcc31/886445438048.jpg/600x600bb.jpg"
+      "title": "Cパートだよ☆",
+      "artist": "桶狭間ありさ",
+      "album": "TVアニメ「ばっどがーる」オリジナル・サウンドトラック",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/d0/13/3bd01359-018c-f6b4-f4b4-7c42eaa4a59e/NOPA-7920.jpg/600x600bb.jpg",
+      "en": {
+        "title": "It's part C☆"
+      }
     },
     "忘れじの言の葉": {
       "title": "忘れじの言の葉 (feat. 安次嶺希和子) [2022]",
@@ -2887,9 +2872,9 @@ window.SONG_MASTER = {
     },
     "夢を叶えてドラえもん": {
       "title": "夢をかなえてドラえもん",
-      "artist": "mao",
-      "album": "テレビ朝日系アニメ「ドラえもん」主題歌 夢をかなえてドラえもん - EP",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/ac/d3/20/acd3206f-2684-b149-8e82-1c6f52054217/COCC-16954.jpg/600x600bb.jpg",
+      "artist": "mao & ひまわりキッズ",
+      "album": "テレビアニメ放送40周年記念ドラえもん うたのコレクション",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c2/7c/f4/c27cf448-7264-b818-07fc-549405508045/COCX-40818.jpg/600x600bb.jpg",
       "en": {
         "title": "Doraemon make your dreams come true"
       }
@@ -3006,10 +2991,13 @@ window.SONG_MASTER = {
       }
     },
     "お披露目3": {
-      "title": "PLAY THAT feat. 登坂広臣,Crystal Kay,CRAZYBOY",
-      "artist": "PKCZ(R)",
-      "album": "PLAY THAT feat. 登坂広臣,Crystal Kay,CRAZYBOY - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f2/57/3a/f2573a22-4f06-2e0d-5c0d-eeea0f7e1a96/ANTCD-22188.jpg/600x600bb.jpg"
+      "title": "高嶺の花子さん",
+      "artist": "back number",
+      "album": "アンコール",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f6/4c/e7/f64ce745-cb2a-c64c-2a18-6089665897ac/00602577303777.rgb.jpg/600x600bb.jpg",
+      "en": {
+        "title": "Hanako from Takamine"
+      }
     },
     "クリエイタ様ご紹介": {
       "title": "とくべチュ、して",

@@ -1221,11 +1221,6 @@ window.SONGS = {
       "urls": [
         {
           "id": "g4qGSYgxHLU",
-          "memberId": "koma",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "id": "g4qGSYgxHLU",
           "memberId": "nuhu",
           "publishedAt": "2026-08-19"
         },
@@ -1818,7 +1813,7 @@ window.SONGS = {
         {
           "id": "yynYqcLJYPk",
           "memberId": "koma",
-          "publishedAt": "2026-07-05"
+          "publishedAt": "2025-12-26"
         },
         {
           "id": "yynYqcLJYPk",
@@ -2319,11 +2314,6 @@ window.SONGS = {
         },
         {
           "id": "OH0g_7k-7aI",
-          "memberId": "koma",
-          "publishedAt": "2026-07-05"
-        },
-        {
-          "id": "OH0g_7k-7aI",
           "memberId": "konomi",
           "publishedAt": "2026-04-01"
         },
@@ -2441,11 +2431,6 @@ window.SONGS = {
           "id": "g5Y9wMxEwKw",
           "memberId": "akubi",
           "publishedAt": "2025-08-12"
-        },
-        {
-          "id": "g5Y9wMxEwKw",
-          "memberId": "koma",
-          "publishedAt": "2026-07-05"
         },
         {
           "id": "g5Y9wMxEwKw",
@@ -3289,31 +3274,6 @@ window.SONGS = {
           "publishedAt": "2025-04-22"
         }
       ]
-    },
-    {
-      "title": "Legend of Mermaid",
-      "key": "legendofmermaid",
-      "urls": [
-        {
-          "id": "aNAtfWD3p3s",
-          "memberId": "koma",
-          "publishedAt": "2026-07-05"
-        }
-      ]
-    },
-    {
-      "title": "かすかなはな",
-      "key": "かすかなはな",
-      "urls": [
-        {
-          "id": "UmduleNuT4w",
-          "memberId": "koma",
-          "publishedAt": "2026-07-05"
-        }
-      ],
-      "en": {
-        "title": "A faint flower"
-      }
     },
     {
       "title": "恋するフォーチュンクッキー",
