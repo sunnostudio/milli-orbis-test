@@ -1849,16 +1849,16 @@
       "rawOrder": "2026年11月30日 〜 2026年12月30日",
       "rawShip": "2027年6月下旬頃まで"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
-      "まもなく終了",
+      "inventory-policy-denied",
       "常設同梱不可",
       "虹深°ぬふ"
     ],
     "product_type": "アクリルグッズ",
-    "available": true,
+    "available": false,
     "published_at": "2026-11-30T20:45:46+09:00"
   },
   {
@@ -1886,16 +1886,16 @@
       "rawOrder": "2026年11月30日 〜 2026年12月30日",
       "rawShip": "2027年6月下旬頃まで"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
-      "まもなく終了",
+      "inventory-policy-denied",
       "常設同梱不可",
       "虹深°ぬふ"
     ],
     "product_type": "生活雑貨・小物",
-    "available": true,
+    "available": false,
     "published_at": "2026-11-30T20:45:45+09:00"
   },
   {
@@ -1923,16 +1923,16 @@
       "rawOrder": "2026年11月30日 〜 2026年12月30日",
       "rawShip": "2027年6月下旬頃まで"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
-      "まもなく終了",
+      "inventory-policy-denied",
       "常設同梱不可",
       "虹深°ぬふ"
     ],
     "product_type": "アクリルグッズ",
-    "available": true,
+    "available": false,
     "published_at": "2026-11-30T20:45:44+09:00"
   },
   {
@@ -1960,16 +1960,16 @@
       "rawOrder": "2026年11月30日 〜 2026年12月30日",
       "rawShip": "2027年6月下旬頃まで"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
-      "まもなく終了",
+      "inventory-policy-denied",
       "常設同梱不可",
       "虹深°ぬふ"
     ],
     "product_type": "ブロマイド・カード",
-    "available": true,
+    "available": false,
     "published_at": "2026-11-30T20:45:44+09:00"
   },
   {
@@ -1997,16 +1997,16 @@
       "rawOrder": "2026年11月30日 〜 2026年12月30日",
       "rawShip": "2027年6月下旬頃まで"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
-      "まもなく終了",
+      "inventory-policy-denied",
       "常設同梱不可",
       "虹深°ぬふ"
     ],
     "product_type": "アクリルグッズ",
-    "available": true,
+    "available": false,
     "published_at": "2026-11-30T20:45:43+09:00"
   },
   {
@@ -2034,16 +2034,16 @@
       "rawOrder": "2026年11月30日 〜 2026年12月30日",
       "rawShip": "2027年6月下旬頃まで"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
-      "まもなく終了",
+      "inventory-policy-denied",
       "常設同梱不可",
       "虹深°ぬふ"
     ],
     "product_type": "ブロマイド・カード",
-    "available": true,
+    "available": false,
     "published_at": "2026-11-30T20:45:42+09:00"
   },
   {
@@ -2071,16 +2071,16 @@
       "rawOrder": "2026年11月30日 〜 2026年12月30日 ＜発送時期＞ 2027年6月下旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】",
       "rawShip": "2027年6月下旬頃まで 【発送時期について】 発送予定時期が異なる他の商品と同一カートでご注文された場合、 最もお届け時期の遅い商品に合わせての発送となります。 お急ぎの場合、別決済にてご注文いただきますようお願いいたします。 こちらの商品は受注販売となります。 必ず発送時期を確認してご購入お願い致します。 【商品説明】"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
-      "まもなく終了",
+      "inventory-policy-denied",
       "常設同梱不可",
       "虹深°ぬふ"
     ],
     "product_type": "バッジ・ピンバッジ",
-    "available": true,
+    "available": false,
     "published_at": "2026-11-30T20:45:42+09:00"
   },
   {
@@ -2108,16 +2108,16 @@
       "rawOrder": "2026年11月30日 〜 2026年12月30日",
       "rawShip": null
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
-      "まもなく終了",
+      "inventory-policy-denied",
       "デジタルグッズ",
       "虹深°ぬふ"
     ],
     "product_type": "ボイス",
-    "available": true,
+    "available": false,
     "published_at": "2026-11-30T20:45:41+09:00"
   },
   {
@@ -2145,17 +2145,17 @@
       "rawOrder": "2026年11月30日 〜 2026年12月30日",
       "rawShip": "2026年11月30日 〜 2026年12月30日"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
-      "まもなく終了",
+      "inventory-policy-denied",
       "デジタルグッズ",
       "常設同梱不可",
       "虹深°ぬふ"
     ],
     "product_type": "フルセット",
-    "available": true,
+    "available": false,
     "published_at": "2026-11-30T20:45:40+09:00"
   },
   {
