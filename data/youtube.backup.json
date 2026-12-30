@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-29T15:34:26.817Z",
+  "updatedAt": "2026-12-30T00:02:28.641Z",
   "streams": [
-    {
-      "id": "0t4dfWMfPbI",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 15】車は直せても人生は直せない。【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/0t4dfWMfPbI/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-29T09:32:11Z",
-      "status": "live"
-    },
-    {
-      "id": "zi31qo03xco",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #15 VCRSTORY 】怪盗参上の予感⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/zi31qo03xco/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-29T10:07:13Z",
-      "status": "live"
-    },
-    {
-      "id": "1zCCjBYUWHs",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "title": "【 #VCRSTORY🌈Day12 】風邪から復帰！(鼻声継続中)MV今日で仕上げる！！！【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/1zCCjBYUWHs/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-29T10:40:00Z",
-      "status": "live"
-    },
-    {
-      "id": "CA93d9qnHEw",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "title": "【#VCRSTORY】みんなをどんどん癒します！【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/CA93d9qnHEw/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-29T13:13:31Z",
-      "status": "live"
-    },
     {
       "id": "8F-C9ivtBnE",
       "memberId": "koma",
@@ -160,13 +124,13 @@
   ],
   "videos": [
     {
-      "id": "CA93d9qnHEw",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【#VCRSTORY】みんなをどんどん癒します！【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/CA93d9qnHEw/hqdefault.jpg?v=6b328861",
-      "publishedAt": "2026-12-29T13:13:31Z",
+      "id": "0t4dfWMfPbI",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 15】車は直せても人生は直せない。【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/0t4dfWMfPbI/hqdefault.jpg",
+      "publishedAt": "2026-12-29T18:47:37Z",
       "live": false
     },
     {
@@ -175,8 +139,8 @@
       "member": "虹深°ぬふ",
       "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
       "title": "【 #VCRSTORY🌈Day12 】風邪から復帰！(鼻声継続中)MV今日で仕上げる！！！【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/1zCCjBYUWHs/hqdefault.jpg?v=6b338d4f",
-      "publishedAt": "2026-12-29T10:40:00Z",
+      "thumb": "https://i.ytimg.com/vi/1zCCjBYUWHs/hqdefault.jpg",
+      "publishedAt": "2026-12-29T18:31:14Z",
       "live": false
     },
     {
@@ -185,18 +149,18 @@
       "member": "夕霧レイ",
       "channelTitle": "夕霧レイ / YugiriRay",
       "title": "【 #15 VCRSTORY 】怪盗参上の予感⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/zi31qo03xco/hqdefault.jpg?v=6b337cb7",
-      "publishedAt": "2026-12-29T10:07:13Z",
+      "thumb": "https://i.ytimg.com/vi/zi31qo03xco/hqdefault.jpg",
+      "publishedAt": "2026-12-29T18:26:17Z",
       "live": false
     },
     {
-      "id": "0t4dfWMfPbI",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 15】車は直せても人生は直せない。【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/0t4dfWMfPbI/hqdefault.jpg?v=6b3355bb",
-      "publishedAt": "2026-12-29T09:32:11Z",
+      "id": "CA93d9qnHEw",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "【#VCRSTORY】みんなをどんどん癒します！【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/CA93d9qnHEw/hqdefault.jpg",
+      "publishedAt": "2026-12-29T18:17:18Z",
       "live": false
     },
     {
@@ -508,42 +472,5 @@
       }
     }
   ],
-  "live": [
-    {
-      "id": "0t4dfWMfPbI",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 15】車は直せても人生は直せない。【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/0t4dfWMfPbI/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-29T09:32:11Z",
-      "status": "live"
-    },
-    {
-      "id": "zi31qo03xco",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #15 VCRSTORY 】怪盗参上の予感⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/zi31qo03xco/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-29T10:07:13Z",
-      "status": "live"
-    },
-    {
-      "id": "1zCCjBYUWHs",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "title": "【 #VCRSTORY🌈Day12 】風邪から復帰！(鼻声継続中)MV今日で仕上げる！！！【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/1zCCjBYUWHs/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-29T10:40:00Z",
-      "status": "live"
-    },
-    {
-      "id": "CA93d9qnHEw",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "title": "【#VCRSTORY】みんなをどんどん癒します！【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/CA93d9qnHEw/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-29T13:13:31Z",
-      "status": "live"
-    }
-  ]
+  "live": []
 }

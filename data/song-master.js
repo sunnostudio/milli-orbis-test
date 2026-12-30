@@ -184,9 +184,9 @@ window.SONG_MASTER = {
     },
     "henceforth": {
       "title": "Henceforth",
-      "artist": "Orangestar",
-      "album": "And So Henceforth,",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5c/53/e7/5c53e7bb-43b4-8b85-af49-cb603ceb03df/PCCA_06218_A.jpg/600x600bb.jpg"
+      "artist": "Akuya",
+      "album": "Henceforth - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/a1/b0/79a1b01c-4ba8-d8cd-f624-c44dee43b7dc/5063535037946_cover.jpg/600x600bb.jpg"
     },
     "デビットビット": {
       "title": "デビットビット",
@@ -199,9 +199,9 @@ window.SONG_MASTER = {
     },
     "これから": {
       "title": "これから",
-      "artist": "コレサワ",
-      "album": "コレカラー",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/b2/63/32/b26332ff-3199-e549-efa1-54f6996f9f54/CRCP-40522.jpg/600x600bb.jpg",
+      "artist": "乃木坂46",
+      "album": "ここにはないもの (Special Edition)",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/cb/91/ae/cb91ae8f-24d7-16b6-374f-322a704cc5cb/4547366595635.jpg/600x600bb.jpg",
       "en": {
         "title": "from now"
       }
@@ -441,12 +441,12 @@ window.SONG_MASTER = {
       }
     },
     "点描の唄mrs.greenapple": {
-      "title": "点描の唄 (feat. 井上苑子)",
-      "artist": "Mrs. GREEN APPLE",
-      "album": "青と夏 - EP",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/34/27/08/3427087f-2d39-4847-9b19-052dd3589014/18UMGIM36633.rgb.jpg/600x600bb.jpg",
+      "title": "点描の唄",
+      "artist": "石崎ひゅーい",
+      "album": "night milk",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/77/9c/8e779cb1-6db7-e22b-5eda-aa827cb48e38/4547366719338.jpg/600x600bb.jpg",
       "en": {
-        "title": "Pointillist Song (feat. Sonoko Inoue)"
+        "title": "Pointillist song"
       }
     },
     "シスラブ＆": {
@@ -610,9 +610,9 @@ window.SONG_MASTER = {
     },
     "ワルドイズマイン": {
       "title": "ワールドイズマイン",
-      "artist": "ハンブレッダーズ",
-      "album": "ワールドイズマイン - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/af/91/ec/af91ec23-eb50-a61e-4e1c-204bfe448971/4517331072164.jpg/600x600bb.jpg",
+      "artist": "アーリャ(CV:上坂すみれ)",
+      "album": "ワールドイズマイン",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/72/97/1572970f-84e2-7a99-90e2-9246c809d5d5/JK_ZMCZ-17445.jpg/600x600bb.jpg",
       "en": {
         "title": "world is mine"
       }
@@ -937,9 +937,9 @@ window.SONG_MASTER = {
     },
     "unravel": {
       "title": "unravel",
-      "artist": "ヨルシカ",
+      "artist": "TK from 凛として時雨",
       "album": "unravel - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/39/72/eb39729f-302e-b75e-7116-b2d88c2cfaff/26UM1IM12728.rgb.jpg/600x600bb.jpg"
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fc/56/26/fc562659-e258-c30e-8dea-2381545a7806/jacket_AICL02706B00Z_550.jpg/600x600bb.jpg"
     },
     "ヤミタイガル-れるりり": {
       "title": "ヤミタイガール",
@@ -1649,8 +1649,8 @@ window.SONG_MASTER = {
     "カタオモイ-aimer": {
       "title": "カタオモイ",
       "artist": "Aimer",
-      "album": "BEST SELECTION \"blanc\"",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ab/ab/9b/abab9b3b-41cd-a0c0-29c0-6a1464501c0b/4547366306514.jpg/600x600bb.jpg",
+      "album": "daydream",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/46/4a/84/464a843d-14cc-e5e2-a9d6-763eb558e104/4547366270358.jpg/600x600bb.jpg",
       "en": {
         "title": "Kataomoi"
       }
@@ -1662,10 +1662,16 @@ window.SONG_MASTER = {
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9d/1e/4d/9d1e4da0-f56e-5375-a780-7dd04f06479b/00600406441225.rgb.jpg/600x600bb.jpg"
     },
     "trustonme-themeofe.t.e": {
-      "title": "Trust On Me -Theme of E.T.E- (feat. MARiA) [Instrumental]",
+      "title": "Trust On Me -Theme of E.T.E- (feat. MARiA)",
       "artist": "小室哲哉",
       "album": "Trust On Me -Theme of E.T.E- (feat. MARiA) - Single",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d6/db/f6/d6dbf678-2d9d-0d39-22a9-f2e60809f800/PCSP_04640_A.jpg/600x600bb.jpg"
+    },
+    "マスタピス.": {
+      "title": "stay with me",
+      "artist": "FOMARE",
+      "album": "stay with me - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/36/af/8136afa9-cf94-f4d5-8460-9510c8f6e99f/PA00077485_0_180113_jacket.jpg/600x600bb.jpg"
     },
     "僕が死のうと思ったのは.": {
       "title": "ブルーアンビエンス (feat. asmi)",
@@ -1920,12 +1926,12 @@ window.SONG_MASTER = {
       }
     },
     "ハイタ": {
-      "title": "アンノウン・マザーグース",
-      "artist": "Ado",
-      "album": "Adoの歌ってみたアルバム その2",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/84/ff/c184ff11-df0f-1b6d-85c2-939443a3ea4b/26UM1IM45525.rgb.jpg/600x600bb.jpg",
+      "title": "マリーゴールド",
+      "artist": "あいみょん",
+      "album": "マリーゴールド - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/67/34/90/67349087-0609-2be4-4963-fd4682ae8c46/190295600341.jpg/600x600bb.jpg",
       "en": {
-        "title": "unknown mother goose"
+        "title": "marigold"
       }
     },
     "打上花火": {
@@ -2262,10 +2268,13 @@ window.SONG_MASTER = {
       }
     },
     "cパト": {
-      "title": "Jolene",
-      "artist": "ドリー・パートン",
-      "album": "Jolene",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0b/f8/1e/0bf81e88-de6e-aba3-9fd4-e7407bfbcc31/886445438048.jpg/600x600bb.jpg"
+      "title": "Cパートだよ☆",
+      "artist": "桶狭間ありさ",
+      "album": "TVアニメ「ばっどがーる」オリジナル・サウンドトラック",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/d0/13/3bd01359-018c-f6b4-f4b4-7c42eaa4a59e/NOPA-7920.jpg/600x600bb.jpg",
+      "en": {
+        "title": "It's part C☆"
+      }
     },
     "忘れじの言の葉": {
       "title": "忘れじの言の葉 (feat. 安次嶺希和子) [2022]",
@@ -2982,19 +2991,22 @@ window.SONG_MASTER = {
       }
     },
     "お披露目2": {
-      "title": "マリーゴールド",
-      "artist": "あいみょん",
-      "album": "瞬間的シックスセンス",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3c/3b/f6/3c3bf6e8-1947-347e-f6f0-c857ca4c026f/190295490089.jpg/600x600bb.jpg",
+      "title": "虹",
+      "artist": "菅田 将暉",
+      "album": "虹 - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/b0/3e/2eb03e07-08bf-df9e-2815-1b88f8146e79/4547366482928.jpg/600x600bb.jpg",
       "en": {
-        "title": "marigold"
+        "title": "rainbow"
       }
     },
     "お披露目3": {
-      "title": "PLAY THAT feat. 登坂広臣,Crystal Kay,CRAZYBOY",
-      "artist": "PKCZ(R)",
-      "album": "PLAY THAT feat. 登坂広臣,Crystal Kay,CRAZYBOY - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f2/57/3a/f2573a22-4f06-2e0d-5c0d-eeea0f7e1a96/ANTCD-22188.jpg/600x600bb.jpg"
+      "title": "高嶺の花子さん",
+      "artist": "back number",
+      "album": "アンコール",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f6/4c/e7/f64ce745-cb2a-c64c-2a18-6089665897ac/00602577303777.rgb.jpg/600x600bb.jpg",
+      "en": {
+        "title": "Hanako from Takamine"
+      }
     },
     "クリエイタ様ご紹介": {
       "title": "とくべチュ、して",

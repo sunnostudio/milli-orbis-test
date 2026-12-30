@@ -1,6 +1,14 @@
 /* 自動生成: node scripts/fetch-karaoke.js（変更しないでください） */
 window.KARAOKE = [
   {
+    "id": "wOVUKkzbA0U",
+    "memberId": "tsukuri",
+    "publishedAt": "2026-12-30",
+    "title": "〖 歌枠 〗2026年もありがとうスペシャル〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 7742,
+    "songs": []
+  },
+  {
     "id": "wcwXIGToN-o",
     "memberId": "yura",
     "publishedAt": "2026-12-29",
