@@ -1,26 +1,32 @@
 {
-  "updatedAt": "2026-12-29T02:07:56.823Z",
+  "updatedAt": "2026-12-29T15:34:26.817Z",
   "streams": [
     {
-      "id": "XekcapVYGUU",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "title": "【鼻声雑談】体調回復！カッスMVを仕上げる【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/XekcapVYGUU/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-29T00:49:31Z",
+      "id": "0t4dfWMfPbI",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【VCR STORY┆DAY 15】車は直せても人生は直せない。【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/0t4dfWMfPbI/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-29T09:32:11Z",
       "status": "live"
     },
     {
-      "id": "V_8Z9GWJRGE",
+      "id": "zi31qo03xco",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 #15 VCRSTORY 】怪盗参上の予感⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/zi31qo03xco/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-29T10:07:13Z",
+      "status": "live"
+    },
+    {
+      "id": "1zCCjBYUWHs",
       "memberId": "nuhu",
       "member": "虹深°ぬふ",
-      "title": "【📢グッズ情報】誕生日記念グッズが販売中✨",
-      "thumb": "https://i.ytimg.com/vi/V_8Z9GWJRGE/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-29T11:00:00Z",
-      "status": "upcoming",
-      "en": {
-        "title": "[📢Goods Information] Birthday commemorative goods are now on sale✨"
-      }
+      "title": "【 #VCRSTORY🌈Day12 】風邪から復帰！(鼻声継続中)MV今日で仕上げる！！！【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/1zCCjBYUWHs/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-29T10:40:00Z",
+      "status": "live"
     },
     {
       "id": "CA93d9qnHEw",
@@ -28,8 +34,8 @@
       "member": "鹿乃まほろ",
       "title": "【#VCRSTORY】みんなをどんどん癒します！【鹿乃まほろ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/CA93d9qnHEw/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-29T12:00:00Z",
-      "status": "upcoming"
+      "scheduledStartTime": "2026-12-29T13:13:31Z",
+      "status": "live"
     },
     {
       "id": "8F-C9ivtBnE",
@@ -154,13 +160,103 @@
   ],
   "videos": [
     {
+      "id": "CA93d9qnHEw",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "【#VCRSTORY】みんなをどんどん癒します！【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/CA93d9qnHEw/hqdefault.jpg?v=6b328861",
+      "publishedAt": "2026-12-29T13:13:31Z",
+      "live": false
+    },
+    {
+      "id": "1zCCjBYUWHs",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【 #VCRSTORY🌈Day12 】風邪から復帰！(鼻声継続中)MV今日で仕上げる！！！【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/1zCCjBYUWHs/hqdefault.jpg?v=6b338d4f",
+      "publishedAt": "2026-12-29T10:40:00Z",
+      "live": false
+    },
+    {
+      "id": "zi31qo03xco",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 #15 VCRSTORY 】怪盗参上の予感⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/zi31qo03xco/hqdefault.jpg?v=6b337cb7",
+      "publishedAt": "2026-12-29T10:07:13Z",
+      "live": false
+    },
+    {
+      "id": "0t4dfWMfPbI",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 15】車は直せても人生は直せない。【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/0t4dfWMfPbI/hqdefault.jpg?v=6b3355bb",
+      "publishedAt": "2026-12-29T09:32:11Z",
+      "live": false
+    },
+    {
+      "id": "x8OtM-nrhrc",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【ボカロ好き大集合！】激アツボカロ曲メドレー【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/x8OtM-nrhrc/hqdefault.jpg",
+      "publishedAt": "2026-12-29T09:01:26Z",
+      "live": false
+    },
+    {
+      "id": "-Y7AXe7Ek20",
+      "memberId": "mayoi",
+      "member": "旋風マヨイ",
+      "channelTitle": "旋風マヨイ / TsumujiMayoi",
+      "title": "【ティロリ〜♪】『幽霊列車（Ghost Train） / TRAP CHICK』歌ってみた【旋風マヨイ/ミリプロ】#歌ってみた",
+      "thumb": "https://i.ytimg.com/vi/-Y7AXe7Ek20/hqdefault.jpg",
+      "publishedAt": "2026-12-29T09:00:39Z",
+      "live": false
+    },
+    {
+      "id": "nXpUNLBXhrU",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【アニメ】人見知りと人懐っこい #ミリプロ #anime",
+      "thumb": "https://i.ytimg.com/vi/nXpUNLBXhrU/hqdefault.jpg",
+      "publishedAt": "2026-12-29T09:00:37Z",
+      "live": false
+    },
+    {
+      "id": "wcwXIGToN-o",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【 歌枠 】一旦やすらぎの歌枠【 #ゆらのやすらぎ 】",
+      "thumb": "https://i.ytimg.com/vi/wcwXIGToN-o/hqdefault.jpg",
+      "publishedAt": "2026-12-29T08:31:09Z",
+      "live": false
+    },
+    {
+      "id": "TS8hANHbhDQ",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【合唱】みんなと抜錨歌ってみた⟡.·【夕霧レイ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/TS8hANHbhDQ/hqdefault.jpg",
+      "publishedAt": "2026-12-29T08:30:19Z",
+      "live": false
+    },
+    {
       "id": "XekcapVYGUU",
       "memberId": "nuhu",
       "member": "虹深°ぬふ",
       "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
       "title": "【鼻声雑談】体調回復！カッスMVを仕上げる【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/XekcapVYGUU/hqdefault.jpg?v=6b330263",
-      "publishedAt": "2026-12-29T00:49:31Z",
+      "thumb": "https://i.ytimg.com/vi/XekcapVYGUU/hqdefault.jpg",
+      "publishedAt": "2026-12-29T06:52:44Z",
       "live": true
     },
     {
@@ -181,16 +277,6 @@
       "title": "【 #14 VCRSTORY 】サーバールーム！⟡.· 【 夕霧レイ/ミリプロ 】",
       "thumb": "https://i.ytimg.com/vi/tQR_JlaOwPk/hqdefault.jpg",
       "publishedAt": "2026-12-28T18:18:26Z",
-      "live": false
-    },
-    {
-      "id": "CA93d9qnHEw",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【#VCRSTORY】みんなをどんどん癒します！【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/CA93d9qnHEw/hqdefault.jpg?v=6b328861",
-      "publishedAt": "2026-12-28T16:03:43Z",
       "live": false
     },
     {
@@ -409,19 +495,6 @@
       }
     },
     {
-      "id": "U36b4gyhw_g",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 11】10億争奪戦！？メカニックでクリパ🎄仕事もする！【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/U36b4gyhw_g/hqdefault.jpg",
-      "publishedAt": "2026-12-25T19:09:02Z",
-      "live": false,
-      "en": {
-        "title": "[VCR STORY┆DAY 11] Battle for 1 billion! ? I also work as a mechanic at Kripa🎄! [Yuragiyura/Millipro]"
-      }
-    },
-    {
       "id": "ulPey7oOG30",
       "memberId": "nuhu",
       "member": "虹深°ぬふ",
@@ -433,107 +506,43 @@
       "en": {
         "title": "[#VCRSTORY🌈Day11] Merry Christmas! ! ! ! ! [Rainbow deep °nufu/Millipro]"
       }
-    },
-    {
-      "id": "vTVjYqTVloc",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 #11 VCRSTORY 】メリクリ！！！！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/vTVjYqTVloc/hqdefault.jpg",
-      "publishedAt": "2026-12-25T18:20:28Z",
-      "live": false,
-      "en": {
-        "title": "[#11 VCRSTORY] Merikuri! ! ! ! ⟡.· [Rei Yugiri/MilliPro]"
-      }
-    },
-    {
-      "id": "H4Bp7VdDuYA",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "ねぇねぇ、ケーキ作ったから一緒に食べよ？",
-      "thumb": "https://i.ytimg.com/vi/H4Bp7VdDuYA/hqdefault.jpg",
-      "publishedAt": "2026-12-25T14:49:12Z",
-      "live": false,
-      "en": {
-        "title": "Hey, I made a cake, so let's eat it together."
-      }
-    },
-    {
-      "id": "FVdl3k6fFPA",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "channelTitle": "音ノ乃のの / NononoNono",
-      "title": "【📢お知らせ】音ノ乃のの「オンライン1on1トークイベント」開催決定！",
-      "thumb": "https://i.ytimg.com/vi/FVdl3k6fFPA/hqdefault.jpg?v=6b2e8071",
-      "publishedAt": "2026-12-25T14:40:47Z",
-      "live": false,
-      "en": {
-        "title": "[📢Notice] Otonono's \"Online 1on1 Talk Event\" will be held!"
-      }
-    },
-    {
-      "id": "SEB-_zfTnvc",
-      "memberId": "liz",
-      "member": "雨夜リズ",
-      "channelTitle": "雨夜リズ / Amayo Liz",
-      "title": "【サンリオ パーティランド】クリスマスはこまつくりーずでげーむでしょ【眠雲ツクリ/小廻こま/雨夜リズ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/SEB-_zfTnvc/hqdefault.jpg",
-      "publishedAt": "2026-12-25T14:33:16Z",
-      "live": false,
-      "en": {
-        "title": "[Sanrio Partyland] Christmas is a top-notch cream game, right? [Nemugumo Tsukuri/Komawari Koma/Ameya Liz/Millipro]"
-      }
-    },
-    {
-      "id": "mZGhI61_fHQ",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "channelTitle": "音ノ乃のの / NononoNono",
-      "title": "【📢お知らせ】音ノ乃のの 1st CD Single「Princess Viral」の販売を開始しました💿",
-      "thumb": "https://i.ytimg.com/vi/mZGhI61_fHQ/hqdefault.jpg?v=6b2e7d99",
-      "publishedAt": "2026-12-25T14:28:38Z",
-      "live": false,
-      "en": {
-        "title": "[📢Notice] Otonono's 1st CD Single \"Princess Viral\" is now on sale💿"
-      }
-    },
-    {
-      "id": "RsIbtUZ-pjM",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "channelTitle": "音ノ乃のの / NononoNono",
-      "title": "【📢お知らせ】音ノ乃のの 70万人記念グッズの受注を開始しました🎧🤍",
-      "thumb": "https://i.ytimg.com/vi/RsIbtUZ-pjM/hqdefault.jpg?v=6b2e7c50",
-      "publishedAt": "2026-12-25T14:23:10Z",
-      "live": false,
-      "en": {
-        "title": "[📢Notice] We have started accepting orders for Otonono 700,000 people commemorative goods 🎧🤍"
-      }
-    },
-    {
-      "id": "_jdLxcnWbKo",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【メン限】らこサンタからプレゼントがあります！🎁【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/_jdLxcnWbKo/hqdefault.jpg",
-      "publishedAt": "2026-12-25T14:22:14Z",
-      "live": false,
-      "en": {
-        "title": "[Men only] Rako Santa has a present for you! 🎁 [Rako Otonose/MilliPro]"
-      }
     }
   ],
   "live": [
     {
-      "id": "XekcapVYGUU",
+      "id": "0t4dfWMfPbI",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【VCR STORY┆DAY 15】車は直せても人生は直せない。【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/0t4dfWMfPbI/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-29T09:32:11Z",
+      "status": "live"
+    },
+    {
+      "id": "zi31qo03xco",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 #15 VCRSTORY 】怪盗参上の予感⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/zi31qo03xco/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-29T10:07:13Z",
+      "status": "live"
+    },
+    {
+      "id": "1zCCjBYUWHs",
       "memberId": "nuhu",
       "member": "虹深°ぬふ",
-      "title": "【鼻声雑談】体調回復！カッスMVを仕上げる【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/XekcapVYGUU/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-29T00:49:31Z",
+      "title": "【 #VCRSTORY🌈Day12 】風邪から復帰！(鼻声継続中)MV今日で仕上げる！！！【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/1zCCjBYUWHs/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-29T10:40:00Z",
+      "status": "live"
+    },
+    {
+      "id": "CA93d9qnHEw",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "title": "【#VCRSTORY】みんなをどんどん癒します！【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/CA93d9qnHEw/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-29T13:13:31Z",
       "status": "live"
     }
   ]
