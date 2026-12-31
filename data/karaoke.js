@@ -6,7 +6,10 @@ window.KARAOKE = [
     "publishedAt": "2026-12-30",
     "title": "〖 歌枠 〗2026年もありがとうスペシャル〖 眠雲ツクリ / ミリプロ 〗",
     "duration": 7742,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "〖 Song frame 〗Thank you for 2026 special〖 Nemugumo Tsukuri / Millipro〗"
+    }
   },
   {
     "id": "wcwXIGToN-o",
@@ -14,7 +17,10 @@ window.KARAOKE = [
     "publishedAt": "2026-12-29",
     "title": "【 歌枠 】一旦やすらぎの歌枠【 #ゆらのやすらぎ 】",
     "duration": 5364,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Once the song frame of Yasuragi [#YuranoYasuragi]"
+    }
   },
   {
     "id": "sQy-OixJy5Q",
