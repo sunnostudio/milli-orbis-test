@@ -4881,6 +4881,81 @@ select.mo-field { cursor: pointer; }
   .subpage-hero h1 { font-size: 1.4rem; }
 }
 
+/* 曲データベース: 2026年歌唱楽曲ランキングへの導線バナー */
+.ranking-banner {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin: -14px 0 28px;
+  padding: 14px 18px;
+  border: 3px solid #fff;
+  outline: 2px solid var(--accent);
+  border-radius: 20px;
+  background:
+    radial-gradient(circle at 92% 10%, rgba(255, 255, 255, 0.7) 0 8%, transparent 8.5%),
+    linear-gradient(135deg, var(--accent-soft), #fff8ec 60%, #ffe5ca);
+  color: var(--text);
+  text-decoration: none;
+  box-shadow: var(--shadow);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.ranking-banner:hover {
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(60, 90, 100, 0.18);
+}
+.ranking-banner-badge {
+  flex: none;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--accent-deep);
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 0.64rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+}
+.ranking-banner-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.ranking-banner-body strong {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 900;
+  color: var(--accent-deep);
+  line-height: 1.45;
+}
+.ranking-banner-body span {
+  color: var(--muted);
+  font-size: 0.76rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.ranking-banner-arrow {
+  flex: none;
+  color: var(--accent-deep);
+  font-size: 1.2rem;
+  font-weight: 900;
+}
+:root[data-theme="dark"] .ranking-banner {
+  border-color: #332d42;
+  background:
+    radial-gradient(circle at 92% 10%, rgba(255, 255, 255, 0.06) 0 8%, transparent 8.5%),
+    linear-gradient(135deg, #2c2838, #242030 60%, #30283a);
+}
+:root[data-theme="dark"] .ranking-banner-body strong,
+:root[data-theme="dark"] .ranking-banner-arrow { color: #9bd4e3; }
+:root[data-theme="dark"] .ranking-banner-badge { background: #4d8fa3; color: #102027; }
+@media (max-width: 600px) {
+  .ranking-banner { gap: 9px; margin: -10px 0 22px; padding: 11px 12px; border-radius: 16px; }
+  .ranking-banner-body strong { font-size: 0.84rem; }
+  .ranking-banner-body span { font-size: 0.7rem; }
+}
+
 /* 極小画面（~340px未満）: ヘッダーが収まらないためロゴを縮小・LIVE バッジを隠す */
 @media (max-width: 340px) {
   .live-badge.show { display: none; }

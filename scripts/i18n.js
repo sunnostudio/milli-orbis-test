@@ -107,6 +107,19 @@
       var ti = el.getAttribute("data-i18n-title");
       if (ti) el.setAttribute("title", t(ti));
     });
+    /* data-i18n-placeholder / -aria / -title の単独指定にも対応 */
+    Array.prototype.forEach.call(document.querySelectorAll("[data-i18n-placeholder]"), function (el) {
+      var k = el.getAttribute("data-i18n-placeholder");
+      if (hasKey(k)) el.setAttribute("placeholder", t(k));
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-i18n-aria]"), function (el) {
+      var k = el.getAttribute("data-i18n-aria");
+      if (hasKey(k)) el.setAttribute("aria-label", t(k));
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-i18n-title]"), function (el) {
+      var k = el.getAttribute("data-i18n-title");
+      if (hasKey(k)) el.setAttribute("title", t(k));
+    });
     /* メンバー名リンク・タブ（data-i18n-name="memberId"）の切り替え */
     Array.prototype.forEach.call(document.querySelectorAll("[data-i18n-name]"), function (el) {
       var r = resolveMemberName(el.getAttribute("data-i18n-name"));

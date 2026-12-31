@@ -1,5 +1,19 @@
 window.NEWS_ARCHIVE = [
   {
+    date: "2026-12-30",
+    tag: "ランキング",
+    title: "ミリプロ2026年 歌唱楽曲ランキング（非公式集計）を公開",
+    desc: "2026年にミリプロのタレント12チャンネルで歌唱された楽曲を独自集計。総合1,384曲・ボカロ351曲・ショート／メドレー90曲・メンバー別2,833行・公式参考81曲の全データとMilli Unishare動画リンクを掲載しています。",
+    image: "/ranking/ranking_top10.png",
+    url: "/ranking/",
+    source: "milliorbis",
+    en: {
+      tag: "Ranking",
+      title: "MilliPro 2026 Singing Song Ranking (Unofficial Tally) Now Available",
+      desc: "An independent tally of songs sung across MilliPro's 12 talent channels in 2026. Browse the full data—1,384 overall songs, 351 vocaloid songs, 90 shorts/medley songs, 2,833 rows by member, and 81 official references—with Milli Unishare video links."
+    }
+  },
+  {
     date: "2026-12-19",
     tag: "Milli Unishare",
     title: "Milli Unishare、UI/UX大幅刷新の全体構想を発表",
