@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-30T14:50:29.082Z",
+  "updatedAt": "2026-12-31T00:15:31.052Z",
   "streams": [
-    {
-      "id": "0xP8n4xLl44",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆最終日】メカニックで始まり、メカニックで終わる。忍。【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/0xP8n4xLl44/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-30T08:44:41Z",
-      "status": "live"
-    },
-    {
-      "id": "ob-Qz-3q_gM",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #16 VCRSTORY 】神をも喰らう。⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/ob-Qz-3q_gM/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-30T09:04:20Z",
-      "status": "live"
-    },
-    {
-      "id": "1UPN9wVFLTg",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "title": "【 #VCRSTORY🌈最終日 】みんなで作り上げるストーリー！【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/1UPN9wVFLTg/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-30T10:09:36Z",
-      "status": "live"
-    },
-    {
-      "id": "58otZ1iC7Ig",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "title": "【#VCRSTORY】いよいよ最終日！救急隊れっつご～【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/58otZ1iC7Ig/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-30T14:05:34Z",
-      "status": "live"
-    },
     {
       "id": "8F-C9ivtBnE",
       "memberId": "koma",
@@ -98,18 +62,6 @@
       }
     },
     {
-      "id": "mZGhI61_fHQ",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "title": "【📢お知らせ】音ノ乃のの 1st CD Single「Princess Viral」の販売を開始しました💿",
-      "thumb": "https://i.ytimg.com/vi/mZGhI61_fHQ/hqdefault.jpg",
-      "scheduledStartTime": "2027-01-25T14:59:00Z",
-      "status": "upcoming",
-      "en": {
-        "title": "[📢Notice] Otonono's 1st CD Single \"Princess Viral\" is now on sale💿"
-      }
-    },
-    {
       "id": "RsIbtUZ-pjM",
       "memberId": "nono",
       "member": "音ノ乃のの",
@@ -119,6 +71,18 @@
       "status": "upcoming",
       "en": {
         "title": "[📢Notice] We have started accepting orders for Otonono 700,000 people commemorative goods 🎧🤍"
+      }
+    },
+    {
+      "id": "mZGhI61_fHQ",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "title": "【📢お知らせ】音ノ乃のの 1st CD Single「Princess Viral」の販売を開始しました💿",
+      "thumb": "https://i.ytimg.com/vi/mZGhI61_fHQ/hqdefault.jpg",
+      "scheduledStartTime": "2027-01-25T14:59:00Z",
+      "status": "upcoming",
+      "en": {
+        "title": "[📢Notice] Otonono's 1st CD Single \"Princess Viral\" is now on sale💿"
       }
     },
     {
@@ -160,34 +124,17 @@
   ],
   "videos": [
     {
-      "id": "wOVUKkzbA0U",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "〖 歌枠 〗2026年もありがとうスペシャル〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/wOVUKkzbA0U/hqdefault.jpg",
-      "publishedAt": "2026-12-30T14:26:20Z",
-      "live": false
-    },
-    {
-      "id": "58otZ1iC7Ig",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【#VCRSTORY】いよいよ最終日！救急隊れっつご～【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/58otZ1iC7Ig/hqdefault.jpg?v=6b350ecd",
-      "publishedAt": "2026-12-30T14:05:34Z",
-      "live": false
-    },
-    {
-      "id": "1UPN9wVFLTg",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "【 #VCRSTORY🌈最終日 】みんなで作り上げるストーリー！【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/1UPN9wVFLTg/hqdefault.jpg?v=6b34d76e",
-      "publishedAt": "2026-12-30T10:09:36Z",
-      "live": false
+      "id": "0xP8n4xLl44",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆最終日】メカニックで始まり、メカニックで終わる。忍。【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/0xP8n4xLl44/hqdefault.jpg",
+      "publishedAt": "2026-12-30T19:03:44Z",
+      "live": false,
+      "en": {
+        "title": "[VCR STORY┆Final day] Starts with a mechanic and ends with a mechanic. Shinobi. [Yuragiyura/Millipro]"
+      }
     },
     {
       "id": "ob-Qz-3q_gM",
@@ -195,9 +142,51 @@
       "member": "夕霧レイ",
       "channelTitle": "夕霧レイ / YugiriRay",
       "title": "【 #16 VCRSTORY 】神をも喰らう。⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/ob-Qz-3q_gM/hqdefault.jpg?v=6b34c7e3",
-      "publishedAt": "2026-12-30T09:04:20Z",
-      "live": false
+      "thumb": "https://i.ytimg.com/vi/ob-Qz-3q_gM/hqdefault.jpg",
+      "publishedAt": "2026-12-30T18:41:01Z",
+      "live": false,
+      "en": {
+        "title": "[#16 VCRSTORY] Even the gods are eaten. ⟡.· [Rei Yugiri/MilliPro]"
+      }
+    },
+    {
+      "id": "1UPN9wVFLTg",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【 #VCRSTORY🌈最終日 】みんなで作り上げるストーリー！【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/1UPN9wVFLTg/hqdefault.jpg",
+      "publishedAt": "2026-12-30T18:08:34Z",
+      "live": false,
+      "en": {
+        "title": "[#VCRSTORY🌈Final day] A story created by everyone! [Rainbow deep °nufu/Millipro]"
+      }
+    },
+    {
+      "id": "58otZ1iC7Ig",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "【#VCRSTORY】いよいよ最終日！救急隊れっつご～【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/58otZ1iC7Ig/hqdefault.jpg",
+      "publishedAt": "2026-12-30T16:42:26Z",
+      "live": false,
+      "en": {
+        "title": "[#VCRSTORY] The last day is finally here! Ambulance Lettugo ~ [Mahoro Kano/MilliPro]"
+      }
+    },
+    {
+      "id": "wOVUKkzbA0U",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 歌枠 〗2026年もありがとうスペシャル〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/wOVUKkzbA0U/hqdefault.jpg",
+      "publishedAt": "2026-12-30T14:26:20Z",
+      "live": false,
+      "en": {
+        "title": "〖 Song frame 〗Thank you for 2026 special〖 Nemugumo Tsukuri / Millipro〗"
+      }
     },
     {
       "id": "Xhr4Om3tVqs",
@@ -207,17 +196,10 @@
       "title": "【マイクラ】掘って隠れて逃げまくれ！白熱の採掘鬼ごっこ！【#ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/Xhr4Om3tVqs/hqdefault.jpg",
       "publishedAt": "2026-12-30T09:00:15Z",
-      "live": false
-    },
-    {
-      "id": "0xP8n4xLl44",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆最終日】メカニックで始まり、メカニックで終わる。忍。【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/0xP8n4xLl44/hqdefault.jpg?v=6b349a66",
-      "publishedAt": "2026-12-30T08:44:41Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Minecraft] Dig, hide, and run away! A heated game of mining tag! [#MilliPro]"
+      }
     },
     {
       "id": "0t4dfWMfPbI",
@@ -227,7 +209,10 @@
       "title": "【VCR STORY┆DAY 15】車は直せても人生は直せない。【ゆらぎゆら/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/0t4dfWMfPbI/hqdefault.jpg",
       "publishedAt": "2026-12-29T18:47:37Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[VCR STORY┆DAY 15] You can fix your car, but you can't fix your life. [Yuragiyura/Millipro]"
+      }
     },
     {
       "id": "1zCCjBYUWHs",
@@ -237,7 +222,10 @@
       "title": "【 #VCRSTORY🌈Day12 】風邪から復帰！(鼻声継続中)MV今日で仕上げる！！！【虹深°ぬふ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/1zCCjBYUWHs/hqdefault.jpg",
       "publishedAt": "2026-12-29T18:31:14Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[#VCRSTORY🌈Day12] Returning from a cold! (Continuing nasal voice) Finish the MV today! ! ! [Rainbow deep °nufu/Millipro]"
+      }
     },
     {
       "id": "zi31qo03xco",
@@ -247,7 +235,10 @@
       "title": "【 #15 VCRSTORY 】怪盗参上の予感⟡.· 【 夕霧レイ/ミリプロ 】",
       "thumb": "https://i.ytimg.com/vi/zi31qo03xco/hqdefault.jpg",
       "publishedAt": "2026-12-29T18:26:17Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[#15 VCRSTORY] Premonition of the arrival of the phantom thief⟡. · [Rei Yugiri/MilliPro]"
+      }
     },
     {
       "id": "CA93d9qnHEw",
@@ -257,7 +248,10 @@
       "title": "【#VCRSTORY】みんなをどんどん癒します！【鹿乃まほろ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/CA93d9qnHEw/hqdefault.jpg",
       "publishedAt": "2026-12-29T18:17:18Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[#VCRSTORY] Let's heal everyone! [Mahoro Kano/MilliPro]"
+      }
     },
     {
       "id": "x8OtM-nrhrc",
@@ -267,7 +261,10 @@
       "title": "【ボカロ好き大集合！】激アツボカロ曲メドレー【海琳あおい/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/x8OtM-nrhrc/hqdefault.jpg",
       "publishedAt": "2026-12-29T09:01:26Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Vocaloid lovers gathering! ] Extremely hot vocaloid song medley [Aoi Kairin/MilliPro]"
+      }
     },
     {
       "id": "-Y7AXe7Ek20",
@@ -277,7 +274,10 @@
       "title": "【ティロリ〜♪】『幽霊列車（Ghost Train） / TRAP CHICK』歌ってみた【旋風マヨイ/ミリプロ】#歌ってみた",
       "thumb": "https://i.ytimg.com/vi/-Y7AXe7Ek20/hqdefault.jpg",
       "publishedAt": "2026-12-29T09:00:39Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Tirori~♪] I tried singing “Ghost Train / TRAP CHICK” [Senpu Mayoi/MilliPro] #I tried singing"
+      }
     },
     {
       "id": "nXpUNLBXhrU",
@@ -287,7 +287,10 @@
       "title": "【アニメ】人見知りと人懐っこい #ミリプロ #anime",
       "thumb": "https://i.ytimg.com/vi/nXpUNLBXhrU/hqdefault.jpg",
       "publishedAt": "2026-12-29T09:00:37Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Anime] Shy and friendly #MilliPro #anime"
+      }
     },
     {
       "id": "wcwXIGToN-o",
@@ -297,7 +300,10 @@
       "title": "【 歌枠 】一旦やすらぎの歌枠【 #ゆらのやすらぎ 】",
       "thumb": "https://i.ytimg.com/vi/wcwXIGToN-o/hqdefault.jpg",
       "publishedAt": "2026-12-29T08:31:09Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Song frame] Once the song frame of Yasuragi [#YuranoYasuragi]"
+      }
     },
     {
       "id": "TS8hANHbhDQ",
@@ -307,7 +313,10 @@
       "title": "【合唱】みんなと抜錨歌ってみた⟡.·【夕霧レイ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/TS8hANHbhDQ/hqdefault.jpg",
       "publishedAt": "2026-12-29T08:30:19Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Chorus] I tried singing with everyone⟡.· [Rei Yugiri/MilliPro]"
+      }
     },
     {
       "id": "XekcapVYGUU",
@@ -317,7 +326,10 @@
       "title": "【鼻声雑談】体調回復！カッスMVを仕上げる【虹深°ぬふ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/XekcapVYGUU/hqdefault.jpg",
       "publishedAt": "2026-12-29T06:52:44Z",
-      "live": true
+      "live": true,
+      "en": {
+        "title": "[Nasty chat] Health recovery! Finishing the Kass MV [Niji Fuka°nufu/Millipro]"
+      }
     },
     {
       "id": "ONScJoUONn4",
@@ -327,7 +339,10 @@
       "title": "【VCR STORY┆DAY 14】今日も仕事！🔧【ゆらぎゆら/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/ONScJoUONn4/hqdefault.jpg",
       "publishedAt": "2026-12-28T18:37:18Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[VCR STORY┆DAY 14] Work today too! 🔧 [Yuragiyura/Millipro]"
+      }
     },
     {
       "id": "tQR_JlaOwPk",
@@ -337,7 +352,10 @@
       "title": "【 #14 VCRSTORY 】サーバールーム！⟡.· 【 夕霧レイ/ミリプロ 】",
       "thumb": "https://i.ytimg.com/vi/tQR_JlaOwPk/hqdefault.jpg",
       "publishedAt": "2026-12-28T18:18:26Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[#14 VCRSTORY] Server room! ⟡.· [Rei Yugiri/MilliPro]"
+      }
     },
     {
       "id": "fJEnMlVvjZc",
@@ -347,7 +365,10 @@
       "title": "〖 Midnight Rest Stop | 深夜ドライブイン 〗年末だしドライブいかね❓〖 眠雲ツクリ / ミリプロ 〗",
       "thumb": "https://i.ytimg.com/vi/fJEnMlVvjZc/hqdefault.jpg",
       "publishedAt": "2026-12-28T14:54:47Z",
-      "live": true
+      "live": true,
+      "en": {
+        "title": "〖 Midnight Rest Stop | Late-night drive-in 〗It's the end of the year so why not go for a drive❓〖 Nemugumo Tsukuri / MilliPro 〗"
+      }
     },
     {
       "id": "UqepjoXzFsM",
@@ -357,7 +378,10 @@
       "title": "【マイクラ】見た色を信じたら即アウト！？【#ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/UqepjoXzFsM/hqdefault.jpg",
       "publishedAt": "2026-12-28T09:00:00Z",
-      "live": false
+      "live": false,
+      "en": {
+        "title": "[Minecraft] If you believe the color you see, you're out! ? [#MilliPro]"
+      }
     },
     {
       "id": "YVnJK4EtmIM",
@@ -490,42 +514,5 @@
       }
     }
   ],
-  "live": [
-    {
-      "id": "0xP8n4xLl44",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆最終日】メカニックで始まり、メカニックで終わる。忍。【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/0xP8n4xLl44/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-30T08:44:41Z",
-      "status": "live"
-    },
-    {
-      "id": "ob-Qz-3q_gM",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #16 VCRSTORY 】神をも喰らう。⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/ob-Qz-3q_gM/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-30T09:04:20Z",
-      "status": "live"
-    },
-    {
-      "id": "1UPN9wVFLTg",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "title": "【 #VCRSTORY🌈最終日 】みんなで作り上げるストーリー！【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/1UPN9wVFLTg/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-30T10:09:36Z",
-      "status": "live"
-    },
-    {
-      "id": "58otZ1iC7Ig",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "title": "【#VCRSTORY】いよいよ最終日！救急隊れっつご～【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/58otZ1iC7Ig/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-30T14:05:34Z",
-      "status": "live"
-    }
-  ]
+  "live": []
 }

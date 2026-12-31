@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-31T00:15:31.052Z",
+  "updatedAt": "2026-12-31T15:00:35.674Z",
   "streams": [
+    {
+      "id": "bH_g_Xxk_Dg",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "title": "【APEX】年越しするぞおおおおおおおおおおお！！！！！【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/bH_g_Xxk_Dg/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-31T11:03:38Z",
+      "status": "live"
+    },
+    {
+      "id": "bzEOx3ecrpQ",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "title": "【2026→2027】年越しを一緒に迎えるぞ～～～～！！！！",
+      "thumb": "https://i.ytimg.com/vi/bzEOx3ecrpQ/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-31T14:00:27Z",
+      "status": "live"
+    },
+    {
+      "id": "72eM93wHWx8",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "title": "〖 年越し 〗さんきゅー2026！よろしく2027！〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/72eM93wHWx8/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-31T14:12:07Z",
+      "status": "live"
+    },
+    {
+      "id": "0f59VtMvtsc",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "title": "【雑談】明けましておめでとう！今年もよろしくね🐏✨【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/0f59VtMvtsc/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-31T23:00:00Z",
+      "status": "upcoming"
+    },
     {
       "id": "8F-C9ivtBnE",
       "memberId": "koma",
@@ -123,6 +159,96 @@
     }
   ],
   "videos": [
+    {
+      "id": "tDWfnsltbrk",
+      "memberId": "liz",
+      "member": "雨夜リズ",
+      "channelTitle": "雨夜リズ / Amayo Liz",
+      "title": "【歌枠】2026年最後の歌枠〜アーカイブはメン限🐸【雨夜リズ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/tDWfnsltbrk/hqdefault.jpg?v=6b362100",
+      "publishedAt": "2026-12-31T14:54:31Z",
+      "live": false
+    },
+    {
+      "id": "72eM93wHWx8",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 年越し 〗さんきゅー2026！よろしく2027！〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/72eM93wHWx8/hqdefault.jpg?v=6b3610fe",
+      "publishedAt": "2026-12-31T14:12:07Z",
+      "live": false
+    },
+    {
+      "id": "bzEOx3ecrpQ",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
+      "title": "【2026→2027】年越しを一緒に迎えるぞ～～～～！！！！",
+      "thumb": "https://i.ytimg.com/vi/bzEOx3ecrpQ/hqdefault.jpg?v=6b362ede",
+      "publishedAt": "2026-12-31T14:00:27Z",
+      "live": false
+    },
+    {
+      "id": "0f59VtMvtsc",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "【雑談】明けましておめでとう！今年もよろしくね🐏✨【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/0f59VtMvtsc/hqdefault.jpg?v=6b365ee4",
+      "publishedAt": "2026-12-31T13:55:46Z",
+      "live": true
+    },
+    {
+      "id": "BcmcPtiGg7o",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【 飲酒雑談 】一年の振り返りとか。【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/BcmcPtiGg7o/hqdefault.jpg",
+      "publishedAt": "2026-12-31T13:41:58Z",
+      "live": true
+    },
+    {
+      "id": "bH_g_Xxk_Dg",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【APEX】年越しするぞおおおおおおおおおおお！！！！！【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/bH_g_Xxk_Dg/hqdefault.jpg?v=6b35f852",
+      "publishedAt": "2026-12-31T11:03:38Z",
+      "live": false
+    },
+    {
+      "id": "Cl7CmU3GhX8",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【歌枠】どちゃ寝起きでごめん！！2026年歌い納め！！【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/Cl7CmU3GhX8/hqdefault.jpg",
+      "publishedAt": "2026-12-31T10:53:35Z",
+      "live": false
+    },
+    {
+      "id": "LeqhlXTg6So",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "ぬふは何色になる！？感情を揺さぶる髪色チャレンジ！【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/LeqhlXTg6So/hqdefault.jpg",
+      "publishedAt": "2026-12-31T09:00:33Z",
+      "live": false
+    },
+    {
+      "id": "Gick7IS_Nj0",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【食わず嫌い王】3Dで嫌いな食べ物を「大好き」と言い張ったら演技がうますぎたｗｗｗ",
+      "thumb": "https://i.ytimg.com/vi/Gick7IS_Nj0/hqdefault.jpg",
+      "publishedAt": "2026-12-31T07:11:05Z",
+      "live": false
+    },
     {
       "id": "0xP8n4xLl44",
       "memberId": "yura",
@@ -384,19 +510,6 @@
       }
     },
     {
-      "id": "YVnJK4EtmIM",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 13】やすらぎメカニック！ヘリ出張行けるといいな♪【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/YVnJK4EtmIM/hqdefault.jpg",
-      "publishedAt": "2026-12-27T19:36:10Z",
-      "live": false,
-      "en": {
-        "title": "[VCR STORY┆DAY 13] Peaceful Mechanic! I hope I can go on a helicopter business trip ♪ [Yuragi Yura/MilliPro]"
-      }
-    },
-    {
       "id": "6-PEDjXDAbw",
       "memberId": "rei",
       "member": "夕霧レイ",
@@ -408,111 +521,35 @@
       "en": {
         "title": "[#13 VCRSTORY] Let's go! Kidzania! ⟡.· [Rei Yugiri/MilliPro]"
       }
-    },
-    {
-      "id": "CRc271Yj44I",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【雑談】今年最後の日曜日らしい～早すぎない( ˙▿˙ )？【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/CRc271Yj44I/hqdefault.jpg",
-      "publishedAt": "2026-12-27T14:31:02Z",
-      "live": true,
-      "en": {
-        "title": "[Chat] It seems like it's the last Sunday of the year ~ isn't it too early ( ˙▿˙ )? [Mahoro Kano/MilliPro]"
-      }
-    },
-    {
-      "id": "3IajoPj7UU4",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【マイクラ】テトリスに潰されず頂上を目指せ！【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/3IajoPj7UU4/hqdefault.jpg",
-      "publishedAt": "2026-12-27T09:00:25Z",
-      "live": false,
-      "en": {
-        "title": "[Minecraft] Aim for the top without being crushed by Tetris! [#MilliPro]"
-      }
-    },
-    {
-      "id": "TFY4OAXvkYQ",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "このロングトーン、もう聴いた？【眠雲ツクリ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/TFY4OAXvkYQ/hqdefault.jpg",
-      "publishedAt": "2026-12-27T09:00:03Z",
-      "live": false,
-      "en": {
-        "title": "Have you heard this long tone yet? [Nemugumo Tsukuri/Millipro]"
-      }
-    },
-    {
-      "id": "dA8VOCwtOWI",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "channelTitle": "音ノ乃のの / NononoNono",
-      "title": "おはよ〜",
-      "thumb": "https://i.ytimg.com/vi/dA8VOCwtOWI/hqdefault.jpg",
-      "publishedAt": "2026-12-26T22:11:35Z",
-      "live": false,
-      "en": {
-        "title": "Good morning~"
-      }
-    },
-    {
-      "id": "Fh9Fo6zzI-A",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "〖 Midnight Yakiniku | 深夜焼肉 〗深夜、という味付け〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/Fh9Fo6zzI-A/hqdefault.jpg",
-      "publishedAt": "2026-12-26T15:20:38Z",
-      "live": false,
-      "en": {
-        "title": "〖Midnight Yakiniku | Midnight Yakiniku 〗Late night seasoning〖 Nemugumo Tsukuri / Millipro〗"
-      }
-    },
-    {
-      "id": "5PnL-WWJSzc",
-      "memberId": "pukaama",
-      "member": "ぷかあまぱーく",
-      "channelTitle": "ぷかあまぱーく",
-      "title": "【絆検証】ビジネスパートナーじゃないよね…？お互いの好きなところ5個当ててみた！",
-      "thumb": "https://i.ytimg.com/vi/5PnL-WWJSzc/hqdefault.jpg",
-      "publishedAt": "2026-12-26T10:00:09Z",
-      "live": false,
-      "en": {
-        "title": "[Ties verification] We're not business partners, right? I tried to guess 5 things I like about each other!"
-      }
-    },
-    {
-      "id": "xFp66H9qJ08",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【ミリプロメンバーで】縛 歌ってみた【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/xFp66H9qJ08/hqdefault.jpg",
-      "publishedAt": "2026-12-26T09:01:11Z",
-      "live": false,
-      "en": {
-        "title": "[With MilliPro members] I tried singing bound [Aoi Kairin/MilliPro]"
-      }
-    },
-    {
-      "id": "q3uTHG8Ud_o",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "がなりが入ってるボカロ曲メドレー歌ってみた【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/q3uTHG8Ud_o/hqdefault.jpg",
-      "publishedAt": "2026-12-26T09:00:38Z",
-      "live": false,
-      "en": {
-        "title": "I tried singing a Vocaloid song medley that includes Ganari [Rako Otonose/MilliPro]"
-      }
     }
   ],
-  "live": []
+  "live": [
+    {
+      "id": "bH_g_Xxk_Dg",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "title": "【APEX】年越しするぞおおおおおおおおおおお！！！！！【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/bH_g_Xxk_Dg/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-31T11:03:38Z",
+      "status": "live"
+    },
+    {
+      "id": "bzEOx3ecrpQ",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "title": "【2026→2027】年越しを一緒に迎えるぞ～～～～！！！！",
+      "thumb": "https://i.ytimg.com/vi/bzEOx3ecrpQ/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-31T14:00:27Z",
+      "status": "live"
+    },
+    {
+      "id": "72eM93wHWx8",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "title": "〖 年越し 〗さんきゅー2026！よろしく2027！〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/72eM93wHWx8/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-31T14:12:07Z",
+      "status": "live"
+    }
+  ]
 }
