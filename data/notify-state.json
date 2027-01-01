@@ -1248,7 +1248,9 @@
     "cd:22qikc": 1,
     "cd:1m5uwv2": 1,
     "cd:194z5y2": 1,
-    "cd:c76ux1": 1
+    "cd:c76ux1": 1,
+    "news:1pffkzy": 1,
+    "news:16dpa2t": 1
   },
   "digests": {
     "2026-10-04-goods-deadline": 0,
@@ -1426,6 +1428,8 @@
     "2026-12-30-goods-deadline": 9,
     "2026-12-30-events-today": 1,
     "2026-12-31-goods-deadline": 0,
-    "2026-12-31-events-today": 1
+    "2026-12-31-events-today": 1,
+    "2027-01-01-goods-deadline": 0,
+    "2027-01-01-events-today": 1
   }
 }
