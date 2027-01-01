@@ -2012,6 +2012,26 @@ const COUNTDOWN = [
 
 const NEWS = [
   {
+    date: "2027-01-01",
+    tag: "お正月",
+    title: "Brand New Years 2027、ミリ神社が開門。ミリみくじ・絵馬を公開",
+    desc: "2027年1月1日、ORBISTA「Brand New Years 2027 ～with a million wishes～」の特設サイトが開門しました。ミリ神社本編、ミリみくじ（基本・宝石・恋）、絵馬ジェネレーター、みんなの絵馬を公開中です。関連サイトのお正月企画もあわせてお楽しみください。",
+    image: "orbista/brand-new-years-2027/assets/shrine/ogp-1200x630.jpg",
+    url: "orbista/brand-new-years-2027/",
+    source: "milliorbis",
+    en: { tag: "New Year", title: "Brand New Years 2027 Opens: Milli Shrine, Milli Omikuji, and Ema Now Live", desc: "On January 1, 2027, the special site for ORBISTA's Brand New Years 2027 ～with a million wishes～ opened. Explore Milli Shrine, three types of Milli Omikuji (basic, jewel, and love), the ema generator, and the Minna no Ema gallery, along with New Year projects from related sites." }
+  },
+  {
+    date: "2026-12-26",
+    tag: "Milli Unishare",
+    title: "Milli Unishare「お正月スペシャル 2027」を公開",
+    desc: "年越し企画「あけおめ！ミリライブ」、過去のお正月配信をまとめた「お正月プレイリスト」、お正月仕様のサイト装飾を公開中です。2027年1月31日までお楽しみいただけます。",
+    image: "news/press/milli-unishare-newyear/ogp.jpg",
+    url: "news/press/milli-unishare-newyear/",
+    source: "milliorbis",
+    en: { tag: "Milli Unishare", title: "Milli Unishare Launches “New Year Special 2027”", desc: "The New Year countdown project “Akeome! Milli Live,” a playlist of past New Year streams, and a New Year-themed site design are now live through January 31, 2027." }
+  },
+  {
     date: "2026-12-25",
     tag: "イベント",
     title: "音ノ乃のの「オンライン1on1トークイベント」開催決定！",

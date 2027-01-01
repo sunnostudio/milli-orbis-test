@@ -73,7 +73,22 @@
        ".indexOn": "createdAt",
        "$entryId": {
          ".write": "!data.exists()",
-         ".validate": "newData.hasChildren(['wish','nickname','talentId','createdAt','consent']) && newData.child('wish').isString() && newData.child('wish').val().length >= 1 && newData.child('wish').val().length <= 80 && newData.child('nickname').isString() && newData.child('nickname').val().length <= 24 && newData.child('talentId').isString() && (newData.child('talentId').val() === '' || newData.child('talentId').val() === 'konomi' || newData.child('talentId').val() === 'nono' || newData.child('talentId').val() === 'akubi' || newData.child('talentId').val() === 'koma' || newData.child('talentId').val() === 'raco' || newData.child('talentId').val() === 'yura' || newData.child('talentId').val() === 'nuhu' || newData.child('talentId').val() === 'tsukuri' || newData.child('talentId').val() === 'liz' || newData.child('talentId').val() === 'rei' || newData.child('talentId').val() === 'mahoro' || newData.child('talentId').val() === 'aoi' || newData.child('talentId').val() === 'mayoi' || newData.child('talentId').val() === 'milchan') && newData.child('createdAt').isNumber() && newData.child('createdAt').val() > 0 && newData.child('consent').val() === true",
+         ".validate": "newData.hasChildren(['wish','nickname','talentId','createdAt','consent'])",
+         "wish": {
+           ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 80"
+         },
+         "nickname": {
+           ".validate": "newData.isString() && newData.val().length <= 24"
+         },
+         "talentId": {
+           ".validate": "newData.isString() && (newData.val() === '' || newData.val() === 'konomi' || newData.val() === 'nono' || newData.val() === 'akubi' || newData.val() === 'koma' || newData.val() === 'raco' || newData.val() === 'yura' || newData.val() === 'nuhu' || newData.val() === 'tsukuri' || newData.val() === 'liz' || newData.val() === 'rei' || newData.val() === 'mahoro' || newData.val() === 'aoi' || newData.val() === 'mayoi' || newData.val() === 'milchan')"
+         },
+         "createdAt": {
+           ".validate": "newData.isNumber() && newData.val() > 0"
+         },
+         "consent": {
+           ".validate": "newData.val() === true"
+         },
          "$other": {
            ".validate": false
          }
