@@ -5,7 +5,8 @@
 
 import { formatJapanDate, getJapanDateKey } from "./omikuji-core.mjs";
 
-const SITE_URL = "https://milli-orbis-portal.pages.dev/orbista/brand-new-years-2027/omikuji";
+// XのOGPカードキャッシュを避けるため、共有URLにはバージョンを付ける。
+const SITE_URL = "https://milli-orbis-portal.pages.dev/orbista/brand-new-years-2027/omikuji?v=2";
 const CARD_WIDTH = 1080;
 const CARD_PADDING = 78;
 const CARD_CONTENT_WIDTH = CARD_WIDTH - CARD_PADDING * 2;
@@ -985,7 +986,7 @@ function truncateText(value, max) {
   return chars.length > max ? `${chars.slice(0, max).join("")}…` : chars.join("");
 }
 
-export function createXShareUrl(fortune, { preview = false } = {}) {
+function buildXShareLines(fortune, { preview = false } = {}) {
   if (!fortune) throw new Error("ミリみくじ結果がありません。");
 
   const special = fortune.category && fortune.category !== "standard";
@@ -1020,9 +1021,20 @@ export function createXShareUrl(fortune, { preview = false } = {}) {
   if (preview) lines.push("（プレビュー）");
   lines.push("");
   lines.push("#ミリ神社 #ミリみくじ #おみくじ #ORBISTA #BrandNewYears2027");
+  return lines;
+}
 
+export function createXShareText(fortune, options = {}) {
+  return buildXShareLines(fortune, options).join("\n");
+}
+
+export function createXShareSheetText(fortune, options = {}) {
+  return `${createXShareText(fortune, options)}\n${SITE_URL}`;
+}
+
+export function createXShareUrl(fortune, options = {}) {
   const params = new URLSearchParams({
-    text: lines.join("\n"),
+    text: createXShareText(fortune, options),
     url: SITE_URL
   });
   return `https://x.com/intent/post?${params.toString()}`;
@@ -1048,6 +1060,28 @@ export function isIOSDevice() {
   const userAgent = navigator.userAgent || "";
   if (/iPad|iPhone|iPod/.test(userAgent)) return true;
   return navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1;
+}
+
+export function isAndroidDevice() {
+  const userAgent = navigator.userAgent || "";
+  return /Android/i.test(userAgent);
+}
+
+export function isMobileShareDevice() {
+  return isIOSDevice() || isAndroidDevice();
+}
+
+export function supportsFileShare() {
+  if (typeof navigator === "undefined" || typeof navigator.share !== "function" || typeof File !== "function") {
+    return false;
+  }
+  if (typeof navigator.canShare !== "function") return true;
+  try {
+    const probe = new File([new Uint8Array([137, 80, 78, 71])], "probe.png", { type: "image/png" });
+    return navigator.canShare({ files: [probe] });
+  } catch {
+    return false;
+  }
 }
 
 function safeName(value) {
@@ -1077,7 +1111,8 @@ function downloadBlob(blob, filename) {
 
 export async function deliverImage(blob, filename, {
   title = "ミリ神社のミリみくじ",
-  text = "ミリ神社のミリみくじ"
+  text = "ミリ神社のミリみくじ",
+  preferShareSheet = false
 } = {}) {
   if (typeof File !== "function") {
     downloadBlob(blob, filename);
@@ -1095,7 +1130,7 @@ export async function deliverImage(blob, filename, {
     }
   }
 
-  if (isIOSDevice() && canShareFiles) {
+  if ((isIOSDevice() || preferShareSheet) && canShareFiles) {
     try {
       await navigator.share({ files: [file], title, text });
       return "shared";

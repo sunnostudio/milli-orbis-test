@@ -11,18 +11,23 @@ import { getGemPalette } from "./gem-palettes.mjs";
 import {
   createFortuneCard,
   createGemCard,
+  createXShareSheetText,
   deliverImage,
   fortuneImageFilename,
   gemImageFilename,
   isIOSDevice,
-  openXShare
+  isMobileShareDevice,
+  openXShare,
+  supportsFileShare
 } from "./omikuji-share.mjs";
 
 const STORAGE_KEY = "orbista.brand-new-years-2027.omikuji.v1";
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const narrowScreen = window.matchMedia("(max-width: 959px)");
 const tiltScreen = window.matchMedia("(min-width: 960px) and (hover: hover) and (pointer: fine)");
-const iosShareSheet = isIOSDevice() && typeof navigator.share === "function";
+const fileShareSupported = supportsFileShare();
+const iosShareSheet = isIOSDevice() && fileShareSupported;
+const mobileShareSheet = isMobileShareDevice() && fileShareSupported;
 
 const panel = document.querySelector(".omikuji-panel");
 const picker = document.querySelector(".type-picker");
@@ -206,7 +211,7 @@ function getShareBlob(kind, fortune = currentFortune, preview = currentPreview) 
 
 function scheduleSharePreload() {
   const fortune = currentFortune;
-  if (!fortune || !iosShareSheet) return;
+  if (!fortune || !mobileShareSheet) return;
 
   const run = () => {
     if (fortune !== currentFortune) return;
@@ -341,7 +346,7 @@ function renderFortune(fortune, { preview = false } = {}) {
   const actions = el("div", "fortune__actions");
   const share = el("div", "fortune__share");
 
-  const save = el("button", "fortune__share-button fortune__share-button--primary");
+  const save = el("button", "fortune__share-button");
   save.type = "button";
   save.dataset.action = "save-image";
   save.append(el("span", "fortune__share-icon", "↓"));
@@ -350,22 +355,41 @@ function renderFortune(fortune, { preview = false } = {}) {
     save.setAttribute("aria-label", "画像を保存（共有シートから写真に保存できます）");
     save.title = "共有シートから写真に保存できます";
   }
-  share.append(save);
 
   const post = el("button", "fortune__share-button");
   post.type = "button";
-  post.dataset.action = "share-x";
-  post.setAttribute("aria-label", "Xで共有（投稿文が入力された状態で開きます）");
-  post.append(el("span", "fortune__share-icon", "↗"));
-  post.append(el("span", "", "Xで共有"));
-  share.append(post);
+  if (mobileShareSheet) {
+    post.dataset.action = "share-x-image";
+    post.setAttribute("aria-label", "Xに画像つきで共有（共有シートでXを選びます）");
+    post.append(el("span", "fortune__share-icon", "↗"));
+    post.append(el("span", "fortune__share-label", "画像つきX共有"));
+    post.classList.add("fortune__share-button--primary");
+  } else {
+    post.dataset.action = "share-x";
+    post.setAttribute("aria-label", "Xで共有（投稿文が入力された状態で開きます）");
+    post.append(el("span", "fortune__share-icon", "↗"));
+    post.append(el("span", "fortune__share-label", "Xで共有"));
+    save.classList.add("fortune__share-button--primary");
+  }
+
+  if (mobileShareSheet) {
+    share.append(post, save);
+  } else {
+    share.append(save, post);
+  }
 
   actions.append(share);
 
   const shareNote = el("p", "fortune__share-note");
-  shareNote.append(el("span", "", "Xには画像が自動で付きません。"));
-  shareNote.append(el("span", "fortune__share-note-strong", "「画像を保存」→"));
-  shareNote.append(el("span", "fortune__share-note-nowrap", "投稿画面で添付。"));
+  if (mobileShareSheet) {
+    shareNote.append(el("span", "", "「画像つきX共有」から共有シートでXを選ぶと、"));
+    shareNote.append(el("span", "fortune__share-note-strong", "画像が付いた状態"));
+    shareNote.append(el("span", "", "で投稿画面が開きます。"));
+  } else {
+    shareNote.append(el("span", "", "Xには画像が自動で付きません。"));
+    shareNote.append(el("span", "fortune__share-note-strong", "「画像を保存」→"));
+    shareNote.append(el("span", "fortune__share-note-nowrap", "投稿画面で添付。"));
+  }
   actions.append(shareNote);
 
   if (iosShareSheet) {
@@ -588,7 +612,7 @@ for (const input of typeInputs) {
   });
 }
 
-async function handleImageAction(kind, button) {
+async function handleImageAction(kind, button, { shareToX = false } = {}) {
   if (shareBusy || !currentFortune) return;
 
   const fortuneAtStart = currentFortune;
@@ -604,7 +628,9 @@ async function handleImageAction(kind, button) {
   } else {
     button.textContent = "準備中…";
   }
-  setActionStatus(kind === "gem" ? "宝石の画像を準備しています…" : "画像を準備しています…");
+  setActionStatus(shareToX
+    ? "画像と投稿文を準備しています…"
+    : kind === "gem" ? "宝石の画像を準備しています…" : "画像を準備しています…");
 
   try {
     const blob = await getShareBlob(kind, fortuneAtStart, previewAtStart);
@@ -614,13 +640,29 @@ async function handleImageAction(kind, button) {
       ? gemImageFilename(fortuneAtStart.gemstone)
       : fortuneImageFilename(fortuneAtStart);
     const title = kind === "gem" ? "ミリ神社のタレント宝石" : "ミリ神社のミリみくじ";
-    const text = kind === "gem"
-      ? "ミリ神社のタレント宝石。写真フォルダに保存しておくと、良いことがあるかも。"
-      : "ミリ神社のミリみくじ";
-    const delivery = await deliverImage(blob, filename, { title, text });
+    const text = shareToX
+      ? createXShareSheetText(fortuneAtStart, { preview: previewAtStart })
+      : kind === "gem"
+        ? "ミリ神社のタレント宝石。写真フォルダに保存しておくと、良いことがあるかも。"
+        : "ミリ神社のミリみくじ";
+    const delivery = await deliverImage(blob, filename, {
+      title,
+      text,
+      preferShareSheet: shareToX
+    });
     if (fortuneAtStart !== currentFortune) return;
 
-    if (delivery === "shared") {
+    if (shareToX) {
+      if (delivery === "shared") {
+        setActionStatus("画像つきで共有しました。");
+      } else if (delivery === "cancelled") {
+        setActionStatus("共有をキャンセルしました。");
+      } else if (delivery === "blocked") {
+        setActionStatus("画像を準備しました。もう一度ボタンを押すと共有シートが開きます。");
+      } else {
+        setActionStatus("画像を保存しました。Xの投稿画面で添付してください。");
+      }
+    } else if (delivery === "shared") {
       setActionStatus(kind === "gem" ? "宝石の画像を共有しました。" : "画像を共有しました。");
     } else if (delivery === "cancelled") {
       setActionStatus("共有をキャンセルしました。");
@@ -672,6 +714,11 @@ result.addEventListener("click", (event) => {
       console.error(error);
       setActionStatus("Xの投稿画面を開けませんでした。", "error");
     }
+    return;
+  }
+
+  if (action === "share-x-image") {
+    void handleImageAction("full", trigger, { shareToX: true });
     return;
   }
 
