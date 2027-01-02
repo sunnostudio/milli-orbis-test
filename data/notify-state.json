@@ -1430,6 +1430,8 @@
     "2026-12-31-goods-deadline": 0,
     "2026-12-31-events-today": 1,
     "2027-01-01-goods-deadline": 0,
-    "2027-01-01-events-today": 1
+    "2027-01-01-events-today": 1,
+    "2027-01-02-goods-deadline": 0,
+    "2027-01-02-events-today": 0
   }
 }
